@@ -1,0 +1,10 @@
+{
+  "minimo_preguntas_por_sesion": 10,
+  "ponderacion_ejes": {
+    "lengua_castellana_disciplinar": 0.35,
+    "pedagogia_didactica_y_casos": 0.30,
+    "competencias_basicas_y_lectura_critica": 0.20,
+    "normatividad_educativa_y_proceso": 0.15
+  },
+  "regla_sumatoria": "Cada respuesta correcta suma +1 punto en su eje; al errar se registra el tema y el motivo en la bitácora de errores."
+}

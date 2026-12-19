@@ -1,0 +1,137 @@
+{
+  "sesion": "sesion-04",
+  "titulo": "Sesión 04 (Día 4) - Semántica, Argumentación y Casos de Evaluación",
+  "total_preguntas": 10,
+  "preguntas": [
+    {
+      "numero": 1,
+      "id": "LC-10",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "La polisemia se distingue de la homonimia principalmente porque en la polisemia:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B"
+    },
+    {
+      "numero": 2,
+      "id": "LC-11",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "En un texto argumentativo, una garantía o respaldo sirve para:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "C"
+    },
+    {
+      "numero": 3,
+      "id": "LC-12",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "El registro formal académico se caracteriza por:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A"
+    },
+    {
+      "numero": 4,
+      "id": "PED-10",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Una rúbrica analítica resulta especialmente útil para evaluar ensayos porque:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "D"
+    },
+    {
+      "numero": 5,
+      "id": "PED-11",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Si un estudiante con movilidad o desplazamiento irregular retoma el curso a mitad de periodo, la práctica pedagógica más adecuada es:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B"
+    },
+    {
+      "numero": 6,
+      "id": "PED-12",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Cuando un estudiante copia literalmente un párrafo de internet sin citar, el abordaje formativo inicial debe incluir:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A"
+    },
+    {
+      "numero": 7,
+      "id": "NOR-06",
+      "eje": "normatividad_educativa_y_proceso",
+      "enunciado": "Superado el concurso y nombrado en el cargo docente bajo el Decreto Ley 1278 de 2002, el ingreso formal a la carrera exige superar:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "C"
+    },
+    {
+      "numero": 8,
+      "id": "NOR-07",
+      "eje": "normatividad_educativa_y_proceso",
+      "enunciado": "La etapa de Verificación de Requisitos Mínimos (VRM) en un concurso de méritos tiene como propósito:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B"
+    },
+    {
+      "numero": 9,
+      "id": "CB-07",
+      "eje": "competencias_basicas_y_lectura_critica",
+      "enunciado": "Si un ensayo presenta dos premisas verdaderas pero la conclusión no se sigue lógicamente de ellas, el problema radica en:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "D"
+    },
+    {
+      "numero": 10,
+      "id": "CB-08",
+      "eje": "competencias_basicas_y_lectura_critica",
+      "enunciado": "Dos participantes resuelven 20 preguntas: P1 acierta 15 y P2 acierta 17. ¿Cuál es la diferencia porcentual entre ambos en esa prueba?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A"
+    }
+  ]
+}

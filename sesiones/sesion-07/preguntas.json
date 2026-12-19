@@ -1,0 +1,137 @@
+{
+  "sesion": "sesion-07",
+  "titulo": "Sesión 07 (Día 7) - Integración Semana 1: Disciplina, Pedagogía, Norma y Análisis",
+  "total_preguntas": 10,
+  "preguntas": [
+    {
+      "numero": 1,
+      "id": "LC-19",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "Cuando un texto literario emplea ironía sostenida, el lector debe:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B"
+    },
+    {
+      "numero": 2,
+      "id": "LC-20",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "La anáfora y la catáfora son mecanismos de cohesión gramatical que operan mediante:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "C"
+    },
+    {
+      "numero": 3,
+      "id": "LC-21",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "En la argumentación, una falacia ad hominem ocurre cuando se ataca:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A"
+    },
+    {
+      "numero": 4,
+      "id": "PED-19",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Para cerrar una unidad didáctica de comprensión lectora con mirada metacognitiva, conviene pedir a los estudiantes que:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "D"
+    },
+    {
+      "numero": 5,
+      "id": "PED-20",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Cuando dos docentes de Lengua Castellana unifican criterios de evaluación de producción textual en el mismo grado, logran:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B"
+    },
+    {
+      "numero": 6,
+      "id": "PED-21",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Si un estudiante responde con inseguridad pero acierta en el razonamiento, la retroalimentación docente debe:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A"
+    },
+    {
+      "numero": 7,
+      "id": "NOR-12",
+      "eje": "normatividad_educativa_y_proceso",
+      "enunciado": "Las reglas vinculantes de cada convocatoria docente (fechas, pruebas, ponderaciones y requisitos específicos) están fijadas en:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "C"
+    },
+    {
+      "numero": 8,
+      "id": "NOR-13",
+      "eje": "normatividad_educativa_y_proceso",
+      "enunciado": "La prueba de aptitudes y competencias básicas en el proceso de selección docente tiene carácter:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B"
+    },
+    {
+      "numero": 9,
+      "id": "CB-13",
+      "eje": "competencias_basicas_y_lectura_critica",
+      "enunciado": "Si una conclusión general se apoya en un único ejemplo aislado o no representativo, se comete:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "D"
+    },
+    {
+      "numero": 10,
+      "id": "CB-14",
+      "eje": "competencias_basicas_y_lectura_critica",
+      "enunciado": "Al finalizar la Semana 1 (70 preguntas), si un aspirante logra 56 aciertos totales, su porcentaje acumulado semanal es:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A"
+    }
+  ]
+}

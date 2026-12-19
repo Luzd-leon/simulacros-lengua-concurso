@@ -1,0 +1,162 @@
+:root {
+  --bg: #f4f6f9;
+  --card: #ffffff;
+  --texto: #1e293b;
+  --muted: #64748b;
+  --primario: #1d4ed8;
+  --ok: #15803d;
+  --error: #b91c1c;
+  --borde: #cbd5e1;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--texto);
+  line-height: 1.5;
+}
+
+.topbar {
+  background: #0f172a;
+  color: #fff;
+  padding: 1.25rem 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.topbar h1 { margin: 0; font-size: 1.35rem; }
+.subtitulo { margin: 0.25rem 0 0; color: #cbd5e1; font-size: 0.9rem; }
+
+.resumen-pill {
+  background: rgba(255, 255, 255, 0.12);
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+}
+
+.contenedor {
+  max-width: 960px;
+  margin: 1.5rem auto;
+  padding: 0 1rem;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.panel {
+  background: var(--card);
+  border: 1px solid var(--borde);
+  border-radius: 10px;
+  padding: 1.25rem;
+}
+
+.controles {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: end;
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+select, button {
+  padding: 0.55rem 0.85rem;
+  border-radius: 7px;
+  border: 1px solid var(--borde);
+  font-size: 0.95rem;
+}
+
+button {
+  background: var(--primario);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+.pregunta-card {
+  border: 1px solid var(--borde);
+  border-radius: 8px;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  background: #fafcff;
+}
+
+.opciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.6rem;
+}
+
+.opcion-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.retro-error {
+  margin-top: 0.75rem;
+  padding: 0.75rem;
+  border-left: 4px solid var(--error);
+  background: #fef2f2;
+  color: var(--error);
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.retro-ok {
+  margin-top: 0.75rem;
+  padding: 0.6rem 0.75rem;
+  border-left: 4px solid var(--ok);
+  background: #f0fdf4;
+  color: var(--ok);
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+.acciones-finales { margin-top: 1rem; }
+
+.resultado-box {
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.5rem;
+}
+
+th, td {
+  border: 1px solid var(--borde);
+  padding: 0.6rem;
+  text-align: left;
+}
+
+th { background: #f1f5f9; }
+
+.pie {
+  text-align: center;
+  padding: 1.5rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+}

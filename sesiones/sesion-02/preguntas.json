@@ -1,0 +1,137 @@
+{
+  "sesion": "sesion-02",
+  "titulo": "Sesión 02 (Día 2) - Sintaxis, Cohesión Textual y Convivencia Escolar",
+  "total_preguntas": 10,
+  "preguntas": [
+    {
+      "numero": 1,
+      "id": "LC-04",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "¿En qué caso el uso de la coma cambia el sentido proposicional de la oración?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B"
+    },
+    {
+      "numero": 2,
+      "id": "LC-05",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "La cohesión léxica mediante repetición sinonímica o hiperonimia sirve principalmente para:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "C"
+    },
+    {
+      "numero": 3,
+      "id": "LC-06",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "En un texto expositivo, la progresión temática de tema constante se caracteriza porque:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A"
+    },
+    {
+      "numero": 4,
+      "id": "PED-04",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Un estudiante de 7.º bloquea su escritura cuando le piden 'redactar tres páginas de una vez'. ¿Qué estrategia pedagógica resulta más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "D"
+    },
+    {
+      "numero": 5,
+      "id": "PED-05",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Si un estudiante con dificultades de atención necesita consignas claras y fragmentadas, el docente debe:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B"
+    },
+    {
+      "numero": 6,
+      "id": "PED-06",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Frente a un desacuerdo verbal entre dos compañeros durante un debate en clase, el enfoque pedagógico más formativo es:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A"
+    },
+    {
+      "numero": 7,
+      "id": "NOR-02B",
+      "eje": "normatividad_educativa_y_proceso",
+      "enunciado": "El Manual de Funciones, Requisitos y Competencias para Directivos Docentes y Docentes del sector oficial fue adoptado mediante:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "C"
+    },
+    {
+      "numero": 8,
+      "id": "NOR-03",
+      "eje": "normatividad_educativa_y_proceso",
+      "enunciado": "La Ley General de Educación en Colombia corresponde a:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B"
+    },
+    {
+      "numero": 9,
+      "id": "CB-03",
+      "eje": "competencias_basicas_y_lectura_critica",
+      "enunciado": "Cuando un autor reconoce un contraargumento y luego muestra sus límites, su estrategia retórica busca:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "D"
+    },
+    {
+      "numero": 10,
+      "id": "CB-04",
+      "eje": "competencias_basicas_y_lectura_critica",
+      "enunciado": "Si un curso de 30 estudiantes reduce de 12 a 6 los que tienen dificultades de lectura literal, ¿qué porcentaje de estudiantes superó esa dificultad en el grupo?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simulacro Concurso Docente - Lengua Castellana</title>
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>Simulacro Concurso Docente · Lengua Castellana</h1>
+      <p class="subtitulo">Sesiones diarias · Explicación inmediata al fallar · Sumatoria acumulada</p>
+    </div>
+    <div id="resumen-global" class="resumen-pill">Sumatoria cargando...</div>
+  </header>
+
+  <main class="contenedor">
+    <section class="panel configuracion">
+      <h2>1. Configura tu sesión</h2>
+      <div class="controles">
+        <label>
+          Sesión:
+          <select id="select-sesion">
+            <option value="sesion-01">Sesión 01 (Día 1)</option>
+            <option value="sesion-02">Sesión 02 (Día 2)</option>
+            <option value="sesion-03">Sesión 03 (Día 3)</option>
+            <option value="sesion-04">Sesión 04 (Día 4)</option>
+            <option value="sesion-05">Sesión 05 (Día 5)</option>
+            <option value="sesion-06">Sesión 06 (Día 6)</option>
+            <option value="sesion-07">Sesión 07 (Día 7)</option>
+          </select>
+        </label>
+
+        <label>
+          Participante:
+          <select id="select-participante">
+            <option value="p1">LuzD-León (p1)</option>
+            <option value="p2">Edwarm (p2)</option>
+          </select>
+        </label>
+
+        <button id="btn-cargar" type="button">Cargar sesión</button>
+      </div>
+    </section>
+
+    <section id="zona-preguntas" class="panel">
+      <h2 id="titulo-sesion">Selecciona una sesión para comenzar</h2>
+      <div id="lista-preguntas"></div>
+      <div class="acciones-finales">
+        <button id="btn-guardar-avance" type="button" disabled>Guardar y sumar avance</button>
+      </div>
+      <div id="resultado-sesion" class="resultado-box"></div>
+    </section>
+
+    <section class="panel">
+      <h2>2. Sumatoria acumulada (LuzD-León y Edwarm)</h2>
+      <div id="tabla-sumatoria"></div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    Creado por LuzD-León · Segundo Cerebro Concurso Docente
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

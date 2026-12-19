@@ -1,0 +1,137 @@
+{
+  "sesion": "sesion-06",
+  "titulo": "Sesión 06 (Día 6) - Tipologías Textuales, Ortografía Funcional y Gestión de Aula",
+  "total_preguntas": 10,
+  "preguntas": [
+    {
+      "numero": 1,
+      "id": "LC-16",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "Un texto que explica las causas y consecuencias de un fenómeno histórico de manera objetiva y ordenada corresponde primordialmente a:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B"
+    },
+    {
+      "numero": 2,
+      "id": "LC-17",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "La tilde diacrítica se emplea para:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "C"
+    },
+    {
+      "numero": 3,
+      "id": "LC-18",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "En un párrafo bien construido, la oración temática cumple el papel de:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A"
+    },
+    {
+      "numero": 4,
+      "id": "PED-16",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Si un estudiante entrega un texto con ideas potentes pero múltiples errores ortográficos que dificultan su lectura, el docente debe:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "D"
+    },
+    {
+      "numero": 5,
+      "id": "PED-17",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Diseñar actividades que conecten la lectura con contextos cercanos a los estudiantes (música, relatos locales, medios) favorece:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B"
+    },
+    {
+      "numero": 6,
+      "id": "PED-18",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Ante un conflicto grupal recurrente en el aula, el plan de acción más sólido combina:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A"
+    },
+    {
+      "numero": 7,
+      "id": "NOR-10",
+      "eje": "normatividad_educativa_y_proceso",
+      "enunciado": "El proyecto educativo institucional (PEI) y el manual de convivencia son instrumentos centrales de:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "C"
+    },
+    {
+      "numero": 8,
+      "id": "NOR-11",
+      "eje": "normatividad_educativa_y_proceso",
+      "enunciado": "Antes de inscribirse en SIMO, es indispensable verificar en la OPEC:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B"
+    },
+    {
+      "numero": 9,
+      "id": "CB-11",
+      "eje": "competencias_basicas_y_lectura_critica",
+      "enunciado": "Si un autor afirma que 'ninguna estrategia de lectura funciona si el estudiante no lee por gusto', una crítica sólida consistiría en:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "D"
+    },
+    {
+      "numero": 10,
+      "id": "CB-12",
+      "eje": "competencias_basicas_y_lectura_critica",
+      "enunciado": "Si en 6 sesiones de 10 preguntas un participante suma 46 aciertos en total, su promedio por sesión es de:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A"
+    }
+  ]
+}

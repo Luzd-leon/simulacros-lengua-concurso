@@ -1,0 +1,137 @@
+{
+  "sesion": "sesion-01",
+  "titulo": "Sesión 01 (Día 1) - Comprensión Textual, Pragmática y Casos de Aula",
+  "total_preguntas": 10,
+  "preguntas": [
+    {
+      "numero": 1,
+      "id": "LC-01",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "Un editorial sobre lectura digital en secundaria afirma: 'Leer en pantalla no reduce la atención; la fragmenta cuando el lector carece de estrategias de autorregulación'. ¿Cuál es la tesis central?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B"
+    },
+    {
+      "numero": 2,
+      "id": "LC-02",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "En la oración '¿Podrías pasarme el informe antes de las tres?', desde la pragmática, la petición indirecta cumple principalmente una función:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "C"
+    },
+    {
+      "numero": 3,
+      "id": "LC-03",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "¿Qué conector lógico es más adecuado para introducir una objeción que matiza lo dicho antes sin anularlo del todo?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A"
+    },
+    {
+      "numero": 4,
+      "id": "PED-01",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "En grado 8.º, varios estudiantes comprenden la idea literal de un cuento pero no captan la ironía. ¿Qué intervención didáctica favorece el paso a la lectura inferencial?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "D"
+    },
+    {
+      "numero": 5,
+      "id": "PED-02",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Aplicando Diseño Universal para el Aprendizaje (DUA) en producción escrita, ofrecer elegir entre ensayo, crónica o podcast argumentativo responde a:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B"
+    },
+    {
+      "numero": 6,
+      "id": "PED-03",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Durante la revisión de borradores en un proyecto de aula, el docente entrega retroalimentación descriptiva centrada en criterios previos. Esto corresponde a:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A"
+    },
+    {
+      "numero": 7,
+      "id": "NOR-01",
+      "eje": "normatividad_educativa_y_proceso",
+      "enunciado": "El régimen de carrera y escalafón docente de ingreso mediante concurso de méritos en el sector oficial colombiano está regulado principalmente por:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "C"
+    },
+    {
+      "numero": 8,
+      "id": "NOR-02",
+      "eje": "normatividad_educativa_y_proceso",
+      "enunciado": "Según las reglas de los procesos de selección de la CNSC, los documentos de formación y experiencia válidos para requisitos o antecedentes deben haberse causado a más tardar:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B"
+    },
+    {
+      "numero": 9,
+      "id": "CB-01",
+      "eje": "competencias_basicas_y_lectura_critica",
+      "enunciado": "Si un argumento concluye que 'todos los textos argumentativos son objetivos porque citan fuentes', ¿cuál es la falla lógica principal?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "D"
+    },
+    {
+      "numero": 10,
+      "id": "CB-02",
+      "eje": "competencias_basicas_y_lectura_critica",
+      "enunciado": "Si en un simulacro de 40 preguntas un aspirante acierta el 75% y en el siguiente acierta 34 de 40, ¿cómo cambia su rendimiento?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A"
+    }
+  ]
+}

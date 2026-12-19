@@ -1,0 +1,137 @@
+{
+  "sesion": "sesion-05",
+  "titulo": "Sesión 05 (Día 5) - Discurso, Oralidad, Inclusión y Casos Situacionales",
+  "total_preguntas": 10,
+  "preguntas": [
+    {
+      "numero": 1,
+      "id": "LC-13",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "En el análisis del discurso, la modalización de un enunciado (uso de adverbios, verbos modales o adjetivos valorativos) revela:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B"
+    },
+    {
+      "numero": 2,
+      "id": "LC-14",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "Al planear una exposición oral argumentativa en secundaria, el ensayo previo y la estructuración de ideas claves fortalecen:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "C"
+    },
+    {
+      "numero": 3,
+      "id": "LC-15",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "La deíxis (pronombres, demostrativos y adverbios de tiempo/lugar) depende del contexto enunciativo porque:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A"
+    },
+    {
+      "numero": 4,
+      "id": "PED-13",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Para fomentar la participación oral de estudiantes tímidos en clase de Lengua Castellana, conviene:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "D"
+    },
+    {
+      "numero": 5,
+      "id": "PED-14",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Si un padre de familia cuestiona una calificación argumentando que su hijo 'siempre ha sido bueno para leer', el docente debe:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B"
+    },
+    {
+      "numero": 6,
+      "id": "PED-15",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Integrar herramientas digitales o recursos multimodales en el aula tiene sentido pedagógico cuando:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A"
+    },
+    {
+      "numero": 7,
+      "id": "NOR-08",
+      "eje": "normatividad_educativa_y_proceso",
+      "enunciado": "En los concursos docentes, la prueba psicotécnica tiene carácter:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "C"
+    },
+    {
+      "numero": 8,
+      "id": "NOR-09",
+      "eje": "normatividad_educativa_y_proceso",
+      "enunciado": "La valoración de antecedentes en el concurso docente evalúa principalmente:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B"
+    },
+    {
+      "numero": 9,
+      "id": "CB-09",
+      "eje": "competencias_basicas_y_lectura_critica",
+      "enunciado": "Cuando un texto usa una analogía para explicar un fenómeno complejo, la analogía funciona mejor si:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "D"
+    },
+    {
+      "numero": 10,
+      "id": "CB-10",
+      "eje": "competencias_basicas_y_lectura_critica",
+      "enunciado": "Si una semana tiene 7 sesiones de 10 preguntas y al día 5 ya se completaron 50 preguntas, ¿qué porcentaje de la meta semanal se ha ejecutado?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A"
+    }
+  ]
+}
