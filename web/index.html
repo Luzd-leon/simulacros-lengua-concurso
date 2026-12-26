@@ -1,66 +1,116 @@
-<!DOCTYPE html>
-<html lang="es">
+﻿<!DOCTYPE html>
+<html lang="es" data-tema="claro">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Simulacro Concurso Docente - Lengua Castellana</title>
+  <title>Simulacros Concurso Docente · Lengua Castellana</title>
   <link rel="stylesheet" href="css/estilos.css" />
 </head>
 <body>
   <header class="topbar">
-    <div>
-      <h1>Simulacro Concurso Docente · Lengua Castellana</h1>
-      <p class="subtitulo">Sesiones diarias · Explicación inmediata al fallar · Sumatoria acumulada</p>
+    <div class="topbar-izq">
+      <div class="logo-badge">LC</div>
+      <div>
+        <h1>Simulacros Concurso Docente</h1>
+        <p class="subtitulo">Lengua Castellana · Proceso Bogotá D.C.</p>
+      </div>
     </div>
-    <div id="resumen-global" class="resumen-pill">Sumatoria cargando...</div>
+
+    <div class="topbar-der">
+      <button id="btn-tema" class="btn-secundario" type="button" title="Cambiar modo claro/oscuro">
+        🌙 Oscuro
+      </button>
+      <div id="pill-resumen" class="pill-marcador">Cargando...</div>
+    </div>
   </header>
 
   <main class="contenedor">
-    <section class="panel configuracion">
-      <h2>1. Configura tu sesión</h2>
-      <div class="controles">
-        <label>
-          Sesión:
-          <select id="select-sesion">
-            <option value="sesion-01">Sesión 01 (Día 1)</option>
-            <option value="sesion-02">Sesión 02 (Día 2)</option>
-            <option value="sesion-03">Sesión 03 (Día 3)</option>
-            <option value="sesion-04">Sesión 04 (Día 4)</option>
-            <option value="sesion-05">Sesión 05 (Día 5)</option>
-            <option value="sesion-06">Sesión 06 (Día 6)</option>
-            <option value="sesion-07">Sesión 07 (Día 7)</option>
-          </select>
-        </label>
+    <!-- Barra de navegación entre vistas -->
+    <nav class="tabs" aria-label="Vistas del simulacro">
+      <button class="tab-btn activa" data-vista="simulacro" type="button">📝 Simulacro</button>
+      <button class="tab-btn" data-vista="tablero" type="button">📊 Tablero y acumulado</button>
+    </nav>
 
-        <label>
-          Participante:
-          <select id="select-participante">
-            <option value="p1">LuzD-León (p1)</option>
-            <option value="p2">Edwarm (p2)</option>
-          </select>
-        </label>
+    <!-- VISTA 1: SIMULACRO -->
+    <section id="vista-simulacro" class="vista activa">
+      <div class="panel">
+        <div class="grid-controles">
+          <label class="campo">
+            <span>Sesión diaria</span>
+            <select id="select-sesion">
+              <option value="sesion-01">Sesión 01 · Día 1</option>
+              <option value="sesion-02">Sesión 02 · Día 2</option>
+              <option value="sesion-03">Sesión 03 · Día 3</option>
+              <option value="sesion-04">Sesión 04 · Día 4</option>
+              <option value="sesion-05">Sesión 05 · Día 5</option>
+              <option value="sesion-06">Sesión 06 · Día 6</option>
+              <option value="sesion-07">Sesión 07 · Día 7</option>
+            </select>
+          </label>
 
-        <button id="btn-cargar" type="button">Cargar sesión</button>
+          <label class="campo">
+            <span>Participante</span>
+            <select id="select-participante">
+              <option value="p1">LuzD-León (p1)</option>
+              <option value="p2">Edwarm (p2)</option>
+            </select>
+          </label>
+
+          <div class="campo-btn">
+            <button id="btn-cargar" class="btn-primario" type="button">Cargar sesión</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="panel-progreso" class="panel oculto">
+        <div class="progreso-header">
+          <div>
+            <h2 id="titulo-sesion">Sesión</h2>
+            <p id="subtitulo-sesion" class="texto-suave"></p>
+          </div>
+          <span id="contador-progreso" class="badge-progreso">0 / 10</span>
+        </div>
+        <div class="barra-fondo">
+          <div id="barra-relleno" class="barra-relleno" style="width: 0%;"></div>
+        </div>
+      </div>
+
+      <div id="lista-preguntas" class="lista-preguntas"></div>
+
+      <div id="panel-cierre" class="panel oculto">
+        <div class="cierre-acciones">
+          <button id="btn-guardar-avance" class="btn-exito" type="button">
+            💾 Guardar y sumar avance
+          </button>
+          <button id="btn-reiniciar-sesion" class="btn-secundario" type="button">
+            ↺ Reiniciar respuestas
+          </button>
+        </div>
+        <div id="resultado-sesion" class="resultado-alerta oculto"></div>
       </div>
     </section>
 
-    <section id="zona-preguntas" class="panel">
-      <h2 id="titulo-sesion">Selecciona una sesión para comenzar</h2>
-      <div id="lista-preguntas"></div>
-      <div class="acciones-finales">
-        <button id="btn-guardar-avance" type="button" disabled>Guardar y sumar avance</button>
+    <!-- VISTA 2: TABLERO -->
+    <section id="vista-tablero" class="vista">
+      <div class="grid-tarjetas">
+        <div id="card-p1" class="tarjeta-participante"></div>
+        <div id="card-p2" class="tarjeta-participante"></div>
       </div>
-      <div id="resultado-sesion" class="resultado-box"></div>
-    </section>
 
-    <section class="panel">
-      <h2>2. Sumatoria acumulada (LuzD-León y Edwarm)</h2>
-      <div id="tabla-sumatoria"></div>
+      <div class="panel">
+        <div class="panel-header-flex">
+          <h2>Historial de sesiones guardadas</h2>
+          <button id="btn-exportar-json" class="btn-secundario" type="button">
+            ⬇ Exportar respaldo JSON
+          </button>
+        </div>
+        <div id="tabla-historial" class="tabla-scroll"></div>
+      </div>
     </section>
   </main>
 
   <footer class="pie">
-    Creado por LuzD-León · Segundo Cerebro Concurso Docente
+    creado por LuzD-León
   </footer>
 
   <script src="js/app.js"></script>
