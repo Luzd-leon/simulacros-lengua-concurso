@@ -195,6 +195,7 @@ function renderizarPreguntas() {
       const qid = btn.getAttribute("data-qid");
       const op = btn.getAttribute("data-op");
       respuestasUsuario[qid] = op;
+      if (preg && op === preg.respuesta_correcta) activarAnimacionAcierto();
       renderizarPreguntas();
       actualizarProgreso();
     });
@@ -407,3 +408,22 @@ aplicarTema(localStorage.getItem(TEMA_KEY) || "morado-negro");
 actualizarBadgeArea();
 renderizarPlan("1dia");
 renderizarTablero();
+
+
+let timerBaile = null;
+function activarAnimacionAcierto() {
+  const box = document.getElementById("celebracion-baile");
+  const msg = document.getElementById("mensaje-baile");
+  if (!box) return;
+  const frases = [
+    "¡Clásico 90s activado! Respuesta correcta.",
+    "¡Cha-cha de acierto! Sigue así.",
+    "¡Paso firme! Punto sumado al ritmo."
+  ];
+  if (msg) msg.textContent = frases[Math.floor(Math.random() * frases.length)];
+  box.classList.remove("oculto");
+  if (timerBaile) clearTimeout(timerBaile);
+  timerBaile = setTimeout(() => {
+    box.classList.add("oculto");
+  }, 2400);
+}
