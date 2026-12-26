@@ -14,7 +14,13 @@
         "C",
         "D"
       ],
-      "respuesta_correcta": "B"
+      "respuesta_correcta": "B",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. Contrastarse el sentido literal aparente con el sentido implícito o crítico sugerido por el contexto.",
+        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
     },
     {
       "numero": 2,
@@ -27,7 +33,13 @@
         "C",
         "D"
       ],
-      "respuesta_correcta": "C"
+      "respuesta_correcta": "C",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "C": "C. La remisión a elementos ya mencionados (anáfora) o que se mencionarán enseguida (catáfora).",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
     },
     {
       "numero": 3,
@@ -40,7 +52,13 @@
         "C",
         "D"
       ],
-      "respuesta_correcta": "A"
+      "respuesta_correcta": "A",
+      "opciones_detalle": {
+        "A": "A. A la persona que sostiene el argumento en lugar de refutar las razones o evidencias del argumento.",
+        "B": "B. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
     },
     {
       "numero": 4,
@@ -53,7 +71,13 @@
         "C",
         "D"
       ],
-      "respuesta_correcta": "D"
+      "respuesta_correcta": "D",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "C": "C. Confunde el plano literal con el plano inferencial o pragmático del lenguaje.",
+        "D": "D. Identifiquen qué estrategias les sirvieron más, dónde tuvieron tropiezos y cómo resolverán retos similares."
+      }
     },
     {
       "numero": 5,
@@ -66,7 +90,13 @@
         "C",
         "D"
       ],
-      "respuesta_correcta": "B"
+      "respuesta_correcta": "B",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. Mayor equidad, coherencia curricular y claridad en las expectativas para los estudiantes.",
+        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
     },
     {
       "numero": 6,
@@ -79,7 +109,13 @@
         "C",
         "D"
       ],
-      "respuesta_correcta": "A"
+      "respuesta_correcta": "A",
+      "opciones_detalle": {
+        "A": "A. Validar la solidez de su razonamiento y reforzar su confianza para argumentar con claridad.",
+        "B": "B. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
     },
     {
       "numero": 7,
@@ -92,7 +128,13 @@
         "C",
         "D"
       ],
-      "respuesta_correcta": "C"
+      "respuesta_correcta": "C",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "C": "C. El respectivo Acuerdo de convocatoria, su Anexo Técnico y la OPEC registrada en SIMO.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
     },
     {
       "numero": 8,
@@ -105,7 +147,13 @@
         "C",
         "D"
       ],
-      "respuesta_correcta": "B"
+      "respuesta_correcta": "B",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. Eliminatorio, conforme a las reglas del Acuerdo y del Anexo Técnico del proceso.",
+        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
     },
     {
       "numero": 9,
@@ -118,7 +166,13 @@
         "C",
         "D"
       ],
-      "respuesta_correcta": "D"
+      "respuesta_correcta": "D",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "C": "C. Confunde el plano literal con el plano inferencial o pragmático del lenguaje.",
+        "D": "D. Generalización apresurada a partir de una muestra insuficiente o sesgada."
+      }
     },
     {
       "numero": 10,
@@ -131,7 +185,13 @@
         "C",
         "D"
       ],
-      "respuesta_correcta": "A"
+      "respuesta_correcta": "A",
+      "opciones_detalle": {
+        "A": "A. 56 dividido entre 70 equivale exactamente al 80% de aciertos.",
+        "B": "B. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
     }
   ]
 }

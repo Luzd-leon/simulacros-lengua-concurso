@@ -14,7 +14,13 @@
         "C",
         "D"
       ],
-      "respuesta_correcta": "B"
+      "respuesta_correcta": "B",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. La secuencia o tipología expositivo-explicativa.",
+        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
     },
     {
       "numero": 2,
@@ -27,7 +33,13 @@
         "C",
         "D"
       ],
-      "respuesta_correcta": "C"
+      "respuesta_correcta": "C",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "C": "C. Diferenciar palabras o formas tónicas y átonas que se escriben igual (como 'tú/tu', 'él/el', 'sí/si').",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
     },
     {
       "numero": 3,
@@ -40,7 +52,13 @@
         "C",
         "D"
       ],
-      "respuesta_correcta": "A"
+      "respuesta_correcta": "A",
+      "opciones_detalle": {
+        "A": "A. Presentar el núcleo conceptual o idea rectora que las demás oraciones desarrollan o precisan.",
+        "B": "B. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
     },
     {
       "numero": 4,
@@ -53,7 +71,13 @@
         "C",
         "D"
       ],
-      "respuesta_correcta": "D"
+      "respuesta_correcta": "D",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "C": "C. Confunde el plano literal con el plano inferencial o pragmático del lenguaje.",
+        "D": "D. Valorar el contenido y guiar una fase de corrección ortográfica específica con reglas focalizadas."
+      }
     },
     {
       "numero": 5,
@@ -66,7 +90,13 @@
         "C",
         "D"
       ],
-      "respuesta_correcta": "B"
+      "respuesta_correcta": "B",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. El aprendizaje significativo y la motivación intrínseca hacia la lectura y la escritura.",
+        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
     },
     {
       "numero": 6,
@@ -79,7 +109,13 @@
         "C",
         "D"
       ],
-      "respuesta_correcta": "A"
+      "respuesta_correcta": "A",
+      "opciones_detalle": {
+        "A": "A. Acuerdos claros de convivencia, diálogo restaurativo y seguimiento pedagógico constante.",
+        "B": "B. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
     },
     {
       "numero": 7,
@@ -92,7 +128,13 @@
         "C",
         "D"
       ],
-      "respuesta_correcta": "C"
+      "respuesta_correcta": "C",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "C": "C. La organización y autonomía escolar en el marco de la Ley 115 de 1994 y su reglamentación.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
     },
     {
       "numero": 8,
@@ -105,7 +147,13 @@
         "C",
         "D"
       ],
-      "respuesta_correcta": "B"
+      "respuesta_correcta": "B",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. El código del empleo, denominación, vacantes, funciones y requisitos mínimos exigidos.",
+        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
     },
     {
       "numero": 9,
@@ -118,7 +166,13 @@
         "C",
         "D"
       ],
-      "respuesta_correcta": "D"
+      "respuesta_correcta": "D",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "C": "C. Confunde el plano literal con el plano inferencial o pragmático del lenguaje.",
+        "D": "D. Mostrar que el hábito y la comprensión pueden desarrollarse mediante mediación y propósito incluso antes del gusto espontáneo."
+      }
     },
     {
       "numero": 10,
@@ -131,7 +185,13 @@
         "C",
         "D"
       ],
-      "respuesta_correcta": "A"
+      "respuesta_correcta": "A",
+      "opciones_detalle": {
+        "A": "A. 46 dividido entre 6 equivale a 7,67 aciertos por sesión (76,67%).",
+        "B": "B. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
     }
   ]
 }
