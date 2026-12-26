@@ -1,3 +1,4 @@
+const ENDPOINT_REMOTO = "https://script.google.com/macros/s/AKfycbzsXat7m0sUzzNl24-PwHkbublWnzTzsKIpVEzBdabnnSGQpUDlYKfhSdrPYBmrCxE/exec";
 const PERFILES = {
   p1: { nombre: "LuzD-León", area: "Lengua Castellana", carpeta: "lengua" },
   p2: { nombre: "Edwarm", area: "Ciencias Sociales", carpeta: "sociales" }
