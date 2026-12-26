@@ -402,9 +402,33 @@ async function guardarYsumarAvance() {
   guardarEstado(estado);
   renderizarTablero();
 
+    let msgRemoto = "Guardado en este navegador.";
+  if (ENDPOINT_REMOTO && !ENDPOINT_REMOTO.includes("TU_URL_DE_APPS_SCRIPT_AQUI")) {
+    try {
+      await fetch(ENDPOINT_REMOTO, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify({
+          sesion: sesionCod,
+          area: perfil.area,
+          participante_id: pid,
+          participante_nombre: perfil.nombre,
+          aciertos,
+          errores,
+          total,
+          acumulado: estado.acumulado[pid]
+        })
+      });
+      msgRemoto = "Sincronizado con Google Sheets.";
+    } catch (_) {
+      msgRemoto = "Guardado local (sin conexión remota).";
+    }
+  }
+
   const box = document.getElementById("resultado-sesion");
   box.classList.remove("oculto");
-  box.textContent = perfil.nombre + " (" + perfil.area + ") en " + sesionCod + ": " + aciertos + "/" + total + " aciertos (" + Math.round((aciertos / total) * 100) + "%). Guardado en este navegador.";
+  box.textContent = perfil.nombre + " (" + perfil.area + ") en " + sesionCod + ": " + aciertos + "/" + total + " aciertos (" + Math.round((aciertos / total) * 100) + "%). " + msgRemoto;
 }
 
 function renderizarTablero() {
