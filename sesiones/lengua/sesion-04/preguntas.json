@@ -16,10 +16,10 @@
       ],
       "respuesta_correcta": "B",
       "opciones_detalle": {
-        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "A": "A. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
         "B": "B. Existe un vínculo semántico o derivación de sentido entre los significados de una misma palabra.",
-        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
-        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "D": "D. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo."
       }
     },
     {
@@ -35,10 +35,10 @@
       ],
       "respuesta_correcta": "C",
       "opciones_detalle": {
-        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
-        "B": "B. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "A": "A. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "B": "B. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
         "C": "C. Justificar el paso de los datos o evidencias hacia la tesis o conclusión planteada.",
-        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
       }
     },
     {
@@ -55,9 +55,9 @@
       "respuesta_correcta": "A",
       "opciones_detalle": {
         "A": "A. Precisión léxica, sintaxis estructurada y adecuación a contextos institucionales o especializados.",
-        "B": "B. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
-        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
-        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+        "B": "B. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
+        "C": "C. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
+        "D": "D. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central."
       }
     },
     {
@@ -73,9 +73,9 @@
       ],
       "respuesta_correcta": "D",
       "opciones_detalle": {
-        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
-        "B": "B. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
-        "C": "C. Confunde el plano literal con el plano inferencial o pragmático del lenguaje.",
+        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
+        "B": "B. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
+        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
         "D": "D. Desagrega criterios específicos (tesis, argumentos, cohesión, norma) con niveles descriptivos claros."
       }
     },
@@ -92,10 +92,10 @@
       ],
       "respuesta_correcta": "B",
       "opciones_detalle": {
-        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "A": "A. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
         "B": "B. Diagnóstico rápido, actividades modulares esenciales y acompañamiento focalizado sin excluirlo.",
-        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
-        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "D": "D. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo."
       }
     },
     {
@@ -112,9 +112,9 @@
       "respuesta_correcta": "A",
       "opciones_detalle": {
         "A": "A. Explicar el sentido de la autoría y el citado, y exigir reelaboración con paráfrasis y referencia.",
-        "B": "B. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
-        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
-        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+        "B": "B. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "C": "C. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
+        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
       }
     },
     {
@@ -130,10 +130,10 @@
       ],
       "respuesta_correcta": "C",
       "opciones_detalle": {
-        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
-        "B": "B. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "A": "A. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
+        "B": "B. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
         "C": "C. El período de prueba y las respectivas evaluaciones establecidas en la norma.",
-        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+        "D": "D. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central."
       }
     },
     {
@@ -149,10 +149,10 @@
       ],
       "respuesta_correcta": "B",
       "opciones_detalle": {
-        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
         "B": "B. Comprobar que el aspirante cumple los requisitos exigidos para el empleo según la OPEC y el Acuerdo.",
-        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
-        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+        "C": "C. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
+        "D": "D. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo."
       }
     },
     {
@@ -168,9 +168,9 @@
       ],
       "respuesta_correcta": "D",
       "opciones_detalle": {
-        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
-        "B": "B. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
-        "C": "C. Confunde el plano literal con el plano inferencial o pragmático del lenguaje.",
+        "A": "A. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
+        "B": "B. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "C": "C. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
         "D": "D. La validez inferencial del razonamiento, independientemente de la veracidad aislada de las premisas."
       }
     },
@@ -188,9 +188,9 @@
       "respuesta_correcta": "A",
       "opciones_detalle": {
         "A": "A. P1 obtiene 75% y P2 obtiene 85%, una diferencia de 10 puntos porcentuales (2 preguntas).",
-        "B": "B. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
-        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
-        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+        "B": "B. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "C": "C. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
+        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
       }
     }
   ]

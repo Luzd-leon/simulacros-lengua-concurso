@@ -7,10 +7,31 @@ const ETIQUETAS_EJES = {
   all: "Todos",
   lengua_castellana_disciplinar: "Lengua Castellana",
   ciencias_sociales_disciplinar: "Ciencias Sociales",
-  comprension_lectora: "Comprensión Lectora",
-  aptitud_numerica: "Aptitud Numérica",
-  pedagogia_normativa: "Pedagogía y Normativa",
+  comprension_lectora: "Lectura crítica",
+  aptitud_numerica: "Razonamiento cuantitativo",
+  pedagogia_normativa: "Pedagogía y normativa",
   psicotecnica_blandas: "Psicotécnica / Blandas"
+};
+
+const PLANES_TIEMPO = {
+  "1dia": [
+    "Revisa citación y anexo técnico: ciudad, hora, documento válido, elementos permitidos/prohibidos y margen de llegada.",
+    "Resuelve una sesión completa de 10 preguntas y lee la explicación de cada error sin saltarla.",
+    "Practica cálculo mental sin calculadora (porcentajes, proporciones y lectura cuidadosa del enunciado).",
+    "Repasa los casos clave de convivencia escolar, inclusión y debido proceso antes de cerrar el día."
+  ],
+  "1semana": [
+    "Completa al menos una sesión diaria alternando tu componente disciplinar con lectura crítica y razonamiento cuantitativo.",
+    "Consulta la pestaña de Normativa clave para asociar casos escolares con Ley 115, Decreto 1278, Ley 1620/Decreto 1965, Decreto 1290 y Decreto 1421.",
+    "Anota los tipos de error más frecuentes (lectura literal apresurada, sesgo en el enunciado o respuesta extrema en casos).",
+    "Revisa el tablero acumulado al final de la semana para focalizar los ejes con menor porcentaje de acierto."
+  ],
+  "1mes": [
+    "Construye constancia diaria con sesiones de 10 preguntas y casos situacionales, registrando cada avance en el tablero.",
+    "Profundiza por bloques temáticos en tu área disciplinar (Lengua Castellana o Ciencias Sociales) junto con aptitudes básicas.",
+    "Estudia las normas educativas con casos prácticos de aula y convivencia en vez de memorizar artículos aislados.",
+    "En la última semana, prioriza repaso de errores, lectura atenta del enunciado y ritmo constante sin calculadora."
+  ]
 };
 
 const STORAGE_KEY = "simulacro_concurso_estado_v3";
@@ -53,6 +74,16 @@ function actualizarBadgeArea() {
   document.getElementById("badge-area-activa").textContent = `Área: ${perfil.area} (${perfil.nombre})`;
 }
 
+function renderizarPlan(clavePlan) {
+  const pasos = PLANES_TIEMPO[clavePlan] || PLANES_TIEMPO["1dia"];
+  document.querySelectorAll(".pill-plan").forEach((b) => {
+    b.classList.toggle("activa", b.getAttribute("data-plan") === clavePlan);
+  });
+  document.getElementById("lista-plan").innerHTML = pasos
+    .map((txt, idx) => `<li class="paso-item"><span class="paso-num">${idx + 1}</span><span>${txt}</span></li>`)
+    .join("");
+}
+
 function mostrarVista(vistaId) {
   document.querySelectorAll(".vista").forEach((v) => v.classList.remove("activa"));
   document.querySelectorAll(".nav-item[data-vista]").forEach((b) => b.classList.remove("activa"));
@@ -88,7 +119,7 @@ function aplicarFiltroEje(eje) {
 function extraerExplicacion(mdText, numero, itemId) {
   const marcador = `## ${numero}. ${itemId}`;
   const idx = mdText.indexOf(marcador);
-  if (idx === -1) return "Revisa el concepto clave del estamento correspondiente.";
+  if (idx === -1) return "Revisa el criterio del estamento y el contexto del caso.";
   const sig = mdText.indexOf("\n## ", idx + marcador.length);
   const bloque = sig !== -1 ? mdText.slice(idx, sig) : mdText.slice(idx);
   const linea = bloque.split("\n").find((l) => l.includes("Por qué es la"));
@@ -333,6 +364,10 @@ document.querySelectorAll(".filtro-eje").forEach((btn) => {
   btn.addEventListener("click", () => aplicarFiltroEje(btn.getAttribute("data-eje")));
 });
 
+document.querySelectorAll(".pill-plan").forEach((btn) => {
+  btn.addEventListener("click", () => renderizarPlan(btn.getAttribute("data-plan")));
+});
+
 document.getElementById("select-participante").addEventListener("change", () => {
   actualizarBadgeArea();
   if (document.getElementById("vista-simulacro").classList.contains("activa")) {
@@ -362,7 +397,7 @@ document.getElementById("btn-ir-simulacro").addEventListener("click", () => {
   cargarSesion();
 });
 
-document.getElementById("btn-ir-tablero").addEventListener("click", () => mostrarVista("tablero"));
+document.getElementById("btn-ir-normativa").addEventListener("click", () => mostrarVista("normativa"));
 document.getElementById("btn-cargar").addEventListener("click", cargarSesion);
 document.getElementById("btn-guardar-avance").addEventListener("click", guardarYsumarAvance);
 document.getElementById("btn-reiniciar-sesion").addEventListener("click", cargarSesion);
@@ -370,4 +405,5 @@ document.getElementById("btn-exportar-json").addEventListener("click", exportarJ
 
 aplicarTema(localStorage.getItem(TEMA_KEY) || "morado-negro");
 actualizarBadgeArea();
+renderizarPlan("1dia");
 renderizarTablero();

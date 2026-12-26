@@ -19,7 +19,7 @@
 
       <nav class="nav-group">
         <div class="nav-label">PRINCIPAL</div>
-        <button class="nav-item activa" data-vista="inicio" type="button">🏠 Inicio</button>
+        <button class="nav-item activa" data-vista="inicio" type="button">🏠 Inicio y plan</button>
         <button class="nav-item" data-vista="simulacro" type="button">📝 Simulacro</button>
         <button class="nav-item" data-vista="tablero" type="button">📊 Tablero y acumulado</button>
       </nav>
@@ -29,15 +29,15 @@
         <button class="nav-item filtro-eje" data-eje="all" type="button">📚 Todos los estamentos</button>
         <button class="nav-item filtro-eje" data-eje="lengua_castellana_disciplinar" type="button">✍️ Lengua Castellana (LuzD)</button>
         <button class="nav-item filtro-eje" data-eje="ciencias_sociales_disciplinar" type="button">🌍 Ciencias Sociales (Edwarm)</button>
-        <button class="nav-item filtro-eje" data-eje="comprension_lectora" type="button">📖 Comprensión Lectora</button>
-        <button class="nav-item filtro-eje" data-eje="aptitud_numerica" type="button">🔢 Aptitud Numérica</button>
-        <button class="nav-item filtro-eje" data-eje="pedagogia_normativa" type="button">⚖️ Pedagogía y Normativa</button>
+        <button class="nav-item filtro-eje" data-eje="comprension_lectora" type="button">📖 Lectura crítica</button>
+        <button class="nav-item filtro-eje" data-eje="aptitud_numerica" type="button">🔢 Razonamiento cuantitativo</button>
+        <button class="nav-item filtro-eje" data-eje="pedagogia_normativa" type="button">⚖️ Pedagogía y normativa</button>
         <button class="nav-item filtro-eje" data-eje="psicotecnica_blandas" type="button">🧠 Psicotécnica / Blandas</button>
       </nav>
 
       <nav class="nav-group">
-        <div class="nav-label">GUÍA</div>
-        <button class="nav-item" data-vista="guia" type="button">🎯 Estamentos del concurso</button>
+        <div class="nav-label">NORMATIVA Y CRITERIO</div>
+        <button class="nav-item" data-vista="normativa" type="button">📜 Normativa clave y casos</button>
       </nav>
 
       <div class="sidebar-stats">
@@ -67,36 +67,53 @@
       </header>
 
       <main class="content">
+        <!-- VISTA INICIO + PLAN POR TIEMPO -->
         <section id="vista-inicio" class="vista activa">
           <div class="hero-header">
             <h1>Simulacros Concurso Docente</h1>
-            <p>Rutas diferenciadas por área: <strong>Lengua Castellana</strong> para <strong>LuzD-León</strong> y <strong>Ciencias Sociales</strong> para <strong>Edwarm</strong>, con todos los estamentos de la prueba docente.</p>
+            <p>Preparación diferenciada para <strong>LuzD-León</strong> (<strong>Lengua Castellana</strong>) y <strong>Edwarm</strong> (<strong>Ciencias Sociales</strong>), cubriendo los estamentos clave de la prueba docente.</p>
           </div>
 
           <article class="hero-card">
-            <span class="badge-recomendado">◎ Sesión diferenciada por concursante</span>
-            <h2>Practicar sesión diaria</h2>
-            <p>Al seleccionar a <strong>LuzD-León</strong> se cargan las sesiones de <strong>Lengua Castellana</strong>; al seleccionar a <strong>Edwarm</strong> se cargan las sesiones de <strong>Ciencias Sociales</strong>.</p>
+            <span class="badge-recomendado">◎ Práctica diaria por sesiones</span>
+            <h2>Simulacro por sesión (10 preguntas o casos)</h2>
+            <p>Cada error muestra la explicación de inmediato para afianzar el criterio antes de pasar a la siguiente pregunta.</p>
             <div class="hero-meta">
-              Lengua Castellana · Ciencias Sociales · Comprensión Lectora · Aptitud Numérica · Pedagogía y Normativa · Psicotécnica / Blandas
+              Lengua Castellana · Ciencias Sociales · Lectura crítica · Razonamiento cuantitativo · Pedagogía y normativa · Psicotécnica / Blandas
             </div>
             <div class="hero-actions">
-              <button id="btn-ir-simulacro" class="btn-morado" type="button">Ir al simulacro</button>
-              <button id="btn-ir-tablero" class="btn-borde" type="button">Ver tablero acumulado</button>
+              <button id="btn-ir-simulacro" class="btn-morado" type="button">Empezar sesión ahora</button>
+              <button id="btn-ir-normativa" class="btn-borde" type="button">Ver normativa clave</button>
             </div>
           </article>
 
+          <div class="card-panel">
+            <div class="plan-header">
+              <div>
+                <h2>Tu plan de práctica</h2>
+                <p class="texto-muted">Organiza tu repaso según el tiempo disponible. Recuerda leer con atención cada enunciado y revisar las explicaciones de cada error.</p>
+              </div>
+              <div class="plan-pills" role="tablist" aria-label="Horizonte de estudio">
+                <button class="pill-plan activa" data-plan="1dia" type="button">Solo te queda 1 día</button>
+                <button class="pill-plan" data-plan="1semana" type="button">Tienes 1 semana</button>
+                <button class="pill-plan" data-plan="1mes" type="button">Tienes 1 mes</button>
+              </div>
+            </div>
+            <ol id="lista-plan" class="lista-pasos"></ol>
+          </div>
+
           <div class="acordeon-card">
             <button id="btn-acordeon" class="acordeon-trigger" type="button">
-              <span>Estamentos evaluados en el concurso docente y cómo funciona esta plataforma</span>
+              <span>Cómo funcionan las preguntas de juicio situacional y los estamentos de la prueba</span>
               <span id="icono-acordeon">▾</span>
             </button>
             <div id="contenido-acordeon" class="acordeon-body oculto">
-              <p>La prueba de ingreso al magisterio evalúa <strong>Componente Disciplinar</strong> (Lengua Castellana para LuzD-León y Ciencias Sociales para Edwarm), <strong>Comprensión Lectora</strong>, <strong>Aptitud Numérica</strong>, <strong>Pedagogía y Normativa Educativa</strong> y <strong>Prueba Psicotécnica / Competencias Blandas</strong>. Cada error muestra la explicación al instante y suma al tablero de cada participante.</p>
+              <p>En los casos situacionales del aula o la institución, varias alternativas pueden sonar razonables: la respuesta más acertada es la que <strong>cumple la norma, respeta el debido proceso y protege los derechos de los estudiantes</strong>, evitando respuestas extremas como sancionar de inmediato sin analizar o dejar pasar sin actuar. En razonamiento cuantitativo y lectura crítica, la mayoría de fallos provienen de leer rápido el enunciado o perder de vista la tesis/condición del problema.</p>
             </div>
           </div>
         </section>
 
+        <!-- VISTA SIMULACRO -->
         <section id="vista-simulacro" class="vista">
           <div class="card-panel">
             <div class="grid-controles">
@@ -151,6 +168,7 @@
           </div>
         </section>
 
+        <!-- VISTA TABLERO -->
         <section id="vista-tablero" class="vista">
           <div class="grid-dos">
             <div id="card-p1" class="card-panel"></div>
@@ -166,17 +184,56 @@
           </div>
         </section>
 
-        <section id="vista-guia" class="vista">
+        <!-- VISTA NORMATIVA CLAVE Y CASOS -->
+        <section id="vista-normativa" class="vista">
           <div class="card-panel">
-            <h2>Estamentos de la prueba de ingreso al concurso docente</h2>
-            <ul class="lista-estamentos">
-              <li><strong>Lengua Castellana (LuzD-León):</strong> comprensión y producción textual, análisis literario, pragmática, gramática, lingüística y didáctica de la lengua.</li>
-              <li><strong>Ciencias Sociales (Edwarm):</strong> historia, geografía, constitución política y democracia, ciudadanía, ordenamiento territorial y didáctica de las ciencias sociales.</li>
-              <li><strong>Comprensión Lectora:</strong> lectura literal, inferencial y crítica; identificación de tesis, argumentos, supuestos y postura del autor.</li>
-              <li><strong>Aptitud Numérica:</strong> razonamiento cuantitativo, porcentajes, proporciones, interpretación de datos y resolución de problemas.</li>
-              <li><strong>Pedagogía y Normativa Educativa:</strong> evaluación formativa, inclusión / DUA, convivencia escolar, proyectos pedagógicos y normativa docente.</li>
-              <li><strong>Prueba Psicotécnica / Competencias Blandas:</strong> ética profesional, resolución de conflictos, trabajo colaborativo y liderazgo educativo.</li>
+            <h2>Cómo responder casos situacionales</h2>
+            <p class="texto-muted">Lee cada situación pensando en cómo actuaría un docente que protege los derechos de los estudiantes, sigue los protocolos institucionales y respeta el debido proceso.</p>
+            <ul class="lista-normas-tips">
+              <li>Evita el extremo punitivo (sancionar de inmediato sin escuchar ni indagar) y el extremo permisivo (ignorar una situación que requiere acompañamiento o protocolo).</li>
+              <li>Relaciona cada caso con el contexto escolar y normativo: convivencia, evaluación formativa, inclusión y participación de la comunidad educativa.</li>
+              <li>En razonamiento cuantitativo y lectura crítica, verifica porcentajes, proporciones, tablas y afirmaciones inferenciales directamente contra el texto.</li>
             </ul>
+          </div>
+
+          <div class="card-panel">
+            <h2>Normativa clave que más aparece en el concurso docente</h2>
+            <div class="tabla-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Norma</th>
+                    <th>Tema central y aplicación práctica</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Ley 115 de 1994</strong></td>
+                    <td>Ley General de Educación, fines de la educación, PEI y gobierno escolar.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Decreto Ley 1278 de 2002</strong></td>
+                    <td>Estatuto de Profesionalización Docente, ingreso, funciones y evaluación.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Ley 1620 de 2013 y Decreto 1965 de 2013</strong></td>
+                    <td>Sistema Nacional de Convivencia Escolar, rutas de atención integral y prevención del acoso/violencia escolar.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Decreto 1290 de 2009</strong></td>
+                    <td>Evaluación del aprendizaje y promoción de los estudiantes en educación básica y media.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Decreto 1421 de 2017</strong></td>
+                    <td>Atención educativa a personas con discapacidad en el marco de la educación inclusiva y el PIAR.</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Decreto 1860 de 1994</strong></td>
+                    <td>Reglamentación de aspectos pedagógicos y organizativos (manual de convivencia, proyectos pedagógicos, jornada y gobierno escolar).</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
           </div>
         </section>
       </main>
