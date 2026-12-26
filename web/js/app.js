@@ -459,3 +459,18 @@ aplicarTema(localStorage.getItem(TEMA_KEY) || "morado-negro");
 actualizarBadgeArea();
 renderizarPlan("1dia");
 renderizarTablero();
+
+
+// Delegación segura de clics para opciones A-D (listaPreguntasDelegacion)
+document.getElementById("lista-preguntas").addEventListener("click", (ev) => {
+  const btn = ev.target.closest(".opcion-btn");
+  if (!btn || !sesionActual) return;
+  const qid = btn.getAttribute("data-qid");
+  const op = btn.getAttribute("data-op");
+  const preg = sesionActual.preguntas.find((p) => p.id === qid);
+  if (!preg) return;
+
+  respuestasUsuario[qid] = op;
+  actualizarTarjetaPregunta(preg, op);
+  actualizarProgreso();
+});
