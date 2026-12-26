@@ -799,3 +799,104 @@ th { color: var(--muted); }
   font-size: 0.92rem;
   font-family: inherit;
 }
+
+/* Mejora estética en presentación de preguntas */
+.pregunta-card {
+  padding: 1.35rem 1.45rem;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.22);
+}
+
+.pregunta-tags {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.9rem;
+}
+
+.tag-codigo {
+  background: var(--surface-2);
+  color: var(--muted);
+  border: 1px solid var(--border);
+  padding: 0.2rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.tag-subtema {
+  background: var(--purple-soft);
+  color: var(--purple-bright);
+  border: 1px solid rgba(168, 85, 247, 0.38);
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.enunciado-caso {
+  margin: 0 0 0.85rem;
+  padding: 0.9rem 1.05rem;
+  background: var(--surface-2);
+  border-left: 3px solid var(--purple);
+  border-radius: 0 10px 10px 0;
+  font-size: 0.98rem;
+  line-height: 1.62;
+  color: var(--text);
+}
+
+.enunciado-pregunta {
+  margin: 0 0 1rem;
+  font-size: 1.04rem;
+  font-weight: 700;
+  line-height: 1.48;
+  color: var(--text);
+}
+
+.opcion-btn {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 0.75rem 0.95rem;
+  border-radius: 10px;
+  transition: border-color 0.15s ease, transform 0.1s ease, background 0.15s ease;
+}
+
+.opcion-btn:hover {
+  transform: translateY(-1px);
+}
+
+.opcion-letra {
+  flex-shrink: 0;
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+  background: var(--purple-soft);
+  color: var(--purple-bright);
+  border: 1px solid rgba(168, 85, 247, 0.45);
+  display: grid;
+  place-items: center;
+  font-size: 0.82rem;
+  font-weight: 800;
+  margin-top: 1px;
+}
+
+.opcion-btn.ok .opcion-letra {
+  background: var(--ok-border);
+  color: #052e16;
+  border-color: var(--ok-border);
+}
+
+.opcion-btn.err .opcion-letra {
+  background: var(--err-border);
+  color: #fff;
+  border-color: var(--err-border);
+}
+
+.opcion-texto {
+  flex: 1;
+  line-height: 1.45;
+  font-weight: 500;
+}
