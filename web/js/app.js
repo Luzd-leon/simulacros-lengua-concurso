@@ -180,7 +180,8 @@ function actualizarTarjetaPregunta(preg, opElegida) {
   } else {
     const exp = extraerExplicacion(explicacionesMdActual, preg.numero, preg.id);
     retro.className = "retro err";
-    retro.innerHTML = `<strong>Incorrecto.</strong> Elegiste <strong>${opElegida}</strong>, la correcta es <strong>${preg.respuesta_correcta}</strong>.<br/>${exp}`;
+    activarAnimacionError();
+    retro.innerHTML = <strong>Incorrecto.</strong> Elegiste <strong>${opElegida}</strong>, la correcta es <strong>${preg.respuesta_correcta}</strong>.<br/>${exp}`;
   }
 }
 
@@ -474,3 +475,21 @@ document.getElementById("lista-preguntas").addEventListener("click", (ev) => {
   actualizarTarjetaPregunta(preg, op);
   actualizarProgreso();
 });
+
+let timerLlanto = null;
+function activarAnimacionError() {
+  const box = document.getElementById("llanto-error");
+  const msg = document.getElementById("mensaje-llanto");
+  if (!box) return;
+  const frasesErr = [
+    "¡Sniff! Esa no era, revisa la pista de abajo.",
+    "¡Ay! El bebé llora un poquito, pero tú puedes.",
+    "¡A revisar! Lee la explicación y sigue avanzando."
+  ];
+  if (msg) msg.textContent = frasesErr[Math.floor(Math.random() * frasesErr.length)];
+  box.classList.remove("oculto");
+  if (timerLlanto) clearTimeout(timerLlanto);
+  timerLlanto = setTimeout(() => {
+    box.classList.add("oculto");
+  }, 2400);
+}

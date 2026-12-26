@@ -648,3 +648,145 @@ th { color: var(--muted); }
   }
   .sidebar.abierta { left: 0; }
 }
+
+
+/* Animación al fallar: bebé sentado llorando */
+.toast-llanto {
+  position: fixed;
+  left: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 90;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  background: linear-gradient(145deg, #271022, #140a16);
+  color: #ffe4e6;
+  border: 2px solid #f43f5e;
+  box-shadow: 0 12px 30px rgba(244, 63, 94, 0.32);
+  border-radius: 14px;
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+}
+
+.escenario-llanto {
+  width: 64px;
+  height: 74px;
+  border-radius: 10px;
+  background: radial-gradient(circle at top, #4c1434, #140914 78%);
+  border: 1px solid rgba(251, 113, 133, 0.45);
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.baby-llanto {
+  position: relative;
+  width: 44px;
+  height: 54px;
+  animation: sollozoCuerpo 0.6s ease-in-out infinite;
+}
+
+.baby-cabeza-llanto {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #ffe4c4, #e5a978 80%);
+  margin: 0 auto;
+  position: relative;
+}
+
+.baby-ojos-llanto {
+  display: flex;
+  justify-content: space-between;
+  padding: 7px 4px 0;
+  font-size: 0.65rem;
+  font-weight: 800;
+  color: #1e1b4b;
+  line-height: 1;
+}
+
+.ojo-llanto {
+  position: relative;
+  display: inline-block;
+}
+
+.lagrima {
+  position: absolute;
+  top: 9px;
+  left: 2px;
+  width: 4px;
+  height: 7px;
+  border-radius: 0 0 999px 999px;
+  background: #38bdf8;
+  animation: caerLagrima 0.85s linear infinite;
+}
+
+.lagrima-der {
+  animation-delay: 0.35s;
+}
+
+.boca-llanto {
+  width: 9px;
+  height: 5px;
+  border-radius: 9px 9px 2px 2px;
+  background: #be123c;
+  margin: 2px auto 0;
+}
+
+.baby-torso-sentado {
+  width: 18px;
+  height: 13px;
+  background: #f8fafc;
+  border-radius: 6px;
+  margin: 1px auto 0;
+  position: relative;
+}
+
+.baby-brazo-llanto {
+  position: absolute;
+  top: 2px;
+  width: 10px;
+  height: 5px;
+  border-radius: 999px;
+  background: #f4c298;
+}
+
+.baby-brazo-llanto.izq {
+  left: -7px;
+  transform: rotate(22deg);
+}
+
+.baby-brazo-llanto.der {
+  right: -7px;
+  transform: rotate(-22deg);
+}
+
+.baby-piernas-sentado {
+  display: flex;
+  justify-content: center;
+  gap: 3px;
+  margin-top: 1px;
+}
+
+.pierna-sentada {
+  width: 13px;
+  height: 6px;
+  border-radius: 999px;
+  background: #f4c298;
+}
+
+.toast-llanto-texto { display: flex; flex-direction: column; gap: 0.15rem; font-size: 0.85rem; }
+.toast-llanto-texto strong { color: #fda4af; font-size: 0.92rem; }
+.toast-llanto-texto span { color: #fecdd3; }
+
+@keyframes sollozoCuerpo {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  25% { transform: translateY(2px) rotate(-3deg); }
+  75% { transform: translateY(2px) rotate(3deg); }
+}
+
+@keyframes caerLagrima {
+  0% { transform: translateY(0px); opacity: 1; }
+  100% { transform: translateY(11px); opacity: 0; }
+}
