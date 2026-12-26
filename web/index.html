@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Concurso Docente · Lengua Castellana y Ciencias Sociales</title>
-  <link rel="stylesheet" href="css/estilos.css?v=estetica1" />
+  <link rel="stylesheet" href="css/estilos.css?v=pres1" />
 </head>
 <body>
   <div class="app-shell">
@@ -87,6 +87,22 @@
               <button id="btn-ir-banco" class="btn-borde" type="button">Explorar banco de preguntas</button>
             </div>
           </article>
+
+          
+          <div id="bloque-ruta-concurso" class="card-panel">
+            <div class="tabs-modalidad" role="tablist" aria-label="Modalidad del concurso">
+              <button class="tab-modalidad activa" data-modalidad="ingreso" type="button">Concurso de ingreso</button>
+              <button class="tab-modalidad" data-modalidad="ascenso" type="button">Ascenso y reubicación</button>
+            </div>
+
+            <div class="ruta-estudio-box">
+              <h3 id="titulo-ruta-concurso" class="ruta-estudio-titulo">Ruta de estudio: 8 o 12 semanas</h3>
+              <p id="desc-ruta-concurso" class="ruta-estudio-desc">Qué evalúa cada componente de la prueba, cuánto pesa en el puntaje y plan semanal con práctica, simulacros y repaso.</p>
+              <div class="ruta-estudio-acciones">
+                <button id="btn-ver-ruta" class="btn-morado" type="button">Ver mi ruta de estudio</button>
+              </div>
+            </div>
+          </div>
 
           <div class="card-panel">
             <div class="plan-header">
@@ -329,7 +345,7 @@
     </div>
   </div>
 
-  <script src="js/app.js?v=estetica1"></script>
+  <script src="js/app.js?v=pres1"></script>
   <!-- Animación retro al fallar: bebé sentado llorando -->
   <div id="llanto-error" class="toast-llanto oculto" role="status" aria-live="polite">
     <div class="escenario-llanto">

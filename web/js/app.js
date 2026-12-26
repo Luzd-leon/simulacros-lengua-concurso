@@ -75,7 +75,8 @@ function barajarLista(arr) {
   return copia;
 }
 
-function aplicarTema(tema) {
+function configurarModalidadRuta();
+  aplicarTema(tema) {
   document.documentElement.setAttribute("data-tema", tema);
   localStorage.setItem(TEMA_KEY, tema);
   const btn = document.getElementById("btn-tema");
@@ -513,7 +514,8 @@ function initApp() {
 
   document.getElementById("btn-tema")?.addEventListener("click", () => {
     const actual = document.documentElement.getAttribute("data-tema");
-    aplicarTema(actual === "claro" ? "morado-negro" : "claro");
+    configurarModalidadRuta();
+  aplicarTema(actual === "claro" ? "morado-negro" : "claro");
   });
 
   document.getElementById("btn-menu")?.addEventListener("click", () => {
@@ -571,6 +573,7 @@ function initApp() {
     actualizarProgreso();
   });
 
+  configurarModalidadRuta();
   aplicarTema(localStorage.getItem(TEMA_KEY) || "morado-negro");
   actualizarBadgeArea();
   renderizarPlan("1dia");
@@ -581,4 +584,44 @@ if (document.readyState === "loading") {
   document.addEventListener("DOMContentLoaded", initApp);
 } else {
   initApp();
+}
+
+
+const RUTAS_MODALIDAD = {
+  ingreso: {
+    titulo: "Ruta de estudio: 8 o 12 semanas",
+    desc: "Qué evalúa cada componente de la prueba, cuánto pesa en el puntaje y plan semanal con práctica, simulacros y repaso.",
+    plan: "1semana"
+  },
+  ascenso: {
+    titulo: "Ruta de ascenso y reubicación: 8 o 12 semanas",
+    desc: "Enfoque en práctica pedagógica en aula, normativa educativa vigente, evaluación formativa y análisis de casos con retroalimentación.",
+    plan: "1mes"
+  }
+};
+
+function configurarModalidadRuta() {
+  const tabs = document.querySelectorAll(".tab-modalidad");
+  const tit = document.getElementById("titulo-ruta-concurso");
+  const desc = document.getElementById("desc-ruta-concurso");
+  const btnVer = document.getElementById("btn-ver-ruta");
+  if (!tabs.length || !tit || !desc) return;
+
+  tabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+      const mod = tab.getAttribute("data-modalidad") || "ingreso";
+      const cfg = RUTAS_MODALIDAD[mod] || RUTAS_MODALIDAD.ingreso;
+      tabs.forEach((t) => t.classList.toggle("activa", t === tab));
+      tit.textContent = cfg.titulo;
+      desc.textContent = cfg.desc;
+      if (typeof renderizarPlan === "function") renderizarPlan(cfg.plan);
+    });
+  });
+
+  if (btnVer) {
+    btnVer.addEventListener("click", () => {
+      const planEl = document.getElementById("lista-plan");
+      if (planEl) planEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+  }
 }
