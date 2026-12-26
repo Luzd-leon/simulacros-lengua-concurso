@@ -7,27 +7,6 @@
   "preguntas": [
     {
       "numero": 1,
-      "id": "CS-HIST-07-01",
-      "eje": "ciencias_sociales_disciplinar",
-      "area": "Ciencias Sociales",
-      "participante_sugerido": "p2",
-      "enunciado": "[SESION-07 · Caso 1] Un proceso histórico regional evidencia tensiones entre el modelo agrario tradicional y la expansión urbana sin planeación territorial. ¿Qué análisis histórico permite comprender mejor este fenómeno?",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "opciones_detalle": {
-        "A": "A. Asume una postura descriptiva superficial sin contrastar actores, derechos ni contextos territoriales.",
-        "B": "B. Aplica una regla de forma rígida o permisiva sin evaluar el impacto en la convivencia y los derechos.",
-        "C": "C. Relaciona estructuras económicas de larga duración con transformaciones territoriales y sociales.",
-        "D": "D. Desconoce la relación entre la normativa, la participación ciudadana y las decisiones en el aula o territorio."
-      },
-      "respuesta_correcta": "C"
-    },
-    {
-      "numero": 2,
       "id": "CS-GEO-07-02",
       "eje": "ciencias_sociales_disciplinar",
       "area": "Ciencias Sociales",
@@ -48,49 +27,7 @@
       "respuesta_correcta": "B"
     },
     {
-      "numero": 3,
-      "id": "CS-CONST-07-03",
-      "eje": "ciencias_sociales_disciplinar",
-      "area": "Ciencias Sociales",
-      "participante_sugerido": "p2",
-      "enunciado": "[SESION-07 · Caso 3] En un cabildo abierto local, la ciudadanía solicita rendición de cuentas sobre la inversión de recursos públicos en infraestructura escolar. ¿Qué principio constitucional se activa principalmente?",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "opciones_detalle": {
-        "A": "A. Vincula la participación ciudadana y el control social con la transparencia en la gestión pública.",
-        "B": "B. Desconoce la relación entre la normativa, la participación ciudadana y las decisiones en el aula o territorio.",
-        "C": "C. Reduce el problema a un dato aislado o una medida extrema sin analizar causas estructurales ni el debido proceso.",
-        "D": "D. Asume una postura descriptiva superficial sin contrastar actores, derechos ni contextos territoriales."
-      },
-      "respuesta_correcta": "A"
-    },
-    {
-      "numero": 4,
-      "id": "CS-CIUD-07-04",
-      "eje": "ciencias_sociales_disciplinar",
-      "area": "Ciencias Sociales",
-      "participante_sugerido": "p2",
-      "enunciado": "[SESION-07 · Caso 4] Ante un conflicto en una institución educativa por el uso de espacios comunes entre distintos grupos estudiantiles, ¿qué enfoque de competencias ciudadanas favorece una solución democrática?",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "opciones_detalle": {
-        "A": "A. Reduce el problema a un dato aislado o una medida extrema sin analizar causas estructurales ni el debido proceso.",
-        "B": "B. Asume una postura descriptiva superficial sin contrastar actores, derechos ni contextos territoriales.",
-        "C": "C. Aplica una regla de forma rígida o permisiva sin evaluar el impacto en la convivencia y los derechos.",
-        "D": "D. Promueve el diálogo deliberativo, la empatía y la construcción de acuerdos normativos."
-      },
-      "respuesta_correcta": "D"
-    },
-    {
-      "numero": 5,
+      "numero": 2,
       "id": "CS-DID-07-05",
       "eje": "ciencias_sociales_disciplinar",
       "area": "Ciencias Sociales",
@@ -111,49 +48,7 @@
       "respuesta_correcta": "B"
     },
     {
-      "numero": 6,
-      "id": "CL-LECT-07-06",
-      "eje": "comprension_lectora",
-      "area": "Ciencias Sociales",
-      "participante_sugerido": "p2",
-      "enunciado": "[SESION-07 · Caso 6] En un ensayo sobre desarrollo sostenible, el autor contrasta el crecimiento económico inmediato con la preservación de los ecosistemas estratégicos. ¿Cuál es la postura crítica del autor?",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "opciones_detalle": {
-        "A": "A. Aplica una regla de forma rígida o permisiva sin evaluar el impacto en la convivencia y los derechos.",
-        "B": "B. Desconoce la relación entre la normativa, la participación ciudadana y las decisiones en el aula o territorio.",
-        "C": "C. Cuestiona el crecimiento desconectado de los límites ambientales y de la equidad intergeneracional.",
-        "D": "D. Reduce el problema a un dato aislado o una medida extrema sin analizar causas estructurales ni el debido proceso."
-      },
-      "respuesta_correcta": "C"
-    },
-    {
-      "numero": 7,
-      "id": "AN-NUM-07-07",
-      "eje": "aptitud_numerica",
-      "area": "Ciencias Sociales",
-      "participante_sugerido": "p2",
-      "enunciado": "[SESION-07 · Caso 7] Si el presupuesto de un proyecto comunitario se distribuye en 40% para formación, 35% para materiales y el resto para seguimiento, ¿qué porcentaje corresponde a seguimiento?",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "opciones_detalle": {
-        "A": "A. Calcula el complemento respecto al 100%: 100% - (40% + 35%) = 25%.",
-        "B": "B. Desconoce la relación entre la normativa, la participación ciudadana y las decisiones en el aula o territorio.",
-        "C": "C. Reduce el problema a un dato aislado o una medida extrema sin analizar causas estructurales ni el debido proceso.",
-        "D": "D. Asume una postura descriptiva superficial sin contrastar actores, derechos ni contextos territoriales."
-      },
-      "respuesta_correcta": "A"
-    },
-    {
-      "numero": 8,
+      "numero": 3,
       "id": "PN-NORM-07-08",
       "eje": "pedagogia_normativa",
       "area": "Ciencias Sociales",
@@ -174,28 +69,7 @@
       "respuesta_correcta": "D"
     },
     {
-      "numero": 9,
-      "id": "PS-BLAN-07-09",
-      "eje": "psicotecnica_blandas",
-      "area": "Ciencias Sociales",
-      "participante_sugerido": "p2",
-      "enunciado": "[SESION-07 · Caso 9] Durante una reunión de área se presenta un desacuerdo sobre el cronograma de actividades institucionales. ¿Qué actitud evidencia liderazgo pedagógico y trabajo colaborativo? (Caso de juicio situacional: identifica la actuación más ajustada a la norma, al debido proceso y a los derechos del estudiante).",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "opciones_detalle": {
-        "A": "A. Asume una postura descriptiva superficial sin contrastar actores, derechos ni contextos territoriales.",
-        "B": "B. Escucha las posturas del equipo, busca puntos comunes y orienta la decisión hacia el bien común.",
-        "C": "C. Aplica una regla de forma rígida o permisiva sin evaluar el impacto en la convivencia y los derechos.",
-        "D": "D. Desconoce la relación entre la normativa, la participación ciudadana y las decisiones en el aula o territorio."
-      },
-      "respuesta_correcta": "B"
-    },
-    {
-      "numero": 10,
+      "numero": 4,
       "id": "CS-TERR-07-10",
       "eje": "ciencias_sociales_disciplinar",
       "area": "Ciencias Sociales",
@@ -214,6 +88,132 @@
         "D": "D. Reduce el problema a un dato aislado o una medida extrema sin analizar causas estructurales ni el debido proceso."
       },
       "respuesta_correcta": "C"
+    },
+    {
+      "numero": 5,
+      "id": "CL-LECT-07-06",
+      "eje": "comprension_lectora",
+      "area": "Ciencias Sociales",
+      "participante_sugerido": "p2",
+      "enunciado": "[SESION-07 · Caso 6] En un ensayo sobre desarrollo sostenible, el autor contrasta el crecimiento económico inmediato con la preservación de los ecosistemas estratégicos. ¿Cuál es la postura crítica del autor?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Aplica una regla de forma rígida o permisiva sin evaluar el impacto en la convivencia y los derechos.",
+        "B": "B. Desconoce la relación entre la normativa, la participación ciudadana y las decisiones en el aula o territorio.",
+        "C": "C. Cuestiona el crecimiento desconectado de los límites ambientales y de la equidad intergeneracional.",
+        "D": "D. Reduce el problema a un dato aislado o una medida extrema sin analizar causas estructurales ni el debido proceso."
+      },
+      "respuesta_correcta": "C"
+    },
+    {
+      "numero": 6,
+      "id": "CS-HIST-07-01",
+      "eje": "ciencias_sociales_disciplinar",
+      "area": "Ciencias Sociales",
+      "participante_sugerido": "p2",
+      "enunciado": "[SESION-07 · Caso 1] Un proceso histórico regional evidencia tensiones entre el modelo agrario tradicional y la expansión urbana sin planeación territorial. ¿Qué análisis histórico permite comprender mejor este fenómeno?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Asume una postura descriptiva superficial sin contrastar actores, derechos ni contextos territoriales.",
+        "B": "B. Aplica una regla de forma rígida o permisiva sin evaluar el impacto en la convivencia y los derechos.",
+        "C": "C. Relaciona estructuras económicas de larga duración con transformaciones territoriales y sociales.",
+        "D": "D. Desconoce la relación entre la normativa, la participación ciudadana y las decisiones en el aula o territorio."
+      },
+      "respuesta_correcta": "C"
+    },
+    {
+      "numero": 7,
+      "id": "CS-CIUD-07-04",
+      "eje": "ciencias_sociales_disciplinar",
+      "area": "Ciencias Sociales",
+      "participante_sugerido": "p2",
+      "enunciado": "[SESION-07 · Caso 4] Ante un conflicto en una institución educativa por el uso de espacios comunes entre distintos grupos estudiantiles, ¿qué enfoque de competencias ciudadanas favorece una solución democrática?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Reduce el problema a un dato aislado o una medida extrema sin analizar causas estructurales ni el debido proceso.",
+        "B": "B. Asume una postura descriptiva superficial sin contrastar actores, derechos ni contextos territoriales.",
+        "C": "C. Aplica una regla de forma rígida o permisiva sin evaluar el impacto en la convivencia y los derechos.",
+        "D": "D. Promueve el diálogo deliberativo, la empatía y la construcción de acuerdos normativos."
+      },
+      "respuesta_correcta": "D"
+    },
+    {
+      "numero": 8,
+      "id": "AN-NUM-07-07",
+      "eje": "aptitud_numerica",
+      "area": "Ciencias Sociales",
+      "participante_sugerido": "p2",
+      "enunciado": "[SESION-07 · Caso 7] Si el presupuesto de un proyecto comunitario se distribuye en 40% para formación, 35% para materiales y el resto para seguimiento, ¿qué porcentaje corresponde a seguimiento?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Calcula el complemento respecto al 100%: 100% - (40% + 35%) = 25%.",
+        "B": "B. Desconoce la relación entre la normativa, la participación ciudadana y las decisiones en el aula o territorio.",
+        "C": "C. Reduce el problema a un dato aislado o una medida extrema sin analizar causas estructurales ni el debido proceso.",
+        "D": "D. Asume una postura descriptiva superficial sin contrastar actores, derechos ni contextos territoriales."
+      },
+      "respuesta_correcta": "A"
+    },
+    {
+      "numero": 9,
+      "id": "CS-CONST-07-03",
+      "eje": "ciencias_sociales_disciplinar",
+      "area": "Ciencias Sociales",
+      "participante_sugerido": "p2",
+      "enunciado": "[SESION-07 · Caso 3] En un cabildo abierto local, la ciudadanía solicita rendición de cuentas sobre la inversión de recursos públicos en infraestructura escolar. ¿Qué principio constitucional se activa principalmente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Vincula la participación ciudadana y el control social con la transparencia en la gestión pública.",
+        "B": "B. Desconoce la relación entre la normativa, la participación ciudadana y las decisiones en el aula o territorio.",
+        "C": "C. Reduce el problema a un dato aislado o una medida extrema sin analizar causas estructurales ni el debido proceso.",
+        "D": "D. Asume una postura descriptiva superficial sin contrastar actores, derechos ni contextos territoriales."
+      },
+      "respuesta_correcta": "A"
+    },
+    {
+      "numero": 10,
+      "id": "PS-BLAN-07-09",
+      "eje": "psicotecnica_blandas",
+      "area": "Ciencias Sociales",
+      "participante_sugerido": "p2",
+      "enunciado": "[SESION-07 · Caso 9] Durante una reunión de área se presenta un desacuerdo sobre el cronograma de actividades institucionales. ¿Qué actitud evidencia liderazgo pedagógico y trabajo colaborativo? (Caso de juicio situacional: identifica la actuación más ajustada a la norma, al debido proceso y a los derechos del estudiante).",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Asume una postura descriptiva superficial sin contrastar actores, derechos ni contextos territoriales.",
+        "B": "B. Escucha las posturas del equipo, busca puntos comunes y orienta la decisión hacia el bien común.",
+        "C": "C. Aplica una regla de forma rígida o permisiva sin evaluar el impacto en la convivencia y los derechos.",
+        "D": "D. Desconoce la relación entre la normativa, la participación ciudadana y las decisiones en el aula o territorio."
+      },
+      "respuesta_correcta": "B"
     }
   ]
 }

@@ -24,66 +24,9 @@
     },
     {
       "numero": 2,
-      "id": "LC-05",
-      "eje": "lengua_castellana_disciplinar",
-      "enunciado": "La cohesión léxica mediante repetición sinonímica o hiperonimia sirve principalmente para:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "C",
-      "opciones_detalle": {
-        "A": "A. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "B": "B. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "C": "C. Mantener el hilo referencial sin caer en repeticiones mecánicas pesadas.",
-        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
-      }
-    },
-    {
-      "numero": 3,
-      "id": "LC-06",
-      "eje": "lengua_castellana_disciplinar",
-      "enunciado": "En un texto expositivo, la progresión temática de tema constante se caracteriza porque:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "A",
-      "opciones_detalle": {
-        "A": "A. Un mismo tema base reaparece y recibe distintos remas o informaciones nuevas.",
-        "B": "B. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "C": "C. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "D": "D. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central."
-      }
-    },
-    {
-      "numero": 4,
-      "id": "PED-04",
-      "eje": "pedagogia_didactica_y_casos",
-      "enunciado": "Un estudiante de 7.º bloquea su escritura cuando le piden 'redactar tres páginas de una vez'. ¿Qué estrategia pedagógica resulta más pertinente?",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "D",
-      "opciones_detalle": {
-        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "B": "B. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "D": "D. Andamiaje por etapas: lluvia de ideas, esquema breve, borradores cortos y revisión guiada."
-      }
-    },
-    {
-      "numero": 5,
-      "id": "PED-05",
-      "eje": "pedagogia_didactica_y_casos",
-      "enunciado": "Si un estudiante con dificultades de atención necesita consignas claras y fragmentadas, el docente debe:",
+      "id": "NOR-03",
+      "eje": "normatividad_educativa_y_proceso",
+      "enunciado": "La Ley General de Educación en Colombia corresponde a:",
       "opciones": [
         "A",
         "B",
@@ -92,33 +35,14 @@
       ],
       "respuesta_correcta": "B",
       "opciones_detalle": {
-        "A": "A. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "B": "B. Entregar instrucciones breves, secuenciadas y verificables, acompañando el inicio de la tarea.",
-        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "D": "D. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo."
+        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
+        "B": "B. La Ley 115 de 1994 establece las normas generales del servicio público educativo.",
+        "C": "C. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
+        "D": "D. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo."
       }
     },
     {
-      "numero": 6,
-      "id": "PED-06",
-      "eje": "pedagogia_didactica_y_casos",
-      "enunciado": "Frente a un desacuerdo verbal entre dos compañeros durante un debate en clase, el enfoque pedagógico más formativo es:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "A",
-      "opciones_detalle": {
-        "A": "A. Detener la descalificación, reconducir hacia argumentos basados en evidencias y promover escucha activa.",
-        "B": "B. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "C": "C. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
-      }
-    },
-    {
-      "numero": 7,
+      "numero": 3,
       "id": "NOR-02B",
       "eje": "normatividad_educativa_y_proceso",
       "enunciado": "El Manual de Funciones, Requisitos y Competencias para Directivos Docentes y Docentes del sector oficial fue adoptado mediante:",
@@ -137,10 +61,48 @@
       }
     },
     {
-      "numero": 8,
-      "id": "NOR-03",
-      "eje": "normatividad_educativa_y_proceso",
-      "enunciado": "La Ley General de Educación en Colombia corresponde a:",
+      "numero": 4,
+      "id": "CB-04",
+      "eje": "competencias_basicas_y_lectura_critica",
+      "enunciado": "Si un curso de 30 estudiantes reduce de 12 a 6 los que tienen dificultades de lectura literal, ¿qué porcentaje de estudiantes superó esa dificultad en el grupo?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A",
+      "opciones_detalle": {
+        "A": "A. Pasaron de 12 a 6 (6 estudiantes menos), lo que equivale al 20% del total de 30 estudiantes.",
+        "B": "B. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "C": "C. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
+        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
+      }
+    },
+    {
+      "numero": 5,
+      "id": "LC-06",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "En un texto expositivo, la progresión temática de tema constante se caracteriza porque:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A",
+      "opciones_detalle": {
+        "A": "A. Un mismo tema base reaparece y recibe distintos remas o informaciones nuevas.",
+        "B": "B. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
+        "C": "C. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
+        "D": "D. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central."
+      }
+    },
+    {
+      "numero": 6,
+      "id": "PED-05",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Si un estudiante con dificultades de atención necesita consignas claras y fragmentadas, el docente debe:",
       "opciones": [
         "A",
         "B",
@@ -149,10 +111,48 @@
       ],
       "respuesta_correcta": "B",
       "opciones_detalle": {
-        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "B": "B. La Ley 115 de 1994 establece las normas generales del servicio público educativo.",
-        "C": "C. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "D": "D. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo."
+        "A": "A. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
+        "B": "B. Entregar instrucciones breves, secuenciadas y verificables, acompañando el inicio de la tarea.",
+        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "D": "D. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo."
+      }
+    },
+    {
+      "numero": 7,
+      "id": "LC-05",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "La cohesión léxica mediante repetición sinonímica o hiperonimia sirve principalmente para:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "C",
+      "opciones_detalle": {
+        "A": "A. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "B": "B. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
+        "C": "C. Mantener el hilo referencial sin caer en repeticiones mecánicas pesadas.",
+        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
+      }
+    },
+    {
+      "numero": 8,
+      "id": "PED-06",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Frente a un desacuerdo verbal entre dos compañeros durante un debate en clase, el enfoque pedagógico más formativo es:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A",
+      "opciones_detalle": {
+        "A": "A. Detener la descalificación, reconducir hacia argumentos basados en evidencias y promover escucha activa.",
+        "B": "B. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "C": "C. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
+        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
       }
     },
     {
@@ -176,21 +176,21 @@
     },
     {
       "numero": 10,
-      "id": "CB-04",
-      "eje": "competencias_basicas_y_lectura_critica",
-      "enunciado": "Si un curso de 30 estudiantes reduce de 12 a 6 los que tienen dificultades de lectura literal, ¿qué porcentaje de estudiantes superó esa dificultad en el grupo?",
+      "id": "PED-04",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Un estudiante de 7.º bloquea su escritura cuando le piden 'redactar tres páginas de una vez'. ¿Qué estrategia pedagógica resulta más pertinente?",
       "opciones": [
         "A",
         "B",
         "C",
         "D"
       ],
-      "respuesta_correcta": "A",
+      "respuesta_correcta": "D",
       "opciones_detalle": {
-        "A": "A. Pasaron de 12 a 6 (6 estudiantes menos), lo que equivale al 20% del total de 30 estudiantes.",
-        "B": "B. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "C": "C. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
+        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
+        "B": "B. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
+        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "D": "D. Andamiaje por etapas: lluvia de ideas, esquema breve, borradores cortos y revisión guiada."
       }
     }
   ]

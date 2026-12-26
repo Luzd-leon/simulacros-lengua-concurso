@@ -5,158 +5,6 @@
   "preguntas": [
     {
       "numero": 1,
-      "id": "LC-07",
-      "eje": "lengua_castellana_disciplinar",
-      "enunciado": "Cuando un poema atribuye sentimientos humanos a la lluvia o al viento que 'lloran sobre el tejado', predomina:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "B",
-      "opciones_detalle": {
-        "A": "A. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "B": "B. La prosopopeya o personificación asigna rasgos humanos a entidades inanimadas.",
-        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "D": "D. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo."
-      }
-    },
-    {
-      "numero": 2,
-      "id": "LC-08",
-      "eje": "lengua_castellana_disciplinar",
-      "enunciado": "En narratología, un narrador homodiegético que relata desde el interior de la historia pero sin omnisciencia absoluta se diferencia del heterodiegético porque:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "C",
-      "opciones_detalle": {
-        "A": "A. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "B": "B. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "C": "C. Participa como personaje o testigo dentro del mundo narrado, con perspectiva situada.",
-        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
-      }
-    },
-    {
-      "numero": 3,
-      "id": "LC-09",
-      "eje": "lengua_castellana_disciplinar",
-      "enunciado": "El diálogo intertextual ocurre cuando un texto:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "A",
-      "opciones_detalle": {
-        "A": "A. Retoma, transforma, parodia o conversa explícita o implícitamente con otros textos previos.",
-        "B": "B. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "C": "C. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "D": "D. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central."
-      }
-    },
-    {
-      "numero": 4,
-      "id": "PED-07",
-      "eje": "pedagogia_didactica_y_casos",
-      "enunciado": "Al articular Estándares Básicos de Competencias y DBA en una unidad de Lengua Castellana, el docente debe:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "D",
-      "opciones_detalle": {
-        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "B": "B. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "D": "D. Alinear metas de aprendizaje, evidencias y actividades con el desarrollo progresivo de las competencias del lenguaje."
-      }
-    },
-    {
-      "numero": 5,
-      "id": "PED-08",
-      "eje": "pedagogia_didactica_y_casos",
-      "enunciado": "En un proyecto de periodismo escolar en grado 9.º, contrastar noticias de distintos medios desarrolla principalmente:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "B",
-      "opciones_detalle": {
-        "A": "A. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "B": "B. Lectura crítica, detección de sesgos, selección de fuentes y postura argumentativa.",
-        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "D": "D. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo."
-      }
-    },
-    {
-      "numero": 6,
-      "id": "PED-09",
-      "eje": "pedagogia_didactica_y_casos",
-      "enunciado": "Si al cerrar una secuencia didáctica la mayoría no domina la estructura del texto argumentativo, la decisión más coherente es:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "A",
-      "opciones_detalle": {
-        "A": "A. Replantear una intervención de refuerzo focalizada en los puntos críticos antes de avanzar.",
-        "B": "B. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "C": "C. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
-      }
-    },
-    {
-      "numero": 7,
-      "id": "NOR-04",
-      "eje": "normatividad_educativa_y_proceso",
-      "enunciado": "El Decreto Único Reglamentario del Sector Educación en Colombia es el:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "C",
-      "opciones_detalle": {
-        "A": "A. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "B": "B. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "C": "C. Decreto 1075 de 2015, que compila la reglamentación del sector educativo.",
-        "D": "D. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central."
-      }
-    },
-    {
-      "numero": 8,
-      "id": "NOR-05",
-      "eje": "normatividad_educativa_y_proceso",
-      "enunciado": "En el proceso de selección para Bogotá D.C. (Acuerdo No. 270 de 2026), la inscripción y consulta de la OPEC se gestionan en:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "B",
-      "opciones_detalle": {
-        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "B": "B. La plataforma SIMO de la Comisión Nacional del Servicio Civil (CNSC).",
-        "C": "C. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "D": "D. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo."
-      }
-    },
-    {
-      "numero": 9,
       "id": "CB-05",
       "eje": "competencias_basicas_y_lectura_critica",
       "enunciado": "Si un texto sostiene que una medida es justa solo porque la aprobó la mayoría, sin examinar derechos fundamentales, incurre en:",
@@ -175,7 +23,140 @@
       }
     },
     {
-      "numero": 10,
+      "numero": 2,
+      "id": "LC-07",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "Cuando un poema atribuye sentimientos humanos a la lluvia o al viento que 'lloran sobre el tejado', predomina:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B",
+      "opciones_detalle": {
+        "A": "A. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
+        "B": "B. La prosopopeya o personificación asigna rasgos humanos a entidades inanimadas.",
+        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "D": "D. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo."
+      }
+    },
+    {
+      "numero": 3,
+      "id": "PED-08",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "En un proyecto de periodismo escolar en grado 9.º, contrastar noticias de distintos medios desarrolla principalmente:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B",
+      "opciones_detalle": {
+        "A": "A. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
+        "B": "B. Lectura crítica, detección de sesgos, selección de fuentes y postura argumentativa.",
+        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "D": "D. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo."
+      }
+    },
+    {
+      "numero": 4,
+      "id": "NOR-04",
+      "eje": "normatividad_educativa_y_proceso",
+      "enunciado": "El Decreto Único Reglamentario del Sector Educación en Colombia es el:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "C",
+      "opciones_detalle": {
+        "A": "A. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
+        "B": "B. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
+        "C": "C. Decreto 1075 de 2015, que compila la reglamentación del sector educativo.",
+        "D": "D. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central."
+      }
+    },
+    {
+      "numero": 5,
+      "id": "LC-08",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "En narratología, un narrador homodiegético que relata desde el interior de la historia pero sin omnisciencia absoluta se diferencia del heterodiegético porque:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "C",
+      "opciones_detalle": {
+        "A": "A. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "B": "B. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
+        "C": "C. Participa como personaje o testigo dentro del mundo narrado, con perspectiva situada.",
+        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
+      }
+    },
+    {
+      "numero": 6,
+      "id": "LC-09",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "El diálogo intertextual ocurre cuando un texto:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A",
+      "opciones_detalle": {
+        "A": "A. Retoma, transforma, parodia o conversa explícita o implícitamente con otros textos previos.",
+        "B": "B. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
+        "C": "C. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
+        "D": "D. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central."
+      }
+    },
+    {
+      "numero": 7,
+      "id": "PED-07",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Al articular Estándares Básicos de Competencias y DBA en una unidad de Lengua Castellana, el docente debe:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "D",
+      "opciones_detalle": {
+        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
+        "B": "B. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
+        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "D": "D. Alinear metas de aprendizaje, evidencias y actividades con el desarrollo progresivo de las competencias del lenguaje."
+      }
+    },
+    {
+      "numero": 8,
+      "id": "PED-09",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Si al cerrar una secuencia didáctica la mayoría no domina la estructura del texto argumentativo, la decisión más coherente es:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A",
+      "opciones_detalle": {
+        "A": "A. Replantear una intervención de refuerzo focalizada en los puntos críticos antes de avanzar.",
+        "B": "B. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "C": "C. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
+        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
+      }
+    },
+    {
+      "numero": 9,
       "id": "CB-06",
       "eje": "competencias_basicas_y_lectura_critica",
       "enunciado": "Una sesión de estudio dura 50 minutos: 60% se dedica a práctica de preguntas y el resto a repaso de errores. ¿Cuántos minutos van a repaso de errores?",
@@ -191,6 +172,25 @@
         "B": "B. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
         "C": "C. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
         "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
+      }
+    },
+    {
+      "numero": 10,
+      "id": "NOR-05",
+      "eje": "normatividad_educativa_y_proceso",
+      "enunciado": "En el proceso de selección para Bogotá D.C. (Acuerdo No. 270 de 2026), la inscripción y consulta de la OPEC se gestionan en:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B",
+      "opciones_detalle": {
+        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
+        "B": "B. La plataforma SIMO de la Comisión Nacional del Servicio Civil (CNSC).",
+        "C": "C. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
+        "D": "D. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo."
       }
     }
   ]

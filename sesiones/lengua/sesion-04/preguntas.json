@@ -24,139 +24,6 @@
     },
     {
       "numero": 2,
-      "id": "LC-11",
-      "eje": "lengua_castellana_disciplinar",
-      "enunciado": "En un texto argumentativo, una garantía o respaldo sirve para:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "C",
-      "opciones_detalle": {
-        "A": "A. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "B": "B. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "C": "C. Justificar el paso de los datos o evidencias hacia la tesis o conclusión planteada.",
-        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
-      }
-    },
-    {
-      "numero": 3,
-      "id": "LC-12",
-      "eje": "lengua_castellana_disciplinar",
-      "enunciado": "El registro formal académico se caracteriza por:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "A",
-      "opciones_detalle": {
-        "A": "A. Precisión léxica, sintaxis estructurada y adecuación a contextos institucionales o especializados.",
-        "B": "B. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "C": "C. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "D": "D. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central."
-      }
-    },
-    {
-      "numero": 4,
-      "id": "PED-10",
-      "eje": "pedagogia_didactica_y_casos",
-      "enunciado": "Una rúbrica analítica resulta especialmente útil para evaluar ensayos porque:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "D",
-      "opciones_detalle": {
-        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "B": "B. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "D": "D. Desagrega criterios específicos (tesis, argumentos, cohesión, norma) con niveles descriptivos claros."
-      }
-    },
-    {
-      "numero": 5,
-      "id": "PED-11",
-      "eje": "pedagogia_didactica_y_casos",
-      "enunciado": "Si un estudiante con movilidad o desplazamiento irregular retoma el curso a mitad de periodo, la práctica pedagógica más adecuada es:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "B",
-      "opciones_detalle": {
-        "A": "A. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "B": "B. Diagnóstico rápido, actividades modulares esenciales y acompañamiento focalizado sin excluirlo.",
-        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "D": "D. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo."
-      }
-    },
-    {
-      "numero": 6,
-      "id": "PED-12",
-      "eje": "pedagogia_didactica_y_casos",
-      "enunciado": "Cuando un estudiante copia literalmente un párrafo de internet sin citar, el abordaje formativo inicial debe incluir:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "A",
-      "opciones_detalle": {
-        "A": "A. Explicar el sentido de la autoría y el citado, y exigir reelaboración con paráfrasis y referencia.",
-        "B": "B. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "C": "C. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
-      }
-    },
-    {
-      "numero": 7,
-      "id": "NOR-06",
-      "eje": "normatividad_educativa_y_proceso",
-      "enunciado": "Superado el concurso y nombrado en el cargo docente bajo el Decreto Ley 1278 de 2002, el ingreso formal a la carrera exige superar:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "C",
-      "opciones_detalle": {
-        "A": "A. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "B": "B. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "C": "C. El período de prueba y las respectivas evaluaciones establecidas en la norma.",
-        "D": "D. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central."
-      }
-    },
-    {
-      "numero": 8,
-      "id": "NOR-07",
-      "eje": "normatividad_educativa_y_proceso",
-      "enunciado": "La etapa de Verificación de Requisitos Mínimos (VRM) en un concurso de méritos tiene como propósito:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "B",
-      "opciones_detalle": {
-        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "B": "B. Comprobar que el aspirante cumple los requisitos exigidos para el empleo según la OPEC y el Acuerdo.",
-        "C": "C. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "D": "D. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo."
-      }
-    },
-    {
-      "numero": 9,
       "id": "CB-07",
       "eje": "competencias_basicas_y_lectura_critica",
       "enunciado": "Si un ensayo presenta dos premisas verdaderas pero la conclusión no se sigue lógicamente de ellas, el problema radica en:",
@@ -175,7 +42,45 @@
       }
     },
     {
-      "numero": 10,
+      "numero": 3,
+      "id": "NOR-06",
+      "eje": "normatividad_educativa_y_proceso",
+      "enunciado": "Superado el concurso y nombrado en el cargo docente bajo el Decreto Ley 1278 de 2002, el ingreso formal a la carrera exige superar:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "C",
+      "opciones_detalle": {
+        "A": "A. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
+        "B": "B. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
+        "C": "C. El período de prueba y las respectivas evaluaciones establecidas en la norma.",
+        "D": "D. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central."
+      }
+    },
+    {
+      "numero": 4,
+      "id": "LC-11",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "En un texto argumentativo, una garantía o respaldo sirve para:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "C",
+      "opciones_detalle": {
+        "A": "A. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "B": "B. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
+        "C": "C. Justificar el paso de los datos o evidencias hacia la tesis o conclusión planteada.",
+        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
+      }
+    },
+    {
+      "numero": 5,
       "id": "CB-08",
       "eje": "competencias_basicas_y_lectura_critica",
       "enunciado": "Dos participantes resuelven 20 preguntas: P1 acierta 15 y P2 acierta 17. ¿Cuál es la diferencia porcentual entre ambos en esa prueba?",
@@ -191,6 +96,101 @@
         "B": "B. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
         "C": "C. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
         "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
+      }
+    },
+    {
+      "numero": 6,
+      "id": "LC-12",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "El registro formal académico se caracteriza por:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A",
+      "opciones_detalle": {
+        "A": "A. Precisión léxica, sintaxis estructurada y adecuación a contextos institucionales o especializados.",
+        "B": "B. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
+        "C": "C. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
+        "D": "D. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central."
+      }
+    },
+    {
+      "numero": 7,
+      "id": "PED-11",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Si un estudiante con movilidad o desplazamiento irregular retoma el curso a mitad de periodo, la práctica pedagógica más adecuada es:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B",
+      "opciones_detalle": {
+        "A": "A. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
+        "B": "B. Diagnóstico rápido, actividades modulares esenciales y acompañamiento focalizado sin excluirlo.",
+        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "D": "D. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo."
+      }
+    },
+    {
+      "numero": 8,
+      "id": "PED-12",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Cuando un estudiante copia literalmente un párrafo de internet sin citar, el abordaje formativo inicial debe incluir:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A",
+      "opciones_detalle": {
+        "A": "A. Explicar el sentido de la autoría y el citado, y exigir reelaboración con paráfrasis y referencia.",
+        "B": "B. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "C": "C. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
+        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
+      }
+    },
+    {
+      "numero": 9,
+      "id": "PED-10",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Una rúbrica analítica resulta especialmente útil para evaluar ensayos porque:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "D",
+      "opciones_detalle": {
+        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
+        "B": "B. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
+        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "D": "D. Desagrega criterios específicos (tesis, argumentos, cohesión, norma) con niveles descriptivos claros."
+      }
+    },
+    {
+      "numero": 10,
+      "id": "NOR-07",
+      "eje": "normatividad_educativa_y_proceso",
+      "enunciado": "La etapa de Verificación de Requisitos Mínimos (VRM) en un concurso de méritos tiene como propósito:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B",
+      "opciones_detalle": {
+        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
+        "B": "B. Comprobar que el aspirante cumple los requisitos exigidos para el empleo según la OPEC y el Acuerdo.",
+        "C": "C. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
+        "D": "D. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo."
       }
     }
   ]

@@ -5,82 +5,6 @@
   "preguntas": [
     {
       "numero": 1,
-      "id": "LC-19",
-      "eje": "lengua_castellana_disciplinar",
-      "enunciado": "Cuando un texto literario emplea ironía sostenida, el lector debe:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "B",
-      "opciones_detalle": {
-        "A": "A. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "B": "B. Contrastarse el sentido literal aparente con el sentido implícito o crítico sugerido por el contexto.",
-        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "D": "D. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo."
-      }
-    },
-    {
-      "numero": 2,
-      "id": "LC-20",
-      "eje": "lengua_castellana_disciplinar",
-      "enunciado": "La anáfora y la catáfora son mecanismos de cohesión gramatical que operan mediante:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "C",
-      "opciones_detalle": {
-        "A": "A. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "B": "B. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "C": "C. La remisión a elementos ya mencionados (anáfora) o que se mencionarán enseguida (catáfora).",
-        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
-      }
-    },
-    {
-      "numero": 3,
-      "id": "LC-21",
-      "eje": "lengua_castellana_disciplinar",
-      "enunciado": "En la argumentación, una falacia ad hominem ocurre cuando se ataca:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "A",
-      "opciones_detalle": {
-        "A": "A. A la persona que sostiene el argumento en lugar de refutar las razones o evidencias del argumento.",
-        "B": "B. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "C": "C. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "D": "D. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central."
-      }
-    },
-    {
-      "numero": 4,
-      "id": "PED-19",
-      "eje": "pedagogia_didactica_y_casos",
-      "enunciado": "Para cerrar una unidad didáctica de comprensión lectora con mirada metacognitiva, conviene pedir a los estudiantes que:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "D",
-      "opciones_detalle": {
-        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "B": "B. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "D": "D. Identifiquen qué estrategias les sirvieron más, dónde tuvieron tropiezos y cómo resolverán retos similares."
-      }
-    },
-    {
-      "numero": 5,
       "id": "PED-20",
       "eje": "pedagogia_didactica_y_casos",
       "enunciado": "Cuando dos docentes de Lengua Castellana unifican criterios de evaluación de producción textual en el mismo grado, logran:",
@@ -99,7 +23,26 @@
       }
     },
     {
-      "numero": 6,
+      "numero": 2,
+      "id": "PED-19",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Para cerrar una unidad didáctica de comprensión lectora con mirada metacognitiva, conviene pedir a los estudiantes que:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "D",
+      "opciones_detalle": {
+        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
+        "B": "B. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
+        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "D": "D. Identifiquen qué estrategias les sirvieron más, dónde tuvieron tropiezos y cómo resolverán retos similares."
+      }
+    },
+    {
+      "numero": 3,
       "id": "PED-21",
       "eje": "pedagogia_didactica_y_casos",
       "enunciado": "Si un estudiante responde con inseguridad pero acierta en el razonamiento, la retroalimentación docente debe:",
@@ -118,45 +61,7 @@
       }
     },
     {
-      "numero": 7,
-      "id": "NOR-12",
-      "eje": "normatividad_educativa_y_proceso",
-      "enunciado": "Las reglas vinculantes de cada convocatoria docente (fechas, pruebas, ponderaciones y requisitos específicos) están fijadas en:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "C",
-      "opciones_detalle": {
-        "A": "A. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "B": "B. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "C": "C. El respectivo Acuerdo de convocatoria, su Anexo Técnico y la OPEC registrada en SIMO.",
-        "D": "D. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central."
-      }
-    },
-    {
-      "numero": 8,
-      "id": "NOR-13",
-      "eje": "normatividad_educativa_y_proceso",
-      "enunciado": "La prueba de aptitudes y competencias básicas en el proceso de selección docente tiene carácter:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "B",
-      "opciones_detalle": {
-        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "B": "B. Eliminatorio, conforme a las reglas del Acuerdo y del Anexo Técnico del proceso.",
-        "C": "C. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "D": "D. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo."
-      }
-    },
-    {
-      "numero": 9,
+      "numero": 4,
       "id": "CB-13",
       "eje": "competencias_basicas_y_lectura_critica",
       "enunciado": "Si una conclusión general se apoya en un único ejemplo aislado o no representativo, se comete:",
@@ -175,7 +80,7 @@
       }
     },
     {
-      "numero": 10,
+      "numero": 5,
       "id": "CB-14",
       "eje": "competencias_basicas_y_lectura_critica",
       "enunciado": "Al finalizar la Semana 1 (70 preguntas), si un aspirante logra 56 aciertos totales, su porcentaje acumulado semanal es:",
@@ -191,6 +96,101 @@
         "B": "B. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
         "C": "C. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
         "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
+      }
+    },
+    {
+      "numero": 6,
+      "id": "NOR-13",
+      "eje": "normatividad_educativa_y_proceso",
+      "enunciado": "La prueba de aptitudes y competencias básicas en el proceso de selección docente tiene carácter:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B",
+      "opciones_detalle": {
+        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
+        "B": "B. Eliminatorio, conforme a las reglas del Acuerdo y del Anexo Técnico del proceso.",
+        "C": "C. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
+        "D": "D. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo."
+      }
+    },
+    {
+      "numero": 7,
+      "id": "LC-20",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "La anáfora y la catáfora son mecanismos de cohesión gramatical que operan mediante:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "C",
+      "opciones_detalle": {
+        "A": "A. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "B": "B. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
+        "C": "C. La remisión a elementos ya mencionados (anáfora) o que se mencionarán enseguida (catáfora).",
+        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
+      }
+    },
+    {
+      "numero": 8,
+      "id": "LC-19",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "Cuando un texto literario emplea ironía sostenida, el lector debe:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B",
+      "opciones_detalle": {
+        "A": "A. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
+        "B": "B. Contrastarse el sentido literal aparente con el sentido implícito o crítico sugerido por el contexto.",
+        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "D": "D. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo."
+      }
+    },
+    {
+      "numero": 9,
+      "id": "LC-21",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "En la argumentación, una falacia ad hominem ocurre cuando se ataca:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A",
+      "opciones_detalle": {
+        "A": "A. A la persona que sostiene el argumento en lugar de refutar las razones o evidencias del argumento.",
+        "B": "B. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
+        "C": "C. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
+        "D": "D. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central."
+      }
+    },
+    {
+      "numero": 10,
+      "id": "NOR-12",
+      "eje": "normatividad_educativa_y_proceso",
+      "enunciado": "Las reglas vinculantes de cada convocatoria docente (fechas, pruebas, ponderaciones y requisitos específicos) están fijadas en:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "C",
+      "opciones_detalle": {
+        "A": "A. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
+        "B": "B. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
+        "C": "C. El respectivo Acuerdo de convocatoria, su Anexo Técnico y la OPEC registrada en SIMO.",
+        "D": "D. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central."
       }
     }
   ]

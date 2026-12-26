@@ -5,158 +5,6 @@
   "preguntas": [
     {
       "numero": 1,
-      "id": "LC-16",
-      "eje": "lengua_castellana_disciplinar",
-      "enunciado": "Un texto que explica las causas y consecuencias de un fenómeno histórico de manera objetiva y ordenada corresponde primordialmente a:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "B",
-      "opciones_detalle": {
-        "A": "A. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "B": "B. La secuencia o tipología expositivo-explicativa.",
-        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "D": "D. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo."
-      }
-    },
-    {
-      "numero": 2,
-      "id": "LC-17",
-      "eje": "lengua_castellana_disciplinar",
-      "enunciado": "La tilde diacrítica se emplea para:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "C",
-      "opciones_detalle": {
-        "A": "A. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "B": "B. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "C": "C. Diferenciar palabras o formas tónicas y átonas que se escriben igual (como 'tú/tu', 'él/el', 'sí/si').",
-        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
-      }
-    },
-    {
-      "numero": 3,
-      "id": "LC-18",
-      "eje": "lengua_castellana_disciplinar",
-      "enunciado": "En un párrafo bien construido, la oración temática cumple el papel de:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "A",
-      "opciones_detalle": {
-        "A": "A. Presentar el núcleo conceptual o idea rectora que las demás oraciones desarrollan o precisan.",
-        "B": "B. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "C": "C. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "D": "D. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central."
-      }
-    },
-    {
-      "numero": 4,
-      "id": "PED-16",
-      "eje": "pedagogia_didactica_y_casos",
-      "enunciado": "Si un estudiante entrega un texto con ideas potentes pero múltiples errores ortográficos que dificultan su lectura, el docente debe:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "D",
-      "opciones_detalle": {
-        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "B": "B. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "D": "D. Valorar el contenido y guiar una fase de corrección ortográfica específica con reglas focalizadas."
-      }
-    },
-    {
-      "numero": 5,
-      "id": "PED-17",
-      "eje": "pedagogia_didactica_y_casos",
-      "enunciado": "Diseñar actividades que conecten la lectura con contextos cercanos a los estudiantes (música, relatos locales, medios) favorece:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "B",
-      "opciones_detalle": {
-        "A": "A. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "B": "B. El aprendizaje significativo y la motivación intrínseca hacia la lectura y la escritura.",
-        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "D": "D. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo."
-      }
-    },
-    {
-      "numero": 6,
-      "id": "PED-18",
-      "eje": "pedagogia_didactica_y_casos",
-      "enunciado": "Ante un conflicto grupal recurrente en el aula, el plan de acción más sólido combina:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "A",
-      "opciones_detalle": {
-        "A": "A. Acuerdos claros de convivencia, diálogo restaurativo y seguimiento pedagógico constante.",
-        "B": "B. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "C": "C. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
-      }
-    },
-    {
-      "numero": 7,
-      "id": "NOR-10",
-      "eje": "normatividad_educativa_y_proceso",
-      "enunciado": "El proyecto educativo institucional (PEI) y el manual de convivencia son instrumentos centrales de:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "C",
-      "opciones_detalle": {
-        "A": "A. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "B": "B. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "C": "C. La organización y autonomía escolar en el marco de la Ley 115 de 1994 y su reglamentación.",
-        "D": "D. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central."
-      }
-    },
-    {
-      "numero": 8,
-      "id": "NOR-11",
-      "eje": "normatividad_educativa_y_proceso",
-      "enunciado": "Antes de inscribirse en SIMO, es indispensable verificar en la OPEC:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "B",
-      "opciones_detalle": {
-        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "B": "B. El código del empleo, denominación, vacantes, funciones y requisitos mínimos exigidos.",
-        "C": "C. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "D": "D. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo."
-      }
-    },
-    {
-      "numero": 9,
       "id": "CB-11",
       "eje": "competencias_basicas_y_lectura_critica",
       "enunciado": "Si un autor afirma que 'ninguna estrategia de lectura funciona si el estudiante no lee por gusto', una crítica sólida consistiría en:",
@@ -175,7 +23,45 @@
       }
     },
     {
-      "numero": 10,
+      "numero": 2,
+      "id": "PED-18",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Ante un conflicto grupal recurrente en el aula, el plan de acción más sólido combina:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A",
+      "opciones_detalle": {
+        "A": "A. Acuerdos claros de convivencia, diálogo restaurativo y seguimiento pedagógico constante.",
+        "B": "B. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "C": "C. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
+        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
+      }
+    },
+    {
+      "numero": 3,
+      "id": "LC-16",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "Un texto que explica las causas y consecuencias de un fenómeno histórico de manera objetiva y ordenada corresponde primordialmente a:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B",
+      "opciones_detalle": {
+        "A": "A. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
+        "B": "B. La secuencia o tipología expositivo-explicativa.",
+        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "D": "D. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo."
+      }
+    },
+    {
+      "numero": 4,
       "id": "CB-12",
       "eje": "competencias_basicas_y_lectura_critica",
       "enunciado": "Si en 6 sesiones de 10 preguntas un participante suma 46 aciertos en total, su promedio por sesión es de:",
@@ -190,6 +76,120 @@
         "A": "A. 46 dividido entre 6 equivale a 7,67 aciertos por sesión (76,67%).",
         "B": "B. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
         "C": "C. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
+        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
+      }
+    },
+    {
+      "numero": 5,
+      "id": "NOR-10",
+      "eje": "normatividad_educativa_y_proceso",
+      "enunciado": "El proyecto educativo institucional (PEI) y el manual de convivencia son instrumentos centrales de:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "C",
+      "opciones_detalle": {
+        "A": "A. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
+        "B": "B. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
+        "C": "C. La organización y autonomía escolar en el marco de la Ley 115 de 1994 y su reglamentación.",
+        "D": "D. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central."
+      }
+    },
+    {
+      "numero": 6,
+      "id": "NOR-11",
+      "eje": "normatividad_educativa_y_proceso",
+      "enunciado": "Antes de inscribirse en SIMO, es indispensable verificar en la OPEC:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B",
+      "opciones_detalle": {
+        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
+        "B": "B. El código del empleo, denominación, vacantes, funciones y requisitos mínimos exigidos.",
+        "C": "C. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
+        "D": "D. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo."
+      }
+    },
+    {
+      "numero": 7,
+      "id": "PED-17",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Diseñar actividades que conecten la lectura con contextos cercanos a los estudiantes (música, relatos locales, medios) favorece:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B",
+      "opciones_detalle": {
+        "A": "A. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
+        "B": "B. El aprendizaje significativo y la motivación intrínseca hacia la lectura y la escritura.",
+        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "D": "D. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo."
+      }
+    },
+    {
+      "numero": 8,
+      "id": "LC-18",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "En un párrafo bien construido, la oración temática cumple el papel de:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A",
+      "opciones_detalle": {
+        "A": "A. Presentar el núcleo conceptual o idea rectora que las demás oraciones desarrollan o precisan.",
+        "B": "B. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
+        "C": "C. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
+        "D": "D. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central."
+      }
+    },
+    {
+      "numero": 9,
+      "id": "PED-16",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Si un estudiante entrega un texto con ideas potentes pero múltiples errores ortográficos que dificultan su lectura, el docente debe:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "D",
+      "opciones_detalle": {
+        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
+        "B": "B. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
+        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "D": "D. Valorar el contenido y guiar una fase de corrección ortográfica específica con reglas focalizadas."
+      }
+    },
+    {
+      "numero": 10,
+      "id": "LC-17",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "La tilde diacrítica se emplea para:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "C",
+      "opciones_detalle": {
+        "A": "A. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "B": "B. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
+        "C": "C. Diferenciar palabras o formas tónicas y átonas que se escriben igual (como 'tú/tu', 'él/el', 'sí/si').",
         "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
       }
     }

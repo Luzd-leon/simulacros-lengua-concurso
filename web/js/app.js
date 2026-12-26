@@ -283,7 +283,9 @@ async function cargarSesion() {
       fetch("../sesiones/" + perfil.carpeta + "/" + sesionCod + "/explicaciones.md?v=" + stamp)
     ]);
     if (!rPreg.ok) throw new Error("No se encontró " + perfil.carpeta + "/" + sesionCod + "/preguntas.json");
-    sesionActual = await rPreg.json();
+    const rawSes = await rPreg.json();
+    rawSes.preguntas = barajarLista(rawSes.preguntas || []).map((p, i) => ({ ...p, numero: i + 1 }));
+    sesionActual = rawSes;
     explicacionesMdActual = rExp.ok ? await rExp.text() : "";
   } catch (err) {
     lista.innerHTML = '<div class="card-panel retro err">Error al cargar: ' + err.message + '</div>';
@@ -529,3 +531,15 @@ document.addEventListener("DOMContentLoaded", () => {
   renderizarPlan("1dia");
   renderizarTablero();
 });
+
+
+function barajarLista(arr) {
+  const copia = arr.slice();
+  for (let i = copia.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    const tmp = copia[i];
+    copia[i] = copia[j];
+    copia[j] = tmp;
+  }
+  return copia;
+}

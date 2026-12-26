@@ -5,25 +5,6 @@
   "preguntas": [
     {
       "numero": 1,
-      "id": "LC-13",
-      "eje": "lengua_castellana_disciplinar",
-      "enunciado": "En el análisis del discurso, la modalización de un enunciado (uso de adverbios, verbos modales o adjetivos valorativos) revela:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "B",
-      "opciones_detalle": {
-        "A": "A. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "B": "B. La actitud, certeza, duda o valoración del hablante frente a lo que enuncia.",
-        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "D": "D. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo."
-      }
-    },
-    {
-      "numero": 2,
       "id": "LC-14",
       "eje": "lengua_castellana_disciplinar",
       "enunciado": "Al planear una exposición oral argumentativa en secundaria, el ensayo previo y la estructuración de ideas claves fortalecen:",
@@ -42,83 +23,7 @@
       }
     },
     {
-      "numero": 3,
-      "id": "LC-15",
-      "eje": "lengua_castellana_disciplinar",
-      "enunciado": "La deíxis (pronombres, demostrativos y adverbios de tiempo/lugar) depende del contexto enunciativo porque:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "A",
-      "opciones_detalle": {
-        "A": "A. Su referente cambia según quién habla, a quién se dirige y dónde o cuándo ocurre el acto comunicativo.",
-        "B": "B. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "C": "C. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "D": "D. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central."
-      }
-    },
-    {
-      "numero": 4,
-      "id": "PED-13",
-      "eje": "pedagogia_didactica_y_casos",
-      "enunciado": "Para fomentar la participación oral de estudiantes tímidos en clase de Lengua Castellana, conviene:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "D",
-      "opciones_detalle": {
-        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "B": "B. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "D": "D. Crear dinámicas graduales (parejas o pequeños grupos) antes de pasar a intervenciones plenarias."
-      }
-    },
-    {
-      "numero": 5,
-      "id": "PED-14",
-      "eje": "pedagogia_didactica_y_casos",
-      "enunciado": "Si un padre de familia cuestiona una calificación argumentando que su hijo 'siempre ha sido bueno para leer', el docente debe:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "B",
-      "opciones_detalle": {
-        "A": "A. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "B": "B. Dialogar con serenidad, mostrar evidencias objetivas y criterios de evaluación, y acordar apoyos.",
-        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "D": "D. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo."
-      }
-    },
-    {
-      "numero": 6,
-      "id": "PED-15",
-      "eje": "pedagogia_didactica_y_casos",
-      "enunciado": "Integrar herramientas digitales o recursos multimodales en el aula tiene sentido pedagógico cuando:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "A",
-      "opciones_detalle": {
-        "A": "A. Potencian la comprensión, la expresión o el análisis crítico alineados con el propósito didáctico.",
-        "B": "B. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "C": "C. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
-      }
-    },
-    {
-      "numero": 7,
+      "numero": 2,
       "id": "NOR-08",
       "eje": "normatividad_educativa_y_proceso",
       "enunciado": "En los concursos docentes, la prueba psicotécnica tiene carácter:",
@@ -137,26 +42,7 @@
       }
     },
     {
-      "numero": 8,
-      "id": "NOR-09",
-      "eje": "normatividad_educativa_y_proceso",
-      "enunciado": "La valoración de antecedentes en el concurso docente evalúa principalmente:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "B",
-      "opciones_detalle": {
-        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "B": "B. Formación académica adicional y experiencia relacionada, conforme a los topes y reglas del Anexo Técnico.",
-        "C": "C. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "D": "D. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo."
-      }
-    },
-    {
-      "numero": 9,
+      "numero": 3,
       "id": "CB-09",
       "eje": "competencias_basicas_y_lectura_critica",
       "enunciado": "Cuando un texto usa una analogía para explicar un fenómeno complejo, la analogía funciona mejor si:",
@@ -175,7 +61,7 @@
       }
     },
     {
-      "numero": 10,
+      "numero": 4,
       "id": "CB-10",
       "eje": "competencias_basicas_y_lectura_critica",
       "enunciado": "Si una semana tiene 7 sesiones de 10 preguntas y al día 5 ya se completaron 50 preguntas, ¿qué porcentaje de la meta semanal se ha ejecutado?",
@@ -191,6 +77,120 @@
         "B": "B. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
         "C": "C. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
         "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
+      }
+    },
+    {
+      "numero": 5,
+      "id": "NOR-09",
+      "eje": "normatividad_educativa_y_proceso",
+      "enunciado": "La valoración de antecedentes en el concurso docente evalúa principalmente:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B",
+      "opciones_detalle": {
+        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
+        "B": "B. Formación académica adicional y experiencia relacionada, conforme a los topes y reglas del Anexo Técnico.",
+        "C": "C. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
+        "D": "D. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo."
+      }
+    },
+    {
+      "numero": 6,
+      "id": "LC-13",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "En el análisis del discurso, la modalización de un enunciado (uso de adverbios, verbos modales o adjetivos valorativos) revela:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B",
+      "opciones_detalle": {
+        "A": "A. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
+        "B": "B. La actitud, certeza, duda o valoración del hablante frente a lo que enuncia.",
+        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "D": "D. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo."
+      }
+    },
+    {
+      "numero": 7,
+      "id": "PED-14",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Si un padre de familia cuestiona una calificación argumentando que su hijo 'siempre ha sido bueno para leer', el docente debe:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B",
+      "opciones_detalle": {
+        "A": "A. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
+        "B": "B. Dialogar con serenidad, mostrar evidencias objetivas y criterios de evaluación, y acordar apoyos.",
+        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "D": "D. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo."
+      }
+    },
+    {
+      "numero": 8,
+      "id": "PED-15",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Integrar herramientas digitales o recursos multimodales en el aula tiene sentido pedagógico cuando:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A",
+      "opciones_detalle": {
+        "A": "A. Potencian la comprensión, la expresión o el análisis crítico alineados con el propósito didáctico.",
+        "B": "B. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "C": "C. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
+        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
+      }
+    },
+    {
+      "numero": 9,
+      "id": "PED-13",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Para fomentar la participación oral de estudiantes tímidos en clase de Lengua Castellana, conviene:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "D",
+      "opciones_detalle": {
+        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
+        "B": "B. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
+        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
+        "D": "D. Crear dinámicas graduales (parejas o pequeños grupos) antes de pasar a intervenciones plenarias."
+      }
+    },
+    {
+      "numero": 10,
+      "id": "LC-15",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "La deíxis (pronombres, demostrativos y adverbios de tiempo/lugar) depende del contexto enunciativo porque:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A",
+      "opciones_detalle": {
+        "A": "A. Su referente cambia según quién habla, a quién se dirige y dónde o cuándo ocurre el acto comunicativo.",
+        "B": "B. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
+        "C": "C. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
+        "D": "D. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central."
       }
     }
   ]
