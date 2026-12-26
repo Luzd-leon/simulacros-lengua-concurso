@@ -1,0 +1,197 @@
+{
+  "sesion": "sesion-02",
+  "titulo": "Sesión 02 (Día 2) - Sintaxis, Cohesión Textual y Convivencia Escolar",
+  "total_preguntas": 10,
+  "preguntas": [
+    {
+      "numero": 1,
+      "id": "LC-04",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "¿En qué caso el uso de la coma cambia el sentido proposicional de la oración?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. La coma explicativa vs. restrictiva delimita si se refiere a todo el grupo o a un subconjunto.",
+        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
+    },
+    {
+      "numero": 2,
+      "id": "LC-05",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "La cohesión léxica mediante repetición sinonímica o hiperonimia sirve principalmente para:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "C",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "C": "C. Mantener el hilo referencial sin caer en repeticiones mecánicas pesadas.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
+    },
+    {
+      "numero": 3,
+      "id": "LC-06",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "En un texto expositivo, la progresión temática de tema constante se caracteriza porque:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A",
+      "opciones_detalle": {
+        "A": "A. Un mismo tema base reaparece y recibe distintos remas o informaciones nuevas.",
+        "B": "B. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
+    },
+    {
+      "numero": 4,
+      "id": "PED-04",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Un estudiante de 7.º bloquea su escritura cuando le piden 'redactar tres páginas de una vez'. ¿Qué estrategia pedagógica resulta más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "D",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "C": "C. Confunde el plano literal con el plano inferencial o pragmático del lenguaje.",
+        "D": "D. Andamiaje por etapas: lluvia de ideas, esquema breve, borradores cortos y revisión guiada."
+      }
+    },
+    {
+      "numero": 5,
+      "id": "PED-05",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Si un estudiante con dificultades de atención necesita consignas claras y fragmentadas, el docente debe:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. Entregar instrucciones breves, secuenciadas y verificables, acompañando el inicio de la tarea.",
+        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
+    },
+    {
+      "numero": 6,
+      "id": "PED-06",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Frente a un desacuerdo verbal entre dos compañeros durante un debate en clase, el enfoque pedagógico más formativo es:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A",
+      "opciones_detalle": {
+        "A": "A. Detener la descalificación, reconducir hacia argumentos basados en evidencias y promover escucha activa.",
+        "B": "B. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
+    },
+    {
+      "numero": 7,
+      "id": "NOR-02B",
+      "eje": "normatividad_educativa_y_proceso",
+      "enunciado": "El Manual de Funciones, Requisitos y Competencias para Directivos Docentes y Docentes del sector oficial fue adoptado mediante:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "C",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "C": "C. La Resolución MEN No. 003842 de 2022 (con sus actos modificatorios y disposiciones vigentes).",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
+    },
+    {
+      "numero": 8,
+      "id": "NOR-03",
+      "eje": "normatividad_educativa_y_proceso",
+      "enunciado": "La Ley General de Educación en Colombia corresponde a:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. La Ley 115 de 1994 establece las normas generales del servicio público educativo.",
+        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
+    },
+    {
+      "numero": 9,
+      "id": "CB-03",
+      "eje": "competencias_basicas_y_lectura_critica",
+      "enunciado": "Cuando un autor reconoce un contraargumento y luego muestra sus límites, su estrategia retórica busca:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "D",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "C": "C. Confunde el plano literal con el plano inferencial o pragmático del lenguaje.",
+        "D": "D. Fortalecer la credibilidad y solidez del razonamiento al anticipar objeciones."
+      }
+    },
+    {
+      "numero": 10,
+      "id": "CB-04",
+      "eje": "competencias_basicas_y_lectura_critica",
+      "enunciado": "Si un curso de 30 estudiantes reduce de 12 a 6 los que tienen dificultades de lectura literal, ¿qué porcentaje de estudiantes superó esa dificultad en el grupo?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A",
+      "opciones_detalle": {
+        "A": "A. Pasaron de 12 a 6 (6 estudiantes menos), lo que equivale al 20% del total de 30 estudiantes.",
+        "B": "B. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
+    }
+  ]
+}

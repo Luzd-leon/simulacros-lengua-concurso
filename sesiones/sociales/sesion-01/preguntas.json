@@ -1,0 +1,219 @@
+{
+  "sesion": "sesion-01",
+  "titulo": "Sesión 01 · Ciencias Sociales (Edwarm)",
+  "area": "Ciencias Sociales",
+  "participante": "Edwarm (p2)",
+  "total_preguntas": 10,
+  "preguntas": [
+    {
+      "numero": 1,
+      "id": "CS-HIST-01-01",
+      "eje": "ciencias_sociales_disciplinar",
+      "area": "Ciencias Sociales",
+      "participante_sugerido": "p2",
+      "enunciado": "[SESION-01 · Caso 1] Un proceso histórico regional evidencia tensiones entre el modelo agrario tradicional y la expansión urbana sin planeación territorial. ¿Qué análisis histórico permite comprender mejor este fenómeno?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Asume una postura meramente descriptiva sin contrastar actores, intereses o contextos.",
+        "B": "B. Aplica una regla general de forma mecánica sin valorar las particularidades del caso.",
+        "C": "C. Relaciona estructuras económicas de larga duración con transformaciones territoriales y sociales.",
+        "D": "D. Desconoce la relación entre las decisiones institucionales y la vida cotidiana de la comunidad."
+      },
+      "respuesta_correcta": "C"
+    },
+    {
+      "numero": 2,
+      "id": "CS-GEO-01-02",
+      "eje": "ciencias_sociales_disciplinar",
+      "area": "Ciencias Sociales",
+      "participante_sugerido": "p2",
+      "enunciado": "[SESION-01 · Caso 2] Al analizar una cuenca hidrográfica compartida por varios municipios, se observa deforestación en la parte alta y mayor riesgo de inundación en la parte baja. ¿Cuál es el enfoque geográfico más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Asume una postura meramente descriptiva sin contrastar actores, intereses o contextos.",
+        "B": "B. Integra la dinámica físico-espacial con las decisiones humanas y la gestión del riesgo.",
+        "C": "C. Aplica una regla general de forma mecánica sin valorar las particularidades del caso.",
+        "D": "D. Desconoce la relación entre las decisiones institucionales y la vida cotidiana de la comunidad."
+      },
+      "respuesta_correcta": "B"
+    },
+    {
+      "numero": 3,
+      "id": "CS-CONST-01-03",
+      "eje": "ciencias_sociales_disciplinar",
+      "area": "Ciencias Sociales",
+      "participante_sugerido": "p2",
+      "enunciado": "[SESION-01 · Caso 3] En un cabildo abierto local, la ciudadanía solicita rendición de cuentas sobre la inversión de recursos públicos en infraestructura escolar. ¿Qué principio constitucional se activa principalmente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Vincula la participación ciudadana y el control social con la transparencia en la gestión pública.",
+        "B": "B. Asume una postura meramente descriptiva sin contrastar actores, intereses o contextos.",
+        "C": "C. Aplica una regla general de forma mecánica sin valorar las particularidades del caso.",
+        "D": "D. Desconoce la relación entre las decisiones institucionales y la vida cotidiana de la comunidad."
+      },
+      "respuesta_correcta": "A"
+    },
+    {
+      "numero": 4,
+      "id": "CS-CIUD-01-04",
+      "eje": "ciencias_sociales_disciplinar",
+      "area": "Ciencias Sociales",
+      "participante_sugerido": "p2",
+      "enunciado": "[SESION-01 · Caso 4] Ante un conflicto en una institución educativa por el uso de espacios comunes entre distintos grupos estudiantiles, ¿qué enfoque de competencias ciudadanas favorece una solución democrática?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Asume una postura meramente descriptiva sin contrastar actores, intereses o contextos.",
+        "B": "B. Aplica una regla general de forma mecánica sin valorar las particularidades del caso.",
+        "C": "C. Desconoce la relación entre las decisiones institucionales y la vida cotidiana de la comunidad.",
+        "D": "D. Promueve el diálogo deliberativo, la empatía y la construcción de acuerdos normativos."
+      },
+      "respuesta_correcta": "D"
+    },
+    {
+      "numero": 5,
+      "id": "CS-DID-01-05",
+      "eje": "ciencias_sociales_disciplinar",
+      "area": "Ciencias Sociales",
+      "participante_sugerido": "p2",
+      "enunciado": "[SESION-01 · Caso 5] Un docente de Ciencias Sociales busca que los estudiantes de básica secundaria comprendan las causas múltiples de un conflicto social en vez de memorizar fechas aisladas. ¿Qué estrategia didáctica es más coherente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Asume una postura meramente descriptiva sin contrastar actores, intereses o contextos.",
+        "B": "B. Favorece el análisis multicausal y la argumentación basada en fuentes históricas y sociales.",
+        "C": "C. Aplica una regla general de forma mecánica sin valorar las particularidades del caso.",
+        "D": "D. Desconoce la relación entre las decisiones institucionales y la vida cotidiana de la comunidad."
+      },
+      "respuesta_correcta": "B"
+    },
+    {
+      "numero": 6,
+      "id": "CL-LECT-01-06",
+      "eje": "comprension_lectora",
+      "area": "Ciencias Sociales",
+      "participante_sugerido": "p2",
+      "enunciado": "[SESION-01 · Caso 6] En un ensayo sobre desarrollo sostenible, el autor contrasta el crecimiento económico inmediato con la preservación de los ecosistemas estratégicos. ¿Cuál es la postura crítica del autor?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Asume una postura meramente descriptiva sin contrastar actores, intereses o contextos.",
+        "B": "B. Aplica una regla general de forma mecánica sin valorar las particularidades del caso.",
+        "C": "C. Cuestiona el crecimiento desconectado de los límites ambientales y de la equidad intergeneracional.",
+        "D": "D. Desconoce la relación entre las decisiones institucionales y la vida cotidiana de la comunidad."
+      },
+      "respuesta_correcta": "C"
+    },
+    {
+      "numero": 7,
+      "id": "AN-NUM-01-07",
+      "eje": "aptitud_numerica",
+      "area": "Ciencias Sociales",
+      "participante_sugerido": "p2",
+      "enunciado": "[SESION-01 · Caso 7] Si el presupuesto de un proyecto comunitario se distribuye en 40% para formación, 35% para materiales y el resto para seguimiento, ¿qué porcentaje corresponde a seguimiento?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Calcula el complemento respecto al 100%: 100% - (40% + 35%) = 25%.",
+        "B": "B. Asume una postura meramente descriptiva sin contrastar actores, intereses o contextos.",
+        "C": "C. Aplica una regla general de forma mecánica sin valorar las particularidades del caso.",
+        "D": "D. Desconoce la relación entre las decisiones institucionales y la vida cotidiana de la comunidad."
+      },
+      "respuesta_correcta": "A"
+    },
+    {
+      "numero": 8,
+      "id": "PN-NORM-01-08",
+      "eje": "pedagogia_normativa",
+      "area": "Ciencias Sociales",
+      "participante_sugerido": "p2",
+      "enunciado": "[SESION-01 · Caso 8] En la planeación de aula, el docente adapta las actividades y criterios de evaluación para garantizar la participación de todos los estudiantes según sus ritmos y necesidades. ¿Con qué enfoque se alinea esta práctica?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Asume una postura meramente descriptiva sin contrastar actores, intereses o contextos.",
+        "B": "B. Aplica una regla general de forma mecánica sin valorar las particularidades del caso.",
+        "C": "C. Desconoce la relación entre las decisiones institucionales y la vida cotidiana de la comunidad.",
+        "D": "D. Responde a los principios de inclusión educativa, equidad y diseño universal para el aprendizaje."
+      },
+      "respuesta_correcta": "D"
+    },
+    {
+      "numero": 9,
+      "id": "PS-BLAN-01-09",
+      "eje": "psicotecnica_blandas",
+      "area": "Ciencias Sociales",
+      "participante_sugerido": "p2",
+      "enunciado": "[SESION-01 · Caso 9] Durante una reunión de área se presenta un desacuerdo sobre el cronograma de actividades institucionales. ¿Qué actitud evidencia liderazgo pedagógico y trabajo colaborativo?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Asume una postura meramente descriptiva sin contrastar actores, intereses o contextos.",
+        "B": "B. Escucha las posturas del equipo, busca puntos comunes y orienta la decisión hacia el bien común.",
+        "C": "C. Aplica una regla general de forma mecánica sin valorar las particularidades del caso.",
+        "D": "D. Desconoce la relación entre las decisiones institucionales y la vida cotidiana de la comunidad."
+      },
+      "respuesta_correcta": "B"
+    },
+    {
+      "numero": 10,
+      "id": "CS-TERR-01-10",
+      "eje": "ciencias_sociales_disciplinar",
+      "area": "Ciencias Sociales",
+      "participante_sugerido": "p2",
+      "enunciado": "[SESION-01 · Caso 10] Cuando una comunidad rural enfrenta desplazamiento por conflictos armados o proyectos extractivos, ¿qué dimensión debe priorizarse para analizar el impacto en el tejido social?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Asume una postura meramente descriptiva sin contrastar actores, intereses o contextos.",
+        "B": "B. Aplica una regla general de forma mecánica sin valorar las particularidades del caso.",
+        "C": "C. Examina la ruptura de redes comunitarias, el arraigo cultural y las condiciones de restitución de derechos.",
+        "D": "D. Desconoce la relación entre las decisiones institucionales y la vida cotidiana de la comunidad."
+      },
+      "respuesta_correcta": "C"
+    }
+  ]
+}

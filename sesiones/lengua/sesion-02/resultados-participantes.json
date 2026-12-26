@@ -1,0 +1,18 @@
+{
+  "sesion": "sesion-02",
+  "estado": "pendiente",
+  "registros": {
+    "p1": {
+      "respuestas": [],
+      "errores_detalle": [],
+      "aciertos": 0,
+      "errores": 0
+    },
+    "p2": {
+      "respuestas": [],
+      "errores_detalle": [],
+      "aciertos": 0,
+      "errores": 0
+    }
+  }
+}

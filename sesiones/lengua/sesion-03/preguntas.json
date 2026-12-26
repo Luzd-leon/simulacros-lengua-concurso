@@ -1,0 +1,197 @@
+{
+  "sesion": "sesion-03",
+  "titulo": "Sesión 03 (Día 3) - Literatura, Figuras Retóricas y Planeación Curricular",
+  "total_preguntas": 10,
+  "preguntas": [
+    {
+      "numero": 1,
+      "id": "LC-07",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "Cuando un poema atribuye sentimientos humanos a la lluvia o al viento que 'lloran sobre el tejado', predomina:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. La prosopopeya o personificación asigna rasgos humanos a entidades inanimadas.",
+        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
+    },
+    {
+      "numero": 2,
+      "id": "LC-08",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "En narratología, un narrador homodiegético que relata desde el interior de la historia pero sin omnisciencia absoluta se diferencia del heterodiegético porque:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "C",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "C": "C. Participa como personaje o testigo dentro del mundo narrado, con perspectiva situada.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
+    },
+    {
+      "numero": 3,
+      "id": "LC-09",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "El diálogo intertextual ocurre cuando un texto:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A",
+      "opciones_detalle": {
+        "A": "A. Retoma, transforma, parodia o conversa explícita o implícitamente con otros textos previos.",
+        "B": "B. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
+    },
+    {
+      "numero": 4,
+      "id": "PED-07",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Al articular Estándares Básicos de Competencias y DBA en una unidad de Lengua Castellana, el docente debe:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "D",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "C": "C. Confunde el plano literal con el plano inferencial o pragmático del lenguaje.",
+        "D": "D. Alinear metas de aprendizaje, evidencias y actividades con el desarrollo progresivo de las competencias del lenguaje."
+      }
+    },
+    {
+      "numero": 5,
+      "id": "PED-08",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "En un proyecto de periodismo escolar en grado 9.º, contrastar noticias de distintos medios desarrolla principalmente:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. Lectura crítica, detección de sesgos, selección de fuentes y postura argumentativa.",
+        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
+    },
+    {
+      "numero": 6,
+      "id": "PED-09",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Si al cerrar una secuencia didáctica la mayoría no domina la estructura del texto argumentativo, la decisión más coherente es:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A",
+      "opciones_detalle": {
+        "A": "A. Replantear una intervención de refuerzo focalizada en los puntos críticos antes de avanzar.",
+        "B": "B. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
+    },
+    {
+      "numero": 7,
+      "id": "NOR-04",
+      "eje": "normatividad_educativa_y_proceso",
+      "enunciado": "El Decreto Único Reglamentario del Sector Educación en Colombia es el:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "C",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "C": "C. Decreto 1075 de 2015, que compila la reglamentación del sector educativo.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
+    },
+    {
+      "numero": 8,
+      "id": "NOR-05",
+      "eje": "normatividad_educativa_y_proceso",
+      "enunciado": "En el proceso de selección para Bogotá D.C. (Acuerdo No. 270 de 2026), la inscripción y consulta de la OPEC se gestionan en:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. La plataforma SIMO de la Comisión Nacional del Servicio Civil (CNSC).",
+        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
+    },
+    {
+      "numero": 9,
+      "id": "CB-05",
+      "eje": "competencias_basicas_y_lectura_critica",
+      "enunciado": "Si un texto sostiene que una medida es justa solo porque la aprobó la mayoría, sin examinar derechos fundamentales, incurre en:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "D",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "C": "C. Confunde el plano literal con el plano inferencial o pragmático del lenguaje.",
+        "D": "D. Apelación a la popularidad o mayoría como criterio suficiente de justicia o verdad."
+      }
+    },
+    {
+      "numero": 10,
+      "id": "CB-06",
+      "eje": "competencias_basicas_y_lectura_critica",
+      "enunciado": "Una sesión de estudio dura 50 minutos: 60% se dedica a práctica de preguntas y el resto a repaso de errores. ¿Cuántos minutos van a repaso de errores?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A",
+      "opciones_detalle": {
+        "A": "A. El 40% restante de 50 minutos equivale a 20 minutos.",
+        "B": "B. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
+    }
+  ]
+}

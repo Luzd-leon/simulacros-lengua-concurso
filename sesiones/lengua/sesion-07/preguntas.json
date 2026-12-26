@@ -1,0 +1,197 @@
+{
+  "sesion": "sesion-07",
+  "titulo": "Sesión 07 (Día 7) - Integración Semana 1: Disciplina, Pedagogía, Norma y Análisis",
+  "total_preguntas": 10,
+  "preguntas": [
+    {
+      "numero": 1,
+      "id": "LC-19",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "Cuando un texto literario emplea ironía sostenida, el lector debe:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. Contrastarse el sentido literal aparente con el sentido implícito o crítico sugerido por el contexto.",
+        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
+    },
+    {
+      "numero": 2,
+      "id": "LC-20",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "La anáfora y la catáfora son mecanismos de cohesión gramatical que operan mediante:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "C",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "C": "C. La remisión a elementos ya mencionados (anáfora) o que se mencionarán enseguida (catáfora).",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
+    },
+    {
+      "numero": 3,
+      "id": "LC-21",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "En la argumentación, una falacia ad hominem ocurre cuando se ataca:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A",
+      "opciones_detalle": {
+        "A": "A. A la persona que sostiene el argumento en lugar de refutar las razones o evidencias del argumento.",
+        "B": "B. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
+    },
+    {
+      "numero": 4,
+      "id": "PED-19",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Para cerrar una unidad didáctica de comprensión lectora con mirada metacognitiva, conviene pedir a los estudiantes que:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "D",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "C": "C. Confunde el plano literal con el plano inferencial o pragmático del lenguaje.",
+        "D": "D. Identifiquen qué estrategias les sirvieron más, dónde tuvieron tropiezos y cómo resolverán retos similares."
+      }
+    },
+    {
+      "numero": 5,
+      "id": "PED-20",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Cuando dos docentes de Lengua Castellana unifican criterios de evaluación de producción textual en el mismo grado, logran:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. Mayor equidad, coherencia curricular y claridad en las expectativas para los estudiantes.",
+        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
+    },
+    {
+      "numero": 6,
+      "id": "PED-21",
+      "eje": "pedagogia_didactica_y_casos",
+      "enunciado": "Si un estudiante responde con inseguridad pero acierta en el razonamiento, la retroalimentación docente debe:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A",
+      "opciones_detalle": {
+        "A": "A. Validar la solidez de su razonamiento y reforzar su confianza para argumentar con claridad.",
+        "B": "B. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
+    },
+    {
+      "numero": 7,
+      "id": "NOR-12",
+      "eje": "normatividad_educativa_y_proceso",
+      "enunciado": "Las reglas vinculantes de cada convocatoria docente (fechas, pruebas, ponderaciones y requisitos específicos) están fijadas en:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "C",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "C": "C. El respectivo Acuerdo de convocatoria, su Anexo Técnico y la OPEC registrada en SIMO.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
+    },
+    {
+      "numero": 8,
+      "id": "NOR-13",
+      "eje": "normatividad_educativa_y_proceso",
+      "enunciado": "La prueba de aptitudes y competencias básicas en el proceso de selección docente tiene carácter:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "B",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. Eliminatorio, conforme a las reglas del Acuerdo y del Anexo Técnico del proceso.",
+        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
+    },
+    {
+      "numero": 9,
+      "id": "CB-13",
+      "eje": "competencias_basicas_y_lectura_critica",
+      "enunciado": "Si una conclusión general se apoya en un único ejemplo aislado o no representativo, se comete:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "D",
+      "opciones_detalle": {
+        "A": "A. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "B": "B. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "C": "C. Confunde el plano literal con el plano inferencial o pragmático del lenguaje.",
+        "D": "D. Generalización apresurada a partir de una muestra insuficiente o sesgada."
+      }
+    },
+    {
+      "numero": 10,
+      "id": "CB-14",
+      "eje": "competencias_basicas_y_lectura_critica",
+      "enunciado": "Al finalizar la Semana 1 (70 preguntas), si un aspirante logra 56 aciertos totales, su porcentaje acumulado semanal es:",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "respuesta_correcta": "A",
+      "opciones_detalle": {
+        "A": "A. 56 dividido entre 70 equivale exactamente al 80% de aciertos.",
+        "B": "B. Interpreta el enunciado de forma literal sin considerar la intención comunicativa ni el contexto.",
+        "C": "C. Toma un detalle secundario del texto como si fuera la tesis o regla principal.",
+        "D": "D. Confunde el plano literal con el plano inferencial o pragmático del lenguaje."
+      }
+    }
+  ]
+}

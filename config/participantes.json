@@ -1,6 +1,16 @@
 {
   "participantes": [
-    { "id": "p1", "nombre": "LuzD-León", "rol": "Docente Lengua Castellana" },
-    { "id": "p2", "nombre": "Edwarm", "rol": "Docente / Aspirante" }
+    {
+      "id": "p1",
+      "nombre": "LuzD-León",
+      "area": "Lengua Castellana",
+      "carpeta_sesiones": "lengua"
+    },
+    {
+      "id": "p2",
+      "nombre": "Edwarm",
+      "area": "Ciencias Sociales",
+      "carpeta_sesiones": "sociales"
+    }
   ]
 }

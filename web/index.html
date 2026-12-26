@@ -1,117 +1,191 @@
 <!DOCTYPE html>
-<html lang="es" data-tema="claro">
+<html lang="es" data-tema="morado-negro">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Simulacros Concurso Docente · Lengua Castellana</title>
+  <title>Concurso Docente · Lengua Castellana y Ciencias Sociales</title>
   <link rel="stylesheet" href="css/estilos.css" />
 </head>
 <body>
-  <header class="topbar">
-    <div class="topbar-izq">
-      <div class="logo-badge">LC</div>
-      <div>
-        <h1>Simulacros Concurso Docente</h1>
-        <p class="subtitulo">Lengua Castellana · Proceso Bogotá D.C.</p>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-logo">CD</div>
+        <div>
+          <div class="brand-title">Concurso Docente</div>
+          <div class="brand-sub">LC (LuzD-León) · CS (Edwarm)</div>
+        </div>
       </div>
-    </div>
 
-    <div class="topbar-der">
-      <button id="btn-tema" class="btn-secundario" type="button" title="Cambiar modo claro/oscuro">
-        🌙 Oscuro
-      </button>
-      <div id="pill-resumen" class="pill-marcador">Cargando...</div>
-    </div>
-  </header>
+      <nav class="nav-group">
+        <div class="nav-label">PRINCIPAL</div>
+        <button class="nav-item activa" data-vista="inicio" type="button">🏠 Inicio</button>
+        <button class="nav-item" data-vista="simulacro" type="button">📝 Simulacro</button>
+        <button class="nav-item" data-vista="tablero" type="button">📊 Tablero y acumulado</button>
+      </nav>
 
-  <main class="contenedor">
-    <!-- Barra de navegación entre vistas -->
-    <nav class="tabs" aria-label="Vistas del simulacro">
-      <button class="tab-btn activa" data-vista="simulacro" type="button">📝 Simulacro</button>
-      <button class="tab-btn" data-vista="tablero" type="button">📊 Tablero y acumulado</button>
-    </nav>
+      <nav class="nav-group">
+        <div class="nav-label">ESTAMENTOS PRUEBA DOCENTE</div>
+        <button class="nav-item filtro-eje" data-eje="all" type="button">📚 Todos los estamentos</button>
+        <button class="nav-item filtro-eje" data-eje="lengua_castellana_disciplinar" type="button">✍️ Lengua Castellana (LuzD)</button>
+        <button class="nav-item filtro-eje" data-eje="ciencias_sociales_disciplinar" type="button">🌍 Ciencias Sociales (Edwarm)</button>
+        <button class="nav-item filtro-eje" data-eje="comprension_lectora" type="button">📖 Comprensión Lectora</button>
+        <button class="nav-item filtro-eje" data-eje="aptitud_numerica" type="button">🔢 Aptitud Numérica</button>
+        <button class="nav-item filtro-eje" data-eje="pedagogia_normativa" type="button">⚖️ Pedagogía y Normativa</button>
+        <button class="nav-item filtro-eje" data-eje="psicotecnica_blandas" type="button">🧠 Psicotécnica / Blandas</button>
+      </nav>
 
-    <!-- VISTA 1: SIMULACRO -->
-    <section id="vista-simulacro" class="vista activa">
-      <div class="panel">
-        <div class="grid-controles">
-          <label class="campo">
-            <span>Sesión diaria</span>
-            <select id="select-sesion">
-              <option value="sesion-01">Sesión 01 · Día 1</option>
-              <option value="sesion-02">Sesión 02 · Día 2</option>
-              <option value="sesion-03">Sesión 03 · Día 3</option>
-              <option value="sesion-04">Sesión 04 · Día 4</option>
-              <option value="sesion-05">Sesión 05 · Día 5</option>
-              <option value="sesion-06">Sesión 06 · Día 6</option>
-              <option value="sesion-07">Sesión 07 · Día 7</option>
-            </select>
-          </label>
+      <nav class="nav-group">
+        <div class="nav-label">GUÍA</div>
+        <button class="nav-item" data-vista="guia" type="button">🎯 Estamentos del concurso</button>
+      </nav>
 
-          <label class="campo">
-            <span>Participante</span>
-            <select id="select-participante">
-              <option value="p1">LuzD-León (p1)</option>
-              <option value="p2">Edwarm (p2)</option>
-            </select>
-          </label>
+      <div class="sidebar-stats">
+        <div class="stat-box">
+          <span class="stat-mini-label">LUZD-LEÓN (LC)</span>
+          <strong id="side-p1">0 pts</strong>
+        </div>
+        <div class="stat-box">
+          <span class="stat-mini-label">EDWARM (CS)</span>
+          <strong id="side-p2">0 pts</strong>
+        </div>
+      </div>
+    </aside>
 
-          <div class="campo-btn">
-            <button id="btn-cargar" class="btn-primario" type="button">Cargar sesión</button>
+    <div class="main-col">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="btn-menu" class="btn-ghost solo-movil" type="button" aria-label="Menú">☰</button>
+          <span id="badge-area-activa" class="chip-morado">Área: Lengua Castellana (LuzD-León)</span>
+          <span id="badge-eje-activo" class="chip-borde">Estamento: Todos</span>
+        </div>
+
+        <div class="topbar-right">
+          <button id="btn-tema" class="btn-ghost" type="button">☀️ Modo Claro</button>
+          <div id="pill-resumen" class="pill-score">LuzD-León: 0 · Edwarm: 0</div>
+        </div>
+      </header>
+
+      <main class="content">
+        <section id="vista-inicio" class="vista activa">
+          <div class="hero-header">
+            <h1>Simulacros Concurso Docente</h1>
+            <p>Rutas diferenciadas por área: <strong>Lengua Castellana</strong> para <strong>LuzD-León</strong> y <strong>Ciencias Sociales</strong> para <strong>Edwarm</strong>, con todos los estamentos de la prueba docente.</p>
           </div>
-        </div>
-      </div>
 
-      <div id="panel-progreso" class="panel oculto">
-        <div class="progreso-header">
-          <div>
-            <h2 id="titulo-sesion">Sesión</h2>
-            <p id="subtitulo-sesion" class="texto-suave"></p>
+          <article class="hero-card">
+            <span class="badge-recomendado">◎ Sesión diferenciada por concursante</span>
+            <h2>Practicar sesión diaria</h2>
+            <p>Al seleccionar a <strong>LuzD-León</strong> se cargan las sesiones de <strong>Lengua Castellana</strong>; al seleccionar a <strong>Edwarm</strong> se cargan las sesiones de <strong>Ciencias Sociales</strong>.</p>
+            <div class="hero-meta">
+              Lengua Castellana · Ciencias Sociales · Comprensión Lectora · Aptitud Numérica · Pedagogía y Normativa · Psicotécnica / Blandas
+            </div>
+            <div class="hero-actions">
+              <button id="btn-ir-simulacro" class="btn-morado" type="button">Ir al simulacro</button>
+              <button id="btn-ir-tablero" class="btn-borde" type="button">Ver tablero acumulado</button>
+            </div>
+          </article>
+
+          <div class="acordeon-card">
+            <button id="btn-acordeon" class="acordeon-trigger" type="button">
+              <span>Estamentos evaluados en el concurso docente y cómo funciona esta plataforma</span>
+              <span id="icono-acordeon">▾</span>
+            </button>
+            <div id="contenido-acordeon" class="acordeon-body oculto">
+              <p>La prueba de ingreso al magisterio evalúa <strong>Componente Disciplinar</strong> (Lengua Castellana para LuzD-León y Ciencias Sociales para Edwarm), <strong>Comprensión Lectora</strong>, <strong>Aptitud Numérica</strong>, <strong>Pedagogía y Normativa Educativa</strong> y <strong>Prueba Psicotécnica / Competencias Blandas</strong>. Cada error muestra la explicación al instante y suma al tablero de cada participante.</p>
+            </div>
           </div>
-          <span id="contador-progreso" class="badge-progreso">0 / 10</span>
-        </div>
-        <div class="barra-fondo">
-          <div id="barra-relleno" class="barra-relleno" style="width: 0%;"></div>
-        </div>
-      </div>
+        </section>
 
-      <div id="lista-preguntas" class="lista-preguntas"></div>
+        <section id="vista-simulacro" class="vista">
+          <div class="card-panel">
+            <div class="grid-controles">
+              <label class="campo">
+                <span>Participante y área</span>
+                <select id="select-participante">
+                  <option value="p1">LuzD-León (p1) · Lengua Castellana</option>
+                  <option value="p2">Edwarm (p2) · Ciencias Sociales</option>
+                </select>
+              </label>
 
-      <div id="panel-cierre" class="panel oculto">
-        <div class="cierre-acciones">
-          <button id="btn-guardar-avance" class="btn-exito" type="button">
-            💾 Guardar y sumar avance
-          </button>
-          <button id="btn-reiniciar-sesion" class="btn-secundario" type="button">
-            ↺ Reiniciar respuestas
-          </button>
-        </div>
-        <div id="resultado-sesion" class="resultado-alerta oculto"></div>
-      </div>
-    </section>
+              <label class="campo">
+                <span>Sesión</span>
+                <select id="select-sesion">
+                  <option value="sesion-01">Sesión 01 · Día 1</option>
+                  <option value="sesion-02">Sesión 02 · Día 2</option>
+                  <option value="sesion-03">Sesión 03 · Día 3</option>
+                  <option value="sesion-04">Sesión 04 · Día 4</option>
+                  <option value="sesion-05">Sesión 05 · Día 5</option>
+                  <option value="sesion-06">Sesión 06 · Día 6</option>
+                  <option value="sesion-07">Sesión 07 · Día 7</option>
+                </select>
+              </label>
 
-    <!-- VISTA 2: TABLERO -->
-    <section id="vista-tablero" class="vista">
-      <div class="grid-tarjetas">
-        <div id="card-p1" class="tarjeta-participante"></div>
-        <div id="card-p2" class="tarjeta-participante"></div>
-      </div>
+              <div class="campo-btn">
+                <button id="btn-cargar" class="btn-morado" type="button">Cargar sesión</button>
+              </div>
+            </div>
+          </div>
 
-      <div class="panel">
-        <div class="panel-header-flex">
-          <h2>Historial de sesiones guardadas</h2>
-          <button id="btn-exportar-json" class="btn-secundario" type="button">
-            ⬇ Exportar respaldo JSON
-          </button>
-        </div>
-        <div id="tabla-historial" class="tabla-scroll"></div>
-      </div>
-    </section>
-  </main>
+          <div id="panel-progreso" class="card-panel oculto">
+            <div class="progreso-top">
+              <div>
+                <h2 id="titulo-sesion">Sesión</h2>
+                <p id="subtitulo-sesion" class="texto-muted"></p>
+              </div>
+              <span id="contador-progreso" class="chip-morado">0 / 10</span>
+            </div>
+            <div class="barra-track">
+              <div id="barra-fill" class="barra-fill" style="width: 0%;"></div>
+            </div>
+          </div>
 
-  <footer class="pie">
-    creado por LuzD-León
-  </footer>
+          <div id="lista-preguntas" class="lista-preguntas"></div>
+
+          <div id="panel-cierre" class="card-panel oculto">
+            <div class="cierre-row">
+              <button id="btn-guardar-avance" class="btn-morado" type="button">Guardar y sumar avance</button>
+              <button id="btn-reiniciar-sesion" class="btn-borde" type="button">Reiniciar sesión</button>
+            </div>
+            <div id="resultado-sesion" class="aviso-resultado oculto"></div>
+          </div>
+        </section>
+
+        <section id="vista-tablero" class="vista">
+          <div class="grid-dos">
+            <div id="card-p1" class="card-panel"></div>
+            <div id="card-p2" class="card-panel"></div>
+          </div>
+
+          <div class="card-panel">
+            <div class="flex-between">
+              <h2>Historial de sesiones guardadas</h2>
+              <button id="btn-exportar-json" class="btn-borde" type="button">Exportar JSON</button>
+            </div>
+            <div id="tabla-historial" class="tabla-wrap"></div>
+          </div>
+        </section>
+
+        <section id="vista-guia" class="vista">
+          <div class="card-panel">
+            <h2>Estamentos de la prueba de ingreso al concurso docente</h2>
+            <ul class="lista-estamentos">
+              <li><strong>Lengua Castellana (LuzD-León):</strong> comprensión y producción textual, análisis literario, pragmática, gramática, lingüística y didáctica de la lengua.</li>
+              <li><strong>Ciencias Sociales (Edwarm):</strong> historia, geografía, constitución política y democracia, ciudadanía, ordenamiento territorial y didáctica de las ciencias sociales.</li>
+              <li><strong>Comprensión Lectora:</strong> lectura literal, inferencial y crítica; identificación de tesis, argumentos, supuestos y postura del autor.</li>
+              <li><strong>Aptitud Numérica:</strong> razonamiento cuantitativo, porcentajes, proporciones, interpretación de datos y resolución de problemas.</li>
+              <li><strong>Pedagogía y Normativa Educativa:</strong> evaluación formativa, inclusión / DUA, convivencia escolar, proyectos pedagógicos y normativa docente.</li>
+              <li><strong>Prueba Psicotécnica / Competencias Blandas:</strong> ética profesional, resolución de conflictos, trabajo colaborativo y liderazgo educativo.</li>
+            </ul>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        creado por LuzD-León
+      </footer>
+    </div>
+  </div>
 
   <script src="js/app.js"></script>
 </body>
