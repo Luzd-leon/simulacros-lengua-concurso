@@ -44,6 +44,7 @@ let respuestasUsuario = {};
 let ejeFiltroActual = "all";
 let timerBaile = null;
 let timerLlanto = null;
+let itemsBancoCache = [];
 
 function leerEstado() {
   const raw = localStorage.getItem(STORAGE_KEY);
@@ -61,6 +62,17 @@ function leerEstado() {
 
 function guardarEstado(estado) {
   localStorage.setItem(STORAGE_KEY, JSON.stringify(estado));
+}
+
+function barajarLista(arr) {
+  const copia = arr.slice();
+  for (let i = copia.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    const tmp = copia[i];
+    copia[i] = copia[j];
+    copia[j] = tmp;
+  }
+  return copia;
 }
 
 function aplicarTema(tema) {
@@ -90,17 +102,6 @@ function renderizarPlan(clavePlan) {
     .join("");
 }
 
-function mostrarVista(vistaId) {
-  document.querySelectorAll(".vista").forEach((v) => v.classList.remove("activa"));
-  document.querySelectorAll(".nav-item[data-vista]").forEach((b) => b.classList.remove("activa"));
-  const target = document.getElementById("vista-" + vistaId);
-  if (target) target.classList.add("activa");
-  document.querySelectorAll('.nav-item[data-vista="' + vistaId + '"]').forEach((b) => b.classList.add("activa"));
-  const sidebar = document.getElementById("sidebar");
-  if (sidebar) sidebar.classList.remove("abierta");
-  if (vistaId === "tablero") renderizarTablero();`n  if (vistaId === "banco") cargarInventarioBanco();
-}
-
 function clasificarEje(preg) {
   const raw = String(preg.eje || "").toLowerCase();
   if (raw.includes("social") || raw.includes("hist") || raw.includes("geo") || raw.includes("const") || raw.includes("ciud")) {
@@ -111,17 +112,6 @@ function clasificarEje(preg) {
   if (raw.includes("psico") || raw.includes("blanda")) return "psicotecnica_blandas";
   if (raw.includes("lectura")) return "comprension_lectora";
   return "lengua_castellana_disciplinar";
-}
-
-function aplicarFiltroEje(eje) {
-  ejeFiltroActual = eje;
-  document.querySelectorAll(".filtro-eje").forEach((b) => {
-    b.classList.toggle("activa", b.getAttribute("data-eje") === eje);
-  });
-  const badgeEje = document.getElementById("badge-eje-activo");
-  if (badgeEje) badgeEje.textContent = "Estamento: " + (ETIQUETAS_EJES[eje] || eje);
-  mostrarVista("simulacro");
-  if (sesionActual) renderizarPreguntas();
 }
 
 function extraerExplicacion(mdText, numero, itemId) {
@@ -162,9 +152,7 @@ function activarAnimacionAcierto() {
   if (msg) msg.textContent = frases[Math.floor(Math.random() * frases.length)];
   box.classList.remove("oculto");
   if (timerBaile) clearTimeout(timerBaile);
-  timerBaile = setTimeout(() => {
-    box.classList.add("oculto");
-  }, 2400);
+  timerBaile = setTimeout(() => box.classList.add("oculto"), 2400);
 }
 
 function activarAnimacionError() {
@@ -179,9 +167,7 @@ function activarAnimacionError() {
   if (msg) msg.textContent = frasesErr[Math.floor(Math.random() * frasesErr.length)];
   box.classList.remove("oculto");
   if (timerLlanto) clearTimeout(timerLlanto);
-  timerLlanto = setTimeout(() => {
-    box.classList.add("oculto");
-  }, 2400);
+  timerLlanto = setTimeout(() => box.classList.add("oculto"), 2400);
 }
 
 function actualizarTarjetaPregunta(preg, opElegida) {
@@ -223,7 +209,7 @@ function renderizarPreguntas() {
   });
 
   if (!filtradas.length) {
-    lista.innerHTML = '<div class="card-panel">No hay preguntas de este estamento en esta sesión. Cambia a "Todos los estamentos" o carga otra sesión.</div>';
+    lista.innerHTML = '<div class="card-panel">No hay preguntas de este estamento en esta sesión. Cambia a "Todos" o carga otra sesión.</div>';
     return;
   }
 
@@ -337,32 +323,9 @@ async function guardarYsumarAvance() {
   guardarEstado(estado);
   renderizarTablero();
 
-  let msgRemoto = "Guardado en este navegador.";
-  if (ENDPOINT_REMOTO) {
-    try {
-      await fetch(ENDPOINT_REMOTO, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          sesion: sesionCod,
-          area: perfil.area,
-          participante_id: pid,
-          participante_nombre: perfil.nombre,
-          aciertos,
-          errores,
-          total,
-          acumulado: estado.acumulado[pid]
-        })
-      });
-      msgRemoto = "Sincronizado en línea.";
-    } catch (_) {
-      msgRemoto = "Guardado local.";
-    }
-  }
-
   const box = document.getElementById("resultado-sesion");
   box.classList.remove("oculto");
-  box.textContent = perfil.nombre + " (" + perfil.area + ") en " + sesionCod + ": " + aciertos + "/" + total + " aciertos (" + Math.round((aciertos / total) * 100) + "%). " + msgRemoto;
+  box.textContent = perfil.nombre + " (" + perfil.area + ") en " + sesionCod + ": " + aciertos + "/" + total + " aciertos (" + Math.round((aciertos / total) * 100) + "%). Guardado en este navegador.";
 }
 
 function renderizarTablero() {
@@ -426,152 +389,12 @@ function exportarJson() {
   URL.revokeObjectURL(url);
 }
 
-document.addEventListener("DOMContentLoaded", () => {
-  document.querySelectorAll(".nav-item[data-vista]").forEach((btn) => {
-    btn.addEventListener("click", () => mostrarVista(btn.getAttribute("data-vista")));
-  });
-
-  document.querySelectorAll(".filtro-eje").forEach((btn) => {
-    btn.addEventListener("click", () => aplicarFiltroEje(btn.getAttribute("data-eje")));
-  });
-
-  document.querySelectorAll(".pill-plan").forEach((btn) => {
-    btn.addEventListener("click", () => renderizarPlan(btn.getAttribute("data-plan")));
-  });
-
-  const selPart = document.getElementById("select-participante");
-  if (selPart) {
-    selPart.addEventListener("change", () => {
-      actualizarBadgeArea();
-      const visSim = document.getElementById("vista-simulacro");
-      if (visSim && visSim.classList.contains("activa")) cargarSesion();
-    });
-  }
-
-  const btnTema = document.getElementById("btn-tema");
-  if (btnTema) {
-    btnTema.addEventListener("click", () => {
-      const actual = document.documentElement.getAttribute("data-tema");
-      aplicarTema(actual === "claro" ? "morado-negro" : "claro");
-    });
-  }
-
-  const btnMenu = document.getElementById("btn-menu");
-  if (btnMenu) {
-    btnMenu.addEventListener("click", () => {
-      const sb = document.getElementById("sidebar");
-      if (sb) sb.classList.toggle("abierta");
-    });
-  }
-
-  const btnAcord = document.getElementById("btn-acordeon");
-  if (btnAcord) {
-    btnAcord.addEventListener("click", () => {
-      const body = document.getElementById("contenido-acordeon");
-      const icon = document.getElementById("icono-acordeon");
-      if (!body) return;
-      const abierto = !body.classList.contains("oculto");
-      body.classList.toggle("oculto");
-      if (icon) icon.textContent = abierto ? "▾" : "▴";
-    });
-  }
-
-  const btnIrSim = document.getElementById("btn-ir-simulacro");
-  if (btnIrSim) {
-    btnIrSim.addEventListener("click", () => {
-      mostrarVista("simulacro");
-      cargarSesion();
-    });
-  }
-
-  const btnIrNorm = document.getElementById("btn-ir-normativa");
-  if (btnIrNorm) {
-    btnIrNorm.addEventListener("click", () => mostrarVista("normativa"));
-  }
-
-  const btnIrBanco = document.getElementById("btn-ir-banco");
-  if (btnIrBanco) {
-    btnIrBanco.addEventListener("click", () => {
-      mostrarVista("banco");
-      cargarInventarioBanco();
-    });
-  }
-
-  const btnRecBanco = document.getElementById("btn-recargar-banco");
-  if (btnRecBanco) btnRecBanco.addEventListener("click", cargarInventarioBanco);
-
-  ["select-area-banco", "select-eje-banco"].forEach((id) => {
-    const el = document.getElementById(id);
-    if (el) el.addEventListener("change", renderizarListaBanco);
-  });
-
-  const inpBus = document.getElementById("input-buscar-banco");
-  if (inpBus) inpBus.addEventListener("input", renderizarListaBanco);
-
-  const btnCargar = document.getElementById("btn-cargar");
-  if (btnCargar) btnCargar.addEventListener("click", cargarSesion);
-
-  const btnGuardar = document.getElementById("btn-guardar-avance");
-  if (btnGuardar) btnGuardar.addEventListener("click", guardarYsumarAvance);
-
-  const btnReiniciar = document.getElementById("btn-reiniciar-sesion");
-  if (btnReiniciar) btnReiniciar.addEventListener("click", cargarSesion);
-
-  const btnExportar = document.getElementById("btn-exportar-json");
-  if (btnExportar) btnExportar.addEventListener("click", exportarJson);
-
-  const toastBaile = document.getElementById("celebracion-baile");
-  if (toastBaile) {
-    toastBaile.addEventListener("click", () => toastBaile.classList.add("oculto"));
-  }
-
-  const toastLlanto = document.getElementById("llanto-error");
-  if (toastLlanto) {
-    toastLlanto.addEventListener("click", () => toastLlanto.classList.add("oculto"));
-  }
-
-  const listaPreg = document.getElementById("lista-preguntas");
-  if (listaPreg) {
-    listaPreg.addEventListener("click", (ev) => {
-      const btn = ev.target.closest(".opcion-btn");
-      if (!btn || !sesionActual) return;
-      const qid = btn.getAttribute("data-qid");
-      const op = btn.getAttribute("data-op");
-      const preg = sesionActual.preguntas.find((p) => p.id === qid);
-      if (!preg) return;
-      respuestasUsuario[qid] = op;
-      actualizarTarjetaPregunta(preg, op);
-      actualizarProgreso();
-    });
-  }
-
-  aplicarTema(localStorage.getItem(TEMA_KEY) || "morado-negro");
-  actualizarBadgeArea();
-  renderizarPlan("1dia");
-  renderizarTablero();
-});
-
-
-function barajarLista(arr) {
-  const copia = arr.slice();
-  for (let i = copia.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    const tmp = copia[i];
-    copia[i] = copia[j];
-    copia[j] = tmp;
-  }
-  return copia;
-}
-
-let itemsBancoCache = [];
-
 async function cargarInventarioBanco() {
   const resumen = document.getElementById("resumen-banco");
   const lista = document.getElementById("lista-banco");
   if (!resumen || !lista) return;
 
   resumen.textContent = "Verificando preguntas en banco_preguntas/...";
-
   const fuentes = [
     { carpeta: "lengua", areaLabel: "Lengua Castellana", archivo: "../banco_preguntas/banco_lengua.json" },
     { carpeta: "sociales", areaLabel: "Ciencias Sociales", archivo: "../banco_preguntas/banco_sociales.json" }
@@ -587,13 +410,7 @@ async function cargarInventarioBanco() {
         const data = await res.json();
         const pregs = Array.isArray(data.preguntas) ? data.preguntas : [];
         conteos[f.carpeta] = pregs.length;
-        pregs.forEach((p) => {
-          acum.push({
-            ...p,
-            _carpeta: f.carpeta,
-            _areaLabel: p.area || f.areaLabel
-          });
-        });
+        pregs.forEach((p) => acum.push({ ...p, _carpeta: f.carpeta, _areaLabel: p.area || f.areaLabel }));
       } else {
         conteos[f.carpeta] = 0;
       }
@@ -603,12 +420,9 @@ async function cargarInventarioBanco() {
   }
 
   itemsBancoCache = acum;
-  const lcCount = conteos.lengua ?? 0;
-  const csCount = conteos.sociales ?? 0;
   resumen.textContent =
-    "Total en banco: " + acum.length + " preguntas (" +
-    "Lengua Castellana: " + lcCount + " · Ciencias Sociales: " + csCount + ")";
-
+    "Total en banco: " + acum.length + " preguntas (Lengua Castellana: " + (conteos.lengua ?? 0) +
+    " · Ciencias Sociales: " + (conteos.sociales ?? 0) + ")";
   renderizarListaBanco();
 }
 
@@ -625,12 +439,8 @@ function renderizarListaBanco() {
     if (ejeSel !== "all" && clasificarEje(p) !== ejeSel) return false;
     if (q) {
       const texto = [
-        p.id || "",
-        p.eje || "",
-        p._areaLabel || "",
-        p.enunciado || "",
-        p.explicacion || "",
-        ...Object.values(p.opciones_detalle || {})
+        p.id || "", p.eje || "", p._areaLabel || "", p.enunciado || "",
+        p.explicacion || "", ...Object.values(p.opciones_detalle || {})
       ].join(" ").toLowerCase();
       if (!texto.includes(q)) return false;
     }
@@ -644,16 +454,12 @@ function renderizarListaBanco() {
 
   lista.innerHTML = filtrados.map((p) => {
     const ops = ["A", "B", "C", "D"]
-      .map((l) => {
-        const marca = l === p.respuesta_correcta ? " ✓" : "";
-        return "<li>" + textoOpcion(p, l) + marca + "</li>";
-      })
+      .map((l) => "<li>" + textoOpcion(p, l) + (l === p.respuesta_correcta ? " ✓" : "") + "</li>")
       .join("");
-
     return (
       '<article class="pregunta-card">' +
         '<div class="pregunta-meta">' +
-          '<strong>' + (p.id || "ITEM") + " · " + p._areaLabel + "</strong>" +
+          "<strong>" + (p.id || "ITEM") + " · " + p._areaLabel + "</strong>" +
           '<span class="chip-morado">' + (p.eje || "general") + "</span>" +
         "</div>" +
         '<p class="enunciado">' + (p.enunciado || "") + "</p>" +
@@ -662,4 +468,117 @@ function renderizarListaBanco() {
       "</article>"
     );
   }).join("");
+}
+
+function mostrarVista(vistaId) {
+  document.querySelectorAll(".vista").forEach((v) => v.classList.remove("activa"));
+  document.querySelectorAll(".nav-item[data-vista]").forEach((b) => b.classList.remove("activa"));
+  const target = document.getElementById("vista-" + vistaId);
+  if (target) target.classList.add("activa");
+  document.querySelectorAll('.nav-item[data-vista="' + vistaId + '"]').forEach((b) => b.classList.add("activa"));
+  const sidebar = document.getElementById("sidebar");
+  if (sidebar) sidebar.classList.remove("abierta");
+  if (vistaId === "tablero") renderizarTablero();
+  if (vistaId === "banco") cargarInventarioBanco();
+}
+
+function aplicarFiltroEje(eje) {
+  ejeFiltroActual = eje;
+  document.querySelectorAll(".filtro-eje").forEach((b) => {
+    b.classList.toggle("activa", b.getAttribute("data-eje") === eje);
+  });
+  const badgeEje = document.getElementById("badge-eje-activo");
+  if (badgeEje) badgeEje.textContent = "Estamento: " + (ETIQUETAS_EJES[eje] || eje);
+  mostrarVista("simulacro");
+  if (sesionActual) renderizarPreguntas();
+}
+
+function initApp() {
+  document.querySelectorAll(".nav-item[data-vista]").forEach((btn) => {
+    btn.addEventListener("click", () => mostrarVista(btn.getAttribute("data-vista")));
+  });
+
+  document.querySelectorAll(".filtro-eje").forEach((btn) => {
+    btn.addEventListener("click", () => aplicarFiltroEje(btn.getAttribute("data-eje")));
+  });
+
+  document.querySelectorAll(".pill-plan").forEach((btn) => {
+    btn.addEventListener("click", () => renderizarPlan(btn.getAttribute("data-plan")));
+  });
+
+  document.getElementById("select-participante")?.addEventListener("change", () => {
+    actualizarBadgeArea();
+    if (document.getElementById("vista-simulacro")?.classList.contains("activa")) cargarSesion();
+  });
+
+  document.getElementById("btn-tema")?.addEventListener("click", () => {
+    const actual = document.documentElement.getAttribute("data-tema");
+    aplicarTema(actual === "claro" ? "morado-negro" : "claro");
+  });
+
+  document.getElementById("btn-menu")?.addEventListener("click", () => {
+    document.getElementById("sidebar")?.classList.toggle("abierta");
+  });
+
+  document.getElementById("btn-acordeon")?.addEventListener("click", () => {
+    const body = document.getElementById("contenido-acordeon");
+    const icon = document.getElementById("icono-acordeon");
+    if (!body) return;
+    const abierto = !body.classList.contains("oculto");
+    body.classList.toggle("oculto");
+    if (icon) icon.textContent = abierto ? "▾" : "▴";
+  });
+
+  document.getElementById("btn-ir-simulacro")?.addEventListener("click", () => {
+    mostrarVista("simulacro");
+    cargarSesion();
+  });
+
+  document.getElementById("btn-ir-normativa")?.addEventListener("click", () => mostrarVista("normativa"));
+
+  document.getElementById("btn-ir-banco")?.addEventListener("click", () => {
+    mostrarVista("banco");
+    cargarInventarioBanco();
+  });
+
+  document.getElementById("btn-recargar-banco")?.addEventListener("click", cargarInventarioBanco);
+
+  ["select-area-banco", "select-eje-banco"].forEach((id) => {
+    document.getElementById(id)?.addEventListener("change", renderizarListaBanco);
+  });
+
+  document.getElementById("input-buscar-banco")?.addEventListener("input", renderizarListaBanco);
+  document.getElementById("btn-cargar")?.addEventListener("click", cargarSesion);
+  document.getElementById("btn-guardar-avance")?.addEventListener("click", guardarYsumarAvance);
+  document.getElementById("btn-reiniciar-sesion")?.addEventListener("click", cargarSesion);
+  document.getElementById("btn-exportar-json")?.addEventListener("click", exportarJson);
+  document.getElementById("celebracion-baile")?.addEventListener("click", () => {
+    document.getElementById("celebracion-baile")?.classList.add("oculto");
+  });
+  document.getElementById("llanto-error")?.addEventListener("click", () => {
+    document.getElementById("llanto-error")?.classList.add("oculto");
+  });
+
+  document.getElementById("lista-preguntas")?.addEventListener("click", (ev) => {
+    const btn = ev.target.closest(".opcion-btn");
+    if (!btn || !sesionActual) return;
+    const qid = btn.getAttribute("data-qid");
+    const op = btn.getAttribute("data-op");
+    const preg = sesionActual.preguntas.find((p) => p.id === qid);
+    if (!preg) return;
+    respuestasUsuario[qid] = op;
+    actualizarTarjetaPregunta(preg, op);
+    actualizarProgreso();
+  });
+
+  aplicarTema(localStorage.getItem(TEMA_KEY) || "morado-negro");
+  actualizarBadgeArea();
+  renderizarPlan("1dia");
+  renderizarTablero();
+}
+
+if (document.readyState === "loading") {
+  document.addEventListener("DOMContentLoaded", initApp);
+} else {
+  initApp();
 }
