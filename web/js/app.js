@@ -49,7 +49,7 @@ const RUTAS_MODALIDAD = {
 
 const STORAGE_KEY = "simulacro_concurso_estado_v3";
 const TEMA_KEY = "simulacro_concurso_tema";
-const ENDPOINT_REMOTO = "";
+const DISPOSITIVO_KEY = "simulacro_concurso_dispositivo";
 
 let sesionActual = null;
 let explicacionesMdActual = "";
@@ -86,6 +86,29 @@ function barajarLista(arr) {
     copia[j] = tmp;
   }
   return copia;
+}
+
+function resolverDispositivoEfectivo(preferencia) {
+  if (preferencia === "celular" || preferencia === "pc") return preferencia;
+  const esMovilUA = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent || "");
+  if (window.innerWidth <= 820 || esMovilUA) return "celular";
+  return "pc";
+}
+
+function aplicarModoDispositivo(preferencia) {
+  const pref = preferencia || "auto";
+  localStorage.setItem(DISPOSITIVO_KEY, pref);
+  const efectivo = resolverDispositivoEfectivo(pref);
+  document.documentElement.setAttribute("data-dispositivo", efectivo);
+
+  document.querySelectorAll(".btn-dispositivo").forEach((b) => {
+    b.classList.toggle("activa", b.getAttribute("data-modo") === pref);
+  });
+
+  const badge = document.getElementById("badge-modo-dispositivo");
+  if (badge) {
+    badge.textContent = "Vista: " + (efectivo === "celular" ? "Celular" : "Computador") + (pref === "auto" ? " (Auto)" : "");
+  }
 }
 
 function aplicarTema(tema) {
@@ -528,10 +551,11 @@ function renderizarListaBanco() {
 
 function mostrarVista(vistaId) {
   document.querySelectorAll(".vista").forEach((v) => v.classList.remove("activa"));
-  document.querySelectorAll(".nav-item[data-vista]").forEach((b) => b.classList.remove("activa"));
+  document.querySelectorAll(".nav-item[data-vista], .bottom-nav-btn[data-vista]").forEach((b) => {
+    b.classList.toggle("activa", b.getAttribute("data-vista") === vistaId);
+  });
   const target = document.getElementById("vista-" + vistaId);
   if (target) target.classList.add("activa");
-  document.querySelectorAll('.nav-item[data-vista="' + vistaId + '"]').forEach((b) => b.classList.add("activa"));
   const sidebar = document.getElementById("sidebar");
   if (sidebar) sidebar.classList.remove("abierta");
   if (vistaId === "tablero") renderizarTablero();
@@ -576,7 +600,7 @@ function configurarModalidadRuta() {
 }
 
 function initApp() {
-  document.querySelectorAll(".nav-item[data-vista]").forEach((btn) => {
+  document.querySelectorAll(".nav-item[data-vista], .bottom-nav-btn[data-vista]").forEach((btn) => {
     btn.addEventListener("click", () => mostrarVista(btn.getAttribute("data-vista")));
   });
 
@@ -586,6 +610,15 @@ function initApp() {
 
   document.querySelectorAll(".pill-plan").forEach((btn) => {
     btn.addEventListener("click", () => renderizarPlan(btn.getAttribute("data-plan")));
+  });
+
+  document.querySelectorAll(".btn-dispositivo").forEach((btn) => {
+    btn.addEventListener("click", () => aplicarModoDispositivo(btn.getAttribute("data-modo")));
+  });
+
+  window.addEventListener("resize", () => {
+    const pref = localStorage.getItem(DISPOSITIVO_KEY) || "auto";
+    if (pref === "auto") aplicarModoDispositivo("auto");
   });
 
   document.getElementById("select-participante")?.addEventListener("change", () => {
@@ -654,6 +687,7 @@ function initApp() {
   });
 
   configurarModalidadRuta();
+  aplicarModoDispositivo(localStorage.getItem(DISPOSITIVO_KEY) || "auto");
   aplicarTema(localStorage.getItem(TEMA_KEY) || "morado-negro");
   actualizarBadgeArea();
   renderizarPlan("1dia");

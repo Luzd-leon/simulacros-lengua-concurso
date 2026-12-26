@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="es" data-tema="morado-negro">
+<html lang="es" data-tema="morado-negro" data-dispositivo="auto">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Concurso Docente · Lengua Castellana y Ciencias Sociales</title>
-  <link rel="stylesheet" href="css/estilos.css?v=fixall1" />
+  <link rel="stylesheet" href="css/estilos.css?v=resp1" />
 </head>
 <body>
   <div class="app-shell">
@@ -36,9 +36,9 @@
       </nav>
 
       <nav class="nav-group">
-        <div class="nav-label">NORMATIVA Y CRITERIO</div>
+        <div class="nav-label">NORMATIVA Y BANCO</div>
         <button class="nav-item" data-vista="normativa" type="button">📜 Normativa clave y casos</button>
-              <button class="nav-item" data-vista="banco" type="button">🗂️ Banco de preguntas</button>
+        <button class="nav-item" data-vista="banco" type="button">🗂️ Banco de preguntas</button>
       </nav>
 
       <div class="sidebar-stats">
@@ -59,9 +59,15 @@
           <button id="btn-menu" class="btn-ghost solo-movil" type="button" aria-label="Menú">☰</button>
           <span id="badge-area-activa" class="chip-morado">Área: Lengua Castellana (LuzD-León)</span>
           <span id="badge-eje-activo" class="chip-borde">Estamento: Todos</span>
+          <span id="badge-modo-dispositivo" class="chip-borde">Vista: Computador</span>
         </div>
 
         <div class="topbar-right">
+          <div class="selector-dispositivo" role="group" aria-label="Versión según dispositivo">
+            <button id="btn-modo-auto" class="btn-dispositivo activa" data-modo="auto" type="button">Auto</button>
+            <button id="btn-modo-celular" class="btn-dispositivo" data-modo="celular" type="button">📱 Celular</button>
+            <button id="btn-modo-pc" class="btn-dispositivo" data-modo="pc" type="button">💻 PC</button>
+          </div>
           <button id="btn-tema" class="btn-ghost" type="button">☀️ Modo Claro</button>
           <div id="pill-resumen" class="pill-score">LuzD-León: 0 · Edwarm: 0</div>
         </div>
@@ -71,12 +77,12 @@
         <section id="vista-inicio" class="vista activa">
           <div class="hero-header">
             <h1>Simulacros Concurso Docente</h1>
-            <p>Preparación diferenciada para <strong>LuzD-León</strong> (<strong>Lengua Castellana</strong>) y <strong>Edwarm</strong> (<strong>Ciencias Sociales</strong>), cubriendo los estamentos clave de la prueba docente.</p>
+            <p>Preparación diferenciada para <strong>LuzD-León</strong> (<strong>Lengua Castellana</strong>) y <strong>Edwarm</strong> (<strong>Ciencias Sociales</strong>), adaptada automáticamente a celular y computador.</p>
           </div>
 
           <article class="hero-card">
             <span class="badge-recomendado">◎ Práctica diaria por sesiones</span>
-            <h2>Simulacro por sesión (10 preguntas o casos)</h2>
+            <h2>Simulacro por sesión</h2>
             <p>Cada error muestra la explicación de inmediato y cada acierto activa la animación retro de los 90.</p>
             <div class="hero-meta">
               Lengua Castellana · Ciencias Sociales · Lectura crítica · Razonamiento cuantitativo · Pedagogía y normativa · Psicotécnica / Blandas
@@ -88,7 +94,6 @@
             </div>
           </article>
 
-          
           <div id="bloque-ruta-concurso" class="card-panel">
             <div class="tabs-modalidad" role="tablist" aria-label="Modalidad del concurso">
               <button class="tab-modalidad activa" data-modalidad="ingreso" type="button">Concurso de ingreso</button>
@@ -184,7 +189,7 @@
                 <h2 id="titulo-sesion">Sesión</h2>
                 <p id="subtitulo-sesion" class="texto-muted"></p>
               </div>
-              <span id="contador-progreso" class="chip-morado">0 / 10</span>
+              <span id="contador-progreso" class="chip-morado">0 / 20</span>
             </div>
             <div class="barra-track">
               <div id="barra-fill" class="barra-fill" style="width: 0%;"></div>
@@ -268,8 +273,7 @@
             </div>
           </div>
         </section>
-      
-        <!-- VISTA BANCO DE PREGUNTAS -->
+
         <section id="vista-banco" class="vista">
           <div class="card-panel">
             <div class="flex-between">
@@ -320,6 +324,14 @@
     </div>
   </div>
 
+  <!-- Barra de acceso rápido para celular -->
+  <nav class="bottom-nav-movil" aria-label="Navegación rápida en celular">
+    <button class="bottom-nav-btn activa" data-vista="inicio" type="button">🏠 Inicio</button>
+    <button class="bottom-nav-btn" data-vista="simulacro" type="button">📝 Simulacro</button>
+    <button class="bottom-nav-btn" data-vista="banco" type="button">🗂️ Banco</button>
+    <button class="bottom-nav-btn" data-vista="tablero" type="button">📊 Tablero</button>
+  </nav>
+
   <!-- Animación retro estilo Dancing Baby de los 90 al acertar -->
   <div id="celebracion-baile" class="toast-baile oculto" role="status" aria-live="polite">
     <div class="escenario-90s">
@@ -345,7 +357,6 @@
     </div>
   </div>
 
-  <script src="js/app.js?v=fixall1"></script>
   <!-- Animación retro al fallar: bebé sentado llorando -->
   <div id="llanto-error" class="toast-llanto oculto" role="status" aria-live="polite">
     <div class="escenario-llanto">
@@ -373,5 +384,7 @@
       <span id="mensaje-llanto">Revisa la explicación y vuelve a intentarlo.</span>
     </div>
   </div>
+
+  <script src="js/app.js?v=resp1"></script>
 </body>
 </html>
