@@ -16,7 +16,7 @@ const ETIQUETAS_EJES = {
 const PLANES_TIEMPO = {
   "1dia": [
     "Revisa citación y anexo técnico: ciudad, hora, documento válido, elementos permitidos/prohibidos y margen de llegada.",
-    "Resuelve una sesión completa de 10 preguntas y lee la explicación de cada error sin saltarla.",
+    "Resuelve una sesión completa de preguntas y lee la explicación de cada error sin saltarla.",
     "Practica cálculo mental sin calculadora (porcentajes, proporciones y lectura cuidadosa del enunciado).",
     "Repasa los casos clave de convivencia escolar, inclusión y debido proceso antes de cerrar el día."
   ],
@@ -27,11 +27,24 @@ const PLANES_TIEMPO = {
     "Revisa el tablero acumulado al final de la semana para focalizar los ejes con menor porcentaje de acierto."
   ],
   "1mes": [
-    "Construye constancia diaria con sesiones de 10 preguntas y casos situacionales, registrando cada avance en el tablero.",
+    "Construye constancia diaria con sesiones de práctica y casos situacionales, registrando cada avance en el tablero.",
     "Profundiza por bloques temáticos en tu área disciplinar (Lengua Castellana o Ciencias Sociales) junto con aptitudes básicas.",
     "Estudia las normas educativas con casos prácticos de aula y convivencia en vez de memorizar artículos aislados.",
     "En la última semana, prioriza repaso de errores, lectura atenta del enunciado y ritmo constante sin calculadora."
   ]
+};
+
+const RUTAS_MODALIDAD = {
+  ingreso: {
+    titulo: "Ruta de estudio: 8 o 12 semanas",
+    desc: "Qué evalúa cada componente de la prueba, cuánto pesa en el puntaje y plan semanal con práctica, simulacros y repaso.",
+    plan: "1semana"
+  },
+  ascenso: {
+    titulo: "Ruta de ascenso y reubicación: 8 o 12 semanas",
+    desc: "Enfoque en práctica pedagógica en aula, normativa educativa vigente, evaluación formativa y análisis de casos con retroalimentación.",
+    plan: "1mes"
+  }
 };
 
 const STORAGE_KEY = "simulacro_concurso_estado_v3";
@@ -75,8 +88,7 @@ function barajarLista(arr) {
   return copia;
 }
 
-function configurarModalidadRuta();
-  aplicarTema(tema) {
+function aplicarTema(tema) {
   document.documentElement.setAttribute("data-tema", tema);
   localStorage.setItem(TEMA_KEY, tema);
   const btn = document.getElementById("btn-tema");
@@ -128,6 +140,49 @@ function extraerExplicacion(mdText, numero, itemId) {
 function textoOpcion(preg, letra) {
   if (preg.opciones_detalle && preg.opciones_detalle[letra]) return preg.opciones_detalle[letra];
   return letra + ". Alternativa " + letra;
+}
+
+function formatearEnunciadoHtml(preg) {
+  let texto = String(preg.enunciado || "").trim();
+  let codigo = "";
+  let subtema = preg.subtema || "";
+
+  const mTag = texto.match(/^\[([^\]]+)\]\s*(.*)$/s);
+  if (mTag) {
+    const partesTag = mTag[1].split("·").map((s) => s.trim());
+    codigo = partesTag[0] || "";
+    if (!subtema && partesTag[1]) subtema = partesTag[1];
+    texto = mTag[2] || "";
+  }
+
+  texto = texto.replace(/\s*\(escenario de pr[aá]ctica #\d+\)/gi, "");
+
+  let caso = texto;
+  let preguntaFinal = "";
+  const idxPreg = texto.lastIndexOf("¿");
+  if (idxPreg > 20) {
+    caso = texto.slice(0, idxPreg).trim();
+    preguntaFinal = texto.slice(idxPreg).trim();
+  }
+
+  const tagsHtml = (codigo || subtema)
+    ? '<div class="pregunta-tags">' +
+        (codigo ? '<span class="tag-codigo">' + codigo + '</span>' : "") +
+        (subtema ? '<span class="tag-subtema">' + subtema + '</span>' : "") +
+      "</div>"
+    : "";
+
+  return (
+    tagsHtml +
+    '<p class="enunciado-caso">' + caso + "</p>" +
+    (preguntaFinal ? '<p class="enunciado-pregunta">' + preguntaFinal + "</p>" : "")
+  );
+}
+
+function formatearOpcionHtml(preg, letra) {
+  let txt = textoOpcion(preg, letra);
+  txt = txt.replace(new RegExp("^" + letra + "\\.\\s*"), "");
+  return '<span class="opcion-letra">' + letra + '</span><span class="opcion-texto">' + txt + "</span>";
 }
 
 function actualizarProgreso() {
@@ -225,7 +280,7 @@ function renderizarPreguntas() {
     const btns = letras.map((op) => {
       let cls = "";
       if (elegida === op) cls = op === preg.respuesta_correcta ? "ok" : "err";
-      return '<button type="button" class="opcion-btn ' + cls + '" data-qid="' + preg.id + '" data-op="' + op + '">' + textoOpcion(preg, op) + '</button>';
+      return '<button type="button" class="opcion-btn ' + cls + '" data-qid="' + preg.id + '" data-op="' + op + '">' + formatearOpcionHtml(preg, op) + '</button>';
     }).join("");
 
     let retro = '<div id="retro_' + preg.id + '"></div>';
@@ -243,7 +298,7 @@ function renderizarPreguntas() {
         '<strong>[' + preg.numero + '/' + sesionActual.total_preguntas + '] (' + preg.id + ') · ' + perfil.nombre + ' (' + perfil.area + ')</strong>' +
         '<span class="chip-morado">' + (preg.eje || perfil.area) + '</span>' +
       '</div>' +
-      '<p class="enunciado">' + preg.enunciado + '</p>' +
+      formatearEnunciadoHtml(preg) +
       '<div class="opciones-col">' + btns + '</div>' +
       retro;
 
@@ -463,7 +518,7 @@ function renderizarListaBanco() {
           "<strong>" + (p.id || "ITEM") + " · " + p._areaLabel + "</strong>" +
           '<span class="chip-morado">' + (p.eje || "general") + "</span>" +
         "</div>" +
-        '<p class="enunciado">' + (p.enunciado || "") + "</p>" +
+        formatearEnunciadoHtml(p) +
         '<ul class="lista-normas-tips" style="margin-top:0.35rem;">' + ops + "</ul>" +
         (p.explicacion ? '<p class="texto-muted" style="margin-top:0.65rem;"><strong>Clave (' + (p.respuesta_correcta || "-") + "):</strong> " + p.explicacion + "</p>" : "") +
       "</article>"
@@ -494,6 +549,32 @@ function aplicarFiltroEje(eje) {
   if (sesionActual) renderizarPreguntas();
 }
 
+function configurarModalidadRuta() {
+  const tabs = document.querySelectorAll(".tab-modalidad");
+  const tit = document.getElementById("titulo-ruta-concurso");
+  const desc = document.getElementById("desc-ruta-concurso");
+  const btnVer = document.getElementById("btn-ver-ruta");
+  if (!tabs.length || !tit || !desc) return;
+
+  tabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+      const mod = tab.getAttribute("data-modalidad") || "ingreso";
+      const cfg = RUTAS_MODALIDAD[mod] || RUTAS_MODALIDAD.ingreso;
+      tabs.forEach((t) => t.classList.toggle("activa", t === tab));
+      tit.textContent = cfg.titulo;
+      desc.textContent = cfg.desc;
+      renderizarPlan(cfg.plan);
+    });
+  });
+
+  if (btnVer) {
+    btnVer.addEventListener("click", () => {
+      const planEl = document.getElementById("lista-plan");
+      if (planEl) planEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    });
+  }
+}
+
 function initApp() {
   document.querySelectorAll(".nav-item[data-vista]").forEach((btn) => {
     btn.addEventListener("click", () => mostrarVista(btn.getAttribute("data-vista")));
@@ -514,8 +595,7 @@ function initApp() {
 
   document.getElementById("btn-tema")?.addEventListener("click", () => {
     const actual = document.documentElement.getAttribute("data-tema");
-    configurarModalidadRuta();
-  aplicarTema(actual === "claro" ? "morado-negro" : "claro");
+    aplicarTema(actual === "claro" ? "morado-negro" : "claro");
   });
 
   document.getElementById("btn-menu")?.addEventListener("click", () => {
@@ -584,44 +664,4 @@ if (document.readyState === "loading") {
   document.addEventListener("DOMContentLoaded", initApp);
 } else {
   initApp();
-}
-
-
-const RUTAS_MODALIDAD = {
-  ingreso: {
-    titulo: "Ruta de estudio: 8 o 12 semanas",
-    desc: "Qué evalúa cada componente de la prueba, cuánto pesa en el puntaje y plan semanal con práctica, simulacros y repaso.",
-    plan: "1semana"
-  },
-  ascenso: {
-    titulo: "Ruta de ascenso y reubicación: 8 o 12 semanas",
-    desc: "Enfoque en práctica pedagógica en aula, normativa educativa vigente, evaluación formativa y análisis de casos con retroalimentación.",
-    plan: "1mes"
-  }
-};
-
-function configurarModalidadRuta() {
-  const tabs = document.querySelectorAll(".tab-modalidad");
-  const tit = document.getElementById("titulo-ruta-concurso");
-  const desc = document.getElementById("desc-ruta-concurso");
-  const btnVer = document.getElementById("btn-ver-ruta");
-  if (!tabs.length || !tit || !desc) return;
-
-  tabs.forEach((tab) => {
-    tab.addEventListener("click", () => {
-      const mod = tab.getAttribute("data-modalidad") || "ingreso";
-      const cfg = RUTAS_MODALIDAD[mod] || RUTAS_MODALIDAD.ingreso;
-      tabs.forEach((t) => t.classList.toggle("activa", t === tab));
-      tit.textContent = cfg.titulo;
-      desc.textContent = cfg.desc;
-      if (typeof renderizarPlan === "function") renderizarPlan(cfg.plan);
-    });
-  });
-
-  if (btnVer) {
-    btnVer.addEventListener("click", () => {
-      const planEl = document.getElementById("lista-plan");
-      if (planEl) planEl.scrollIntoView({ behavior: "smooth", block: "nearest" });
-    });
-  }
 }
