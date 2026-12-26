@@ -1,51 +1,51 @@
-# Explicaciones detalladas — SESION-04 (Ciencias Sociales · Edwarm)
+# Explicaciones — SESION-04 (Ciencias Sociales · Edwarm (p2))
 
-## 1. CS-HIST-04-01
-- **Eje:** ciencias_sociales_disciplinar
-- **Respuesta correcta:** C
-- **Por qué es la C:** Relaciona estructuras económicas de larga duración con transformaciones territoriales y sociales.
-
-## 2. CS-GEO-04-02
-- **Eje:** ciencias_sociales_disciplinar
-- **Respuesta correcta:** B
-- **Por qué es la B:** Integra la dinámica físico-espacial con las decisiones humanas y la gestión del riesgo.
-
-## 3. CS-CONST-04-03
+## 1. CS-DIS-06-SESION-04
 - **Eje:** ciencias_sociales_disciplinar
 - **Respuesta correcta:** A
-- **Por qué es la A:** Vincula la participación ciudadana y el control social con la transparencia en la gestión pública.
+- **Por qué es la A:** La deliberación democrática se basa en el respeto, la argumentación y la búsqueda de soluciones colectivas.
 
-## 4. CS-CIUD-04-04
+## 2. CS-PSI-01-SESION-04
+- **Eje:** psicotecnica_blandas
+- **Respuesta correcta:** A
+- **Por qué es la A:** Privilegia la regulación pacífica, la escucha, el debido proceso y la convivencia escolar.
+
+## 3. CS-PED-03-SESION-04
+- **Eje:** pedagogia_normativa
+- **Respuesta correcta:** A
+- **Por qué es la A:** El enfoque inclusivo y el PIAR buscan eliminar barreras mediante ajustes razonables pertinentes.
+
+## 4. CS-DIS-03-SESION-04
 - **Eje:** ciencias_sociales_disciplinar
-- **Respuesta correcta:** D
-- **Por qué es la D:** Promueve el diálogo deliberativo, la empatía y la construcción de acuerdos normativos.
+- **Respuesta correcta:** A
+- **Por qué es la A:** La democracia participativa promueve la deliberación pública, el control social y la intervención ciudadana en decisiones colectivas.
 
-## 5. CS-DID-04-05
-- **Eje:** ciencias_sociales_disciplinar
-- **Respuesta correcta:** B
-- **Por qué es la B:** Favorece el análisis multicausal y la argumentación basada en fuentes históricas y sociales.
-
-## 6. CL-LECT-04-06
-- **Eje:** comprension_lectora
-- **Respuesta correcta:** C
-- **Por qué es la C:** Cuestiona el crecimiento desconectado de los límites ambientales y de la equidad intergeneracional.
-
-## 7. AN-NUM-04-07
+## 5. CS-NUM-01-SESION-04
 - **Eje:** aptitud_numerica
 - **Respuesta correcta:** A
-- **Por qué es la A:** Calcula el complemento respecto al 100%: 100% - (40% + 35%) = 25%.
+- **Por qué es la A:** El voto en blanco corresponde al 100% - (45% + 30%) = 25%. El 25% de 200 es 50.
 
-## 8. PN-NORM-04-08
-- **Eje:** pedagogia_normativa
-- **Respuesta correcta:** D
-- **Por qué es la D:** Responde a los principios de inclusión educativa, equidad y diseño universal para el aprendizaje.
-
-## 9. PS-BLAN-04-09
-- **Eje:** psicotecnica_blandas
-- **Respuesta correcta:** B
-- **Por qué es la B:** Escucha las posturas del equipo, busca puntos comunes y orienta la decisión hacia el bien común.
-
-## 10. CS-TERR-04-10
+## 6. CS-DIS-01-SESION-04
 - **Eje:** ciencias_sociales_disciplinar
-- **Respuesta correcta:** C
-- **Por qué es la C:** Examina la ruptura de redes comunitarias, el arraigo cultural y las condiciones de restitución de derechos.
+- **Respuesta correcta:** A
+- **Por qué es la A:** Las Ciencias Sociales abordan los fenómenos territoriales mediante la multicausalidad histórica, económica, ambiental y social.
+
+## 7. CS-DIS-05-SESION-04
+- **Eje:** ciencias_sociales_disciplinar
+- **Respuesta correcta:** A
+- **Por qué es la A:** Los procesos de integración económica generan efectos desiguales según la capacidad productiva y las condiciones institucionales de cada territorio.
+
+## 8. CS-PED-01-SESION-04
+- **Eje:** pedagogia_normativa
+- **Respuesta correcta:** A
+- **Por qué es la A:** La Ley 1620 de 2013 y el Decreto 1965 de 2013 establecen el marco de convivencia escolar, prevención y rutas de atención.
+
+## 9. CS-PED-02-SESION-04
+- **Eje:** pedagogia_normativa
+- **Respuesta correcta:** A
+- **Por qué es la A:** El Decreto 1290 de 2009 reglamenta la evaluación del aprendizaje y promoción en educación básica y media.
+
+## 10. CS-LEC-02-SESION-04
+- **Eje:** comprension_lectora
+- **Respuesta correcta:** A
+- **Por qué es la A:** Señala que la existencia formal de un mecanismo no garantiza participación efectiva si carece de incidencia.

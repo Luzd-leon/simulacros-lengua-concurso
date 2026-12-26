@@ -1,0 +1,329 @@
+{
+  "area": "Ciencias Sociales",
+  "total_items": 17,
+  "preguntas": [
+    {
+      "id": "CS-DIS-01",
+      "eje": "ciencias_sociales_disciplinar",
+      "enunciado": "Al estudiar un proceso de colonización y cambio en el uso del suelo en una región colombiana, ¿qué análisis integra mejor la perspectiva de las Ciencias Sociales?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Examinar la interacción entre dinámicas económicas, tenencia de la tierra, actores sociales y transformaciones ambientales.",
+        "B": "B. Listar únicamente nombres de gobernantes sin relacionarlos con el territorio.",
+        "C": "C. Asumir que los cambios territoriales ocurren al azar sin relación con políticas o economía.",
+        "D": "D. Ignorar los impactos en las comunidades locales."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "Las Ciencias Sociales abordan los fenómenos territoriales mediante la multicausalidad histórica, económica, ambiental y social."
+    },
+    {
+      "id": "CS-DIS-02",
+      "eje": "ciencias_sociales_disciplinar",
+      "enunciado": "En un debate sobre ordenamiento territorial y gestión del riesgo en laderas urbanas, ¿qué decisión preventiva es más coherente desde la geografía crítica y la gestión del riesgo?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Identificar zonas de amenaza por remoción en masa, proteger rondas hídricas y articular prevención con comunidades.",
+        "B": "B. Autorizar construcciones sin estudios de suelo para acelerar la urbanización.",
+        "C": "C. Actuar solo después de que ocurra una emergencia sin medidas preventivas.",
+        "D": "D. Considerar que las inundaciones o deslizamientos son inevitables e imprevisibles."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "La gestión del riesgo parte de reconocer vulnerabilidades, amenazas y condiciones del territorio para prevenir daños."
+    },
+    {
+      "id": "CS-DIS-03",
+      "eje": "ciencias_sociales_disciplinar",
+      "enunciado": "Según la Constitución Política de Colombia, ¿cuál es el sentido central de mecanismos como el cabildo abierto o la consulta popular en la democracia participativa?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Ampliar la incidencia directa de la ciudadanía en asuntos públicos de interés local o nacional más allá del voto periódico.",
+        "B": "B. Reemplazar el Estado de derecho por decisiones arbitrarias sin control legal.",
+        "C": "C. Limitar la participación exclusivamente a funcionarios del nivel central.",
+        "D": "D. Anular los derechos fundamentales de las minorías."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "La democracia participativa promueve la deliberación pública, el control social y la intervención ciudadana en decisiones colectivas."
+    },
+    {
+      "id": "CS-DIS-04",
+      "eje": "ciencias_sociales_disciplinar",
+      "enunciado": "Un docente de Ciencias Sociales quiere que los estudiantes analicen fuentes primarias y secundarias sobre un conflicto social del siglo XX. ¿Qué criterio metodológico es fundamental?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Contrastar autoría, fecha, intencionalidad y contexto de cada fuente antes de extraer conclusiones.",
+        "B": "B. Tomar la primera fuente encontrada en internet como verdad absoluta sin verificar su origen.",
+        "C": "C. Evitar cualquier contraste entre testimonios distintos.",
+        "D": "D. Reducir el estudio histórico a copiar definiciones de enciclopedia."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "La crítica de fuentes permite identificar sesgos, puntos de vista y alcances de cada testimonio histórico."
+    },
+    {
+      "id": "CS-DIS-05",
+      "eje": "ciencias_sociales_disciplinar",
+      "enunciado": "Al analizar las relaciones entre globalización económica y economías regionales, ¿qué tensión suele presentarse en territorios rurales?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Oportunidades de integración a mercados frente a riesgos de desplazamiento de cultivos locales o dependencia de precios externos.",
+        "B": "B. Ausencia total de vínculos entre comercio internacional y producción local.",
+        "C": "C. Homogeneidad absoluta de ingresos en todas las regiones del país.",
+        "D": "D. Desaparición de cualquier vínculo entre economía y política."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "Los procesos de integración económica generan efectos desiguales según la capacidad productiva y las condiciones institucionales de cada territorio."
+    },
+    {
+      "id": "CS-DIS-06",
+      "eje": "ciencias_sociales_disciplinar",
+      "enunciado": "En una actividad de competencias ciudadanas, dos grupos de estudiantes defienden posturas opuestas sobre un proyecto ambiental escolar. ¿Qué práctica fortalece la cultura democrática?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Argumentar con evidencias, escuchar al otro sin descalificarlo y buscar acuerdos basados en el bien común.",
+        "B": "B. Imponer la postura por gritos o burlas hacia quien piensa distinto.",
+        "C": "C. Suspender el diálogo apenas surja una diferencia de opinión.",
+        "D": "D. Exigir que todos piensen idéntico antes de iniciar la discusión."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "La deliberación democrática se basa en el respeto, la argumentación y la búsqueda de soluciones colectivas."
+    },
+    {
+      "id": "CS-DIS-07",
+      "eje": "ciencias_sociales_disciplinar",
+      "enunciado": "Al estudiar los procesos de urbanización acelerada en América Latina durante el siglo XX, ¿qué factor explica en buena medida el crecimiento de barrios periféricos?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. La migración del campo a la ciudad vinculada a cambios agrarios, búsqueda de empleo y acceso desigual a vivienda formal.",
+        "B": "B. La ausencia total de población en las ciudades hasta el siglo XXI.",
+        "C": "C. Una ley que prohibía vivir en zonas rurales.",
+        "D": "D. El descenso constante de la población urbana."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "La urbanización latinoamericana estuvo marcada por flujos migratorios internos y retos de planeación urbana e inclusión."
+    },
+    {
+      "id": "CS-DIS-08",
+      "eje": "ciencias_sociales_disciplinar",
+      "enunciado": "¿Cuál es el aporte principal del enfoque de derechos humanos al análisis de conflictos sociales y memoria histórica en el aula?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Ubicar la dignidad humana, la verdad, la justicia y la no repetición como referentes éticos y normativos.",
+        "B": "B. Justificar la vulneración de derechos cuando se busca un resultado rápido.",
+        "C": "C. Silenciar los testimonios de las víctimas para evitar debates.",
+        "D": "D. Limitar el tema a una fecha cívica sin análisis crítico."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "El enfoque de derechos orienta la comprensión de los impactos humanos y fomenta una ciudadanía crítica y solidaria."
+    },
+    {
+      "id": "CS-LEC-01",
+      "eje": "comprension_lectora",
+      "enunciado": "Lee el texto: 'Un municipio aumentó su cobertura de acueducto del 70% al 88% en cinco años, pero la continuidad del servicio sigue siendo intermitente en las veredas más altas'. ¿Qué se infiere correctamente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Ampliar la cobertura no resuelve por sí sola las brechas de calidad o continuidad en zonas de difícil acceso.",
+        "B": "B. El servicio de agua es continuo las 24 horas en todas las veredas del municipio.",
+        "C": "C. La cobertura disminuyó durante los cinco años mencionados.",
+        "D": "D. Las veredas altas no forman parte del municipio."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "El texto muestra un avance en cobertura cuantitativa junto con una limitación persistente en la continuidad del servicio."
+    },
+    {
+      "id": "CS-LEC-02",
+      "eje": "comprension_lectora",
+      "enunciado": "En un artículo sobre participación juvenil, el autor afirma: 'No basta con crear consejos estudiantiles si sus propuestas no son escuchadas ni tramitadas'. ¿Cuál es la idea central?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. La participación real exige incidencia efectiva y respuesta institucional, no solo instancias formales.",
+        "B": "B. Los consejos estudiantiles deben eliminarse por ley.",
+        "C": "C. Los jóvenes no tienen interés en los asuntos escolares.",
+        "D": "D. Las propuestas estudiantiles siempre deben aprobarse sin análisis."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "Señala que la existencia formal de un mecanismo no garantiza participación efectiva si carece de incidencia."
+    },
+    {
+      "id": "CS-LEC-03",
+      "eje": "comprension_lectora",
+      "enunciado": "Si un informe histórico advierte que 'interpretar el pasado exclusivamente con categorías morales actuales puede generar anacronismos', ¿qué previene el autor?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Proyectar acríticamente conceptos o valores de hoy sobre épocas con otros marcos sociales y culturales.",
+        "B": "B. Utilizar mapas o cronologías en las clases de historia.",
+        "C": "C. Leer documentos escritos en español.",
+        "D": "D. Estudiar procesos de más de diez años."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "El anacronismo ocurre al trasladar categorías presentes a contextos pasados sin atender a sus condiciones históricas."
+    },
+    {
+      "id": "CS-NUM-01",
+      "eje": "aptitud_numerica",
+      "enunciado": "De 200 votantes consultados en un simulacro electoral escolar, el 45% apoyó la propuesta 1, el 30% la propuesta 2 y el resto votó en blanco. ¿Cuántos votos en blanco hubo?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. 50 votos en blanco (25% de 200).",
+        "B": "B. 90 votos en blanco (45% de 200).",
+        "C": "C. 60 votos en blanco (30% de 200).",
+        "D": "D. 150 votos en blanco."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "El voto en blanco corresponde al 100% - (45% + 30%) = 25%. El 25% de 200 es 50."
+    },
+    {
+      "id": "CS-NUM-02",
+      "eje": "aptitud_numerica",
+      "enunciado": "Un mapa está a escala donde 2 cm representan 15 km reales. ¿Cuántos kilómetros reales representan 6 cm en el mapa?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. 45 km (6 cm es el triple de 2 cm; 3 × 15 km = 45 km).",
+        "B": "B. 30 km.",
+        "C": "C. 90 km.",
+        "D": "D. 15 km."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "Existe proporcionalidad directa: si la distancia en el mapa se multiplica por 3, la distancia real también se multiplica por 3."
+    },
+    {
+      "id": "CS-PED-01",
+      "eje": "pedagogia_normativa",
+      "enunciado": "¿Cuál de las siguientes normas colombianas regula de manera directa el Sistema Nacional de Convivencia Escolar y la ruta de atención integral?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Ley 1620 de 2013 y Decreto 1965 de 2013.",
+        "B": "B. Código Nacional de Tránsito únicamente.",
+        "C": "C. Norma técnica de contabilidad bancaria.",
+        "D": "D. Reglamento interno de aduanas."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "La Ley 1620 de 2013 y el Decreto 1965 de 2013 establecen el marco de convivencia escolar, prevención y rutas de atención."
+    },
+    {
+      "id": "CS-PED-02",
+      "eje": "pedagogia_normativa",
+      "enunciado": "En un colegio, el consejo académico y el consejo directivo revisan criterios de promoción y evaluación escolar. ¿Con qué norma se relaciona principalmente este tema?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Decreto 1290 de 2009 (evaluación del aprendizaje y promoción de estudiantes).",
+        "B": "B. Ley de tránsito terrestre.",
+        "C": "C. Estatuto tributario nacional.",
+        "D": "D. Ley de propiedad horizontal."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "El Decreto 1290 de 2009 reglamenta la evaluación del aprendizaje y promoción en educación básica y media."
+    },
+    {
+      "id": "CS-PED-03",
+      "eje": "pedagogia_normativa",
+      "enunciado": "Para garantizar la participación de un estudiante con discapacidad visual en una actividad de cartografía social, ¿qué acción es más acertada según el Decreto 1421 de 2017?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Implementar ajustes razonables como mapas táctiles/relieve, descripciones verbales claras y trabajo colaborativo.",
+        "B": "B. Darle una calificación baja por no poder leer un mapa visual pequeño.",
+        "C": "C. Sacarlo de la clase mientras los demás hacen la actividad.",
+        "D": "D. Exigirle realizar la tarea sin ningún apoyo."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "El enfoque inclusivo y el PIAR buscan eliminar barreras mediante ajustes razonables pertinentes."
+    },
+    {
+      "id": "CS-PSI-01",
+      "eje": "psicotecnica_blandas",
+      "enunciado": "Durante una jornada escolar, surge una discusión acalorada entre dos estudiantes por un malentendido en un juego. ¿Cuál es la actuación más adecuada del docente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Intervenir con serenidad para separar el conflicto, escuchar las versiones por separado y promover el diálogo reparador y el debido proceso.",
+        "B": "B. Gritar para imponer silencio y aplicar un castigo sin escuchar a las partes.",
+        "C": "C. Ignorar el conflicto esperando que se resuelva solo aunque escale.",
+        "D": "D. Tomar partido de inmediato por el estudiante más conocido."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "Privilegia la regulación pacífica, la escucha, el debido proceso y la convivencia escolar."
+    }
+  ]
+}

@@ -1,59 +1,14 @@
 {
   "sesion": "sesion-06",
-  "titulo": "Sesión 06 · Ciencias Sociales (Edwarm)",
+  "titulo": "Sesión 06 · Ciencias Sociales",
   "area": "Ciencias Sociales",
   "participante": "Edwarm (p2)",
   "total_preguntas": 10,
   "preguntas": [
     {
-      "numero": 1,
-      "id": "CS-DID-06-05",
-      "eje": "ciencias_sociales_disciplinar",
-      "area": "Ciencias Sociales",
-      "participante_sugerido": "p2",
-      "enunciado": "[SESION-06 · Caso 5] Un docente de Ciencias Sociales busca que los estudiantes de básica secundaria comprendan las causas múltiples de un conflicto social en vez de memorizar fechas aisladas. ¿Qué estrategia didáctica es más coherente?",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "opciones_detalle": {
-        "A": "A. Asume una postura descriptiva superficial sin contrastar actores, derechos ni contextos territoriales.",
-        "B": "B. Favorece el análisis multicausal y la argumentación basada en fuentes históricas y sociales.",
-        "C": "C. Aplica una regla de forma rígida o permisiva sin evaluar el impacto en la convivencia y los derechos.",
-        "D": "D. Desconoce la relación entre la normativa, la participación ciudadana y las decisiones en el aula o territorio."
-      },
-      "respuesta_correcta": "B"
-    },
-    {
-      "numero": 2,
-      "id": "CL-LECT-06-06",
-      "eje": "comprension_lectora",
-      "area": "Ciencias Sociales",
-      "participante_sugerido": "p2",
-      "enunciado": "[SESION-06 · Caso 6] En un ensayo sobre desarrollo sostenible, el autor contrasta el crecimiento económico inmediato con la preservación de los ecosistemas estratégicos. ¿Cuál es la postura crítica del autor?",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "opciones_detalle": {
-        "A": "A. Aplica una regla de forma rígida o permisiva sin evaluar el impacto en la convivencia y los derechos.",
-        "B": "B. Desconoce la relación entre la normativa, la participación ciudadana y las decisiones en el aula o territorio.",
-        "C": "C. Cuestiona el crecimiento desconectado de los límites ambientales y de la equidad intergeneracional.",
-        "D": "D. Reduce el problema a un dato aislado o una medida extrema sin analizar causas estructurales ni el debido proceso."
-      },
-      "respuesta_correcta": "C"
-    },
-    {
-      "numero": 3,
-      "id": "PS-BLAN-06-09",
+      "id": "CS-PSI-01-SESION-06",
       "eje": "psicotecnica_blandas",
-      "area": "Ciencias Sociales",
-      "participante_sugerido": "p2",
-      "enunciado": "[SESION-06 · Caso 9] Durante una reunión de área se presenta un desacuerdo sobre el cronograma de actividades institucionales. ¿Qué actitud evidencia liderazgo pedagógico y trabajo colaborativo? (Caso de juicio situacional: identifica la actuación más ajustada a la norma, al debido proceso y a los derechos del estudiante).",
+      "enunciado": "Durante una jornada escolar, surge una discusión acalorada entre dos estudiantes por un malentendido en un juego. ¿Cuál es la actuación más adecuada del docente?",
       "opciones": [
         "A",
         "B",
@@ -61,20 +16,20 @@
         "D"
       ],
       "opciones_detalle": {
-        "A": "A. Asume una postura descriptiva superficial sin contrastar actores, derechos ni contextos territoriales.",
-        "B": "B. Escucha las posturas del equipo, busca puntos comunes y orienta la decisión hacia el bien común.",
-        "C": "C. Aplica una regla de forma rígida o permisiva sin evaluar el impacto en la convivencia y los derechos.",
-        "D": "D. Desconoce la relación entre la normativa, la participación ciudadana y las decisiones en el aula o territorio."
+        "A": "A. Intervenir con serenidad para separar el conflicto, escuchar las versiones por separado y promover el diálogo reparador y el debido proceso.",
+        "B": "B. Gritar para imponer silencio y aplicar un castigo sin escuchar a las partes.",
+        "C": "C. Ignorar el conflicto esperando que se resuelva solo aunque escale.",
+        "D": "D. Tomar partido de inmediato por el estudiante más conocido."
       },
-      "respuesta_correcta": "B"
+      "respuesta_correcta": "A",
+      "explicacion": "Privilegia la regulación pacífica, la escucha, el debido proceso y la convivencia escolar.",
+      "numero": 1,
+      "area": "Ciencias Sociales"
     },
     {
-      "numero": 4,
-      "id": "CS-HIST-06-01",
+      "id": "CS-DIS-08-SESION-06",
       "eje": "ciencias_sociales_disciplinar",
-      "area": "Ciencias Sociales",
-      "participante_sugerido": "p2",
-      "enunciado": "[SESION-06 · Caso 1] Un proceso histórico regional evidencia tensiones entre el modelo agrario tradicional y la expansión urbana sin planeación territorial. ¿Qué análisis histórico permite comprender mejor este fenómeno?",
+      "enunciado": "¿Cuál es el aporte principal del enfoque de derechos humanos al análisis de conflictos sociales y memoria histórica en el aula?",
       "opciones": [
         "A",
         "B",
@@ -82,20 +37,20 @@
         "D"
       ],
       "opciones_detalle": {
-        "A": "A. Asume una postura descriptiva superficial sin contrastar actores, derechos ni contextos territoriales.",
-        "B": "B. Aplica una regla de forma rígida o permisiva sin evaluar el impacto en la convivencia y los derechos.",
-        "C": "C. Relaciona estructuras económicas de larga duración con transformaciones territoriales y sociales.",
-        "D": "D. Desconoce la relación entre la normativa, la participación ciudadana y las decisiones en el aula o territorio."
+        "A": "A. Ubicar la dignidad humana, la verdad, la justicia y la no repetición como referentes éticos y normativos.",
+        "B": "B. Justificar la vulneración de derechos cuando se busca un resultado rápido.",
+        "C": "C. Silenciar los testimonios de las víctimas para evitar debates.",
+        "D": "D. Limitar el tema a una fecha cívica sin análisis crítico."
       },
-      "respuesta_correcta": "C"
+      "respuesta_correcta": "A",
+      "explicacion": "El enfoque de derechos orienta la comprensión de los impactos humanos y fomenta una ciudadanía crítica y solidaria.",
+      "numero": 2,
+      "area": "Ciencias Sociales"
     },
     {
-      "numero": 5,
-      "id": "AN-NUM-06-07",
+      "id": "CS-NUM-02-SESION-06",
       "eje": "aptitud_numerica",
-      "area": "Ciencias Sociales",
-      "participante_sugerido": "p2",
-      "enunciado": "[SESION-06 · Caso 7] Si el presupuesto de un proyecto comunitario se distribuye en 40% para formación, 35% para materiales y el resto para seguimiento, ¿qué porcentaje corresponde a seguimiento?",
+      "enunciado": "Un mapa está a escala donde 2 cm representan 15 km reales. ¿Cuántos kilómetros reales representan 6 cm en el mapa?",
       "opciones": [
         "A",
         "B",
@@ -103,20 +58,83 @@
         "D"
       ],
       "opciones_detalle": {
-        "A": "A. Calcula el complemento respecto al 100%: 100% - (40% + 35%) = 25%.",
-        "B": "B. Desconoce la relación entre la normativa, la participación ciudadana y las decisiones en el aula o territorio.",
-        "C": "C. Reduce el problema a un dato aislado o una medida extrema sin analizar causas estructurales ni el debido proceso.",
-        "D": "D. Asume una postura descriptiva superficial sin contrastar actores, derechos ni contextos territoriales."
+        "A": "A. 45 km (6 cm es el triple de 2 cm; 3 × 15 km = 45 km).",
+        "B": "B. 30 km.",
+        "C": "C. 90 km.",
+        "D": "D. 15 km."
       },
-      "respuesta_correcta": "A"
+      "respuesta_correcta": "A",
+      "explicacion": "Existe proporcionalidad directa: si la distancia en el mapa se multiplica por 3, la distancia real también se multiplica por 3.",
+      "numero": 3,
+      "area": "Ciencias Sociales"
     },
     {
+      "id": "CS-LEC-01-SESION-06",
+      "eje": "comprension_lectora",
+      "enunciado": "Lee el texto: 'Un municipio aumentó su cobertura de acueducto del 70% al 88% en cinco años, pero la continuidad del servicio sigue siendo intermitente en las veredas más altas'. ¿Qué se infiere correctamente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Ampliar la cobertura no resuelve por sí sola las brechas de calidad o continuidad en zonas de difícil acceso.",
+        "B": "B. El servicio de agua es continuo las 24 horas en todas las veredas del municipio.",
+        "C": "C. La cobertura disminuyó durante los cinco años mencionados.",
+        "D": "D. Las veredas altas no forman parte del municipio."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "El texto muestra un avance en cobertura cuantitativa junto con una limitación persistente en la continuidad del servicio.",
+      "numero": 4,
+      "area": "Ciencias Sociales"
+    },
+    {
+      "id": "CS-LEC-03-SESION-06",
+      "eje": "comprension_lectora",
+      "enunciado": "Si un informe histórico advierte que 'interpretar el pasado exclusivamente con categorías morales actuales puede generar anacronismos', ¿qué previene el autor?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Proyectar acríticamente conceptos o valores de hoy sobre épocas con otros marcos sociales y culturales.",
+        "B": "B. Utilizar mapas o cronologías en las clases de historia.",
+        "C": "C. Leer documentos escritos en español.",
+        "D": "D. Estudiar procesos de más de diez años."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "El anacronismo ocurre al trasladar categorías presentes a contextos pasados sin atender a sus condiciones históricas.",
+      "numero": 5,
+      "area": "Ciencias Sociales"
+    },
+    {
+      "id": "CS-DIS-07-SESION-06",
+      "eje": "ciencias_sociales_disciplinar",
+      "enunciado": "Al estudiar los procesos de urbanización acelerada en América Latina durante el siglo XX, ¿qué factor explica en buena medida el crecimiento de barrios periféricos?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. La migración del campo a la ciudad vinculada a cambios agrarios, búsqueda de empleo y acceso desigual a vivienda formal.",
+        "B": "B. La ausencia total de población en las ciudades hasta el siglo XXI.",
+        "C": "C. Una ley que prohibía vivir en zonas rurales.",
+        "D": "D. El descenso constante de la población urbana."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "La urbanización latinoamericana estuvo marcada por flujos migratorios internos y retos de planeación urbana e inclusión.",
       "numero": 6,
-      "id": "CS-CIUD-06-04",
+      "area": "Ciencias Sociales"
+    },
+    {
+      "id": "CS-DIS-02-SESION-06",
       "eje": "ciencias_sociales_disciplinar",
-      "area": "Ciencias Sociales",
-      "participante_sugerido": "p2",
-      "enunciado": "[SESION-06 · Caso 4] Ante un conflicto en una institución educativa por el uso de espacios comunes entre distintos grupos estudiantiles, ¿qué enfoque de competencias ciudadanas favorece una solución democrática?",
+      "enunciado": "En un debate sobre ordenamiento territorial y gestión del riesgo en laderas urbanas, ¿qué decisión preventiva es más coherente desde la geografía crítica y la gestión del riesgo?",
       "opciones": [
         "A",
         "B",
@@ -124,20 +142,20 @@
         "D"
       ],
       "opciones_detalle": {
-        "A": "A. Reduce el problema a un dato aislado o una medida extrema sin analizar causas estructurales ni el debido proceso.",
-        "B": "B. Asume una postura descriptiva superficial sin contrastar actores, derechos ni contextos territoriales.",
-        "C": "C. Aplica una regla de forma rígida o permisiva sin evaluar el impacto en la convivencia y los derechos.",
-        "D": "D. Promueve el diálogo deliberativo, la empatía y la construcción de acuerdos normativos."
+        "A": "A. Identificar zonas de amenaza por remoción en masa, proteger rondas hídricas y articular prevención con comunidades.",
+        "B": "B. Autorizar construcciones sin estudios de suelo para acelerar la urbanización.",
+        "C": "C. Actuar solo después de que ocurra una emergencia sin medidas preventivas.",
+        "D": "D. Considerar que las inundaciones o deslizamientos son inevitables e imprevisibles."
       },
-      "respuesta_correcta": "D"
-    },
-    {
+      "respuesta_correcta": "A",
+      "explicacion": "La gestión del riesgo parte de reconocer vulnerabilidades, amenazas y condiciones del territorio para prevenir daños.",
       "numero": 7,
-      "id": "CS-CONST-06-03",
-      "eje": "ciencias_sociales_disciplinar",
-      "area": "Ciencias Sociales",
-      "participante_sugerido": "p2",
-      "enunciado": "[SESION-06 · Caso 3] En un cabildo abierto local, la ciudadanía solicita rendición de cuentas sobre la inversión de recursos públicos en infraestructura escolar. ¿Qué principio constitucional se activa principalmente?",
+      "area": "Ciencias Sociales"
+    },
+    {
+      "id": "CS-NUM-01-SESION-06",
+      "eje": "aptitud_numerica",
+      "enunciado": "De 200 votantes consultados en un simulacro electoral escolar, el 45% apoyó la propuesta 1, el 30% la propuesta 2 y el resto votó en blanco. ¿Cuántos votos en blanco hubo?",
       "opciones": [
         "A",
         "B",
@@ -145,20 +163,20 @@
         "D"
       ],
       "opciones_detalle": {
-        "A": "A. Vincula la participación ciudadana y el control social con la transparencia en la gestión pública.",
-        "B": "B. Desconoce la relación entre la normativa, la participación ciudadana y las decisiones en el aula o territorio.",
-        "C": "C. Reduce el problema a un dato aislado o una medida extrema sin analizar causas estructurales ni el debido proceso.",
-        "D": "D. Asume una postura descriptiva superficial sin contrastar actores, derechos ni contextos territoriales."
+        "A": "A. 50 votos en blanco (25% de 200).",
+        "B": "B. 90 votos en blanco (45% de 200).",
+        "C": "C. 60 votos en blanco (30% de 200).",
+        "D": "D. 150 votos en blanco."
       },
-      "respuesta_correcta": "A"
-    },
-    {
+      "respuesta_correcta": "A",
+      "explicacion": "El voto en blanco corresponde al 100% - (45% + 30%) = 25%. El 25% de 200 es 50.",
       "numero": 8,
-      "id": "CS-TERR-06-10",
+      "area": "Ciencias Sociales"
+    },
+    {
+      "id": "CS-DIS-03-SESION-06",
       "eje": "ciencias_sociales_disciplinar",
-      "area": "Ciencias Sociales",
-      "participante_sugerido": "p2",
-      "enunciado": "[SESION-06 · Caso 10] Cuando una comunidad rural enfrenta desplazamiento por conflictos armados o proyectos extractivos, ¿qué dimensión debe priorizarse para analizar el impacto en el tejido social?",
+      "enunciado": "Según la Constitución Política de Colombia, ¿cuál es el sentido central de mecanismos como el cabildo abierto o la consulta popular en la democracia participativa?",
       "opciones": [
         "A",
         "B",
@@ -166,41 +184,20 @@
         "D"
       ],
       "opciones_detalle": {
-        "A": "A. Aplica una regla de forma rígida o permisiva sin evaluar el impacto en la convivencia y los derechos.",
-        "B": "B. Desconoce la relación entre la normativa, la participación ciudadana y las decisiones en el aula o territorio.",
-        "C": "C. Examina la ruptura de redes comunitarias, el arraigo cultural y las condiciones de restitución de derechos.",
-        "D": "D. Reduce el problema a un dato aislado o una medida extrema sin analizar causas estructurales ni el debido proceso."
+        "A": "A. Ampliar la incidencia directa de la ciudadanía en asuntos públicos de interés local o nacional más allá del voto periódico.",
+        "B": "B. Reemplazar el Estado de derecho por decisiones arbitrarias sin control legal.",
+        "C": "C. Limitar la participación exclusivamente a funcionarios del nivel central.",
+        "D": "D. Anular los derechos fundamentales de las minorías."
       },
-      "respuesta_correcta": "C"
-    },
-    {
+      "respuesta_correcta": "A",
+      "explicacion": "La democracia participativa promueve la deliberación pública, el control social y la intervención ciudadana en decisiones colectivas.",
       "numero": 9,
-      "id": "PN-NORM-06-08",
-      "eje": "pedagogia_normativa",
-      "area": "Ciencias Sociales",
-      "participante_sugerido": "p2",
-      "enunciado": "[SESION-06 · Caso 8] En la planeación de aula, el docente adapta las actividades y criterios de evaluación para garantizar la participación de todos los estudiantes según sus ritmos y necesidades. ¿Con qué enfoque se alinea esta práctica? (Caso de juicio situacional: identifica la actuación más ajustada a la norma, al debido proceso y a los derechos del estudiante).",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "opciones_detalle": {
-        "A": "A. Reduce el problema a un dato aislado o una medida extrema sin analizar causas estructurales ni el debido proceso.",
-        "B": "B. Asume una postura descriptiva superficial sin contrastar actores, derechos ni contextos territoriales.",
-        "C": "C. Aplica una regla de forma rígida o permisiva sin evaluar el impacto en la convivencia y los derechos.",
-        "D": "D. Responde a los principios de inclusión educativa, equidad y diseño universal para el aprendizaje."
-      },
-      "respuesta_correcta": "D"
+      "area": "Ciencias Sociales"
     },
     {
-      "numero": 10,
-      "id": "CS-GEO-06-02",
+      "id": "CS-DIS-01-SESION-06",
       "eje": "ciencias_sociales_disciplinar",
-      "area": "Ciencias Sociales",
-      "participante_sugerido": "p2",
-      "enunciado": "[SESION-06 · Caso 2] Al analizar una cuenca hidrográfica compartida por varios municipios, se observa deforestación en la parte alta y mayor riesgo de inundación en la parte baja. ¿Cuál es el enfoque geográfico más pertinente?",
+      "enunciado": "Al estudiar un proceso de colonización y cambio en el uso del suelo en una región colombiana, ¿qué análisis integra mejor la perspectiva de las Ciencias Sociales?",
       "opciones": [
         "A",
         "B",
@@ -208,12 +205,15 @@
         "D"
       ],
       "opciones_detalle": {
-        "A": "A. Aplica una regla de forma rígida o permisiva sin evaluar el impacto en la convivencia y los derechos.",
-        "B": "B. Integra la dinámica físico-espacial con las decisiones humanas y la gestión del riesgo.",
-        "C": "C. Desconoce la relación entre la normativa, la participación ciudadana y las decisiones en el aula o territorio.",
-        "D": "D. Reduce el problema a un dato aislado o una medida extrema sin analizar causas estructurales ni el debido proceso."
+        "A": "A. Examinar la interacción entre dinámicas económicas, tenencia de la tierra, actores sociales y transformaciones ambientales.",
+        "B": "B. Listar únicamente nombres de gobernantes sin relacionarlos con el territorio.",
+        "C": "C. Asumir que los cambios territoriales ocurren al azar sin relación con políticas o economía.",
+        "D": "D. Ignorar los impactos en las comunidades locales."
       },
-      "respuesta_correcta": "B"
+      "respuesta_correcta": "A",
+      "explicacion": "Las Ciencias Sociales abordan los fenómenos territoriales mediante la multicausalidad histórica, económica, ambiental y social.",
+      "numero": 10,
+      "area": "Ciencias Sociales"
     }
   ]
 }

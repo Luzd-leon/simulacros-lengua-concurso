@@ -1,197 +1,219 @@
 {
   "sesion": "sesion-05",
-  "titulo": "Sesión 05 (Día 5) - Discurso, Oralidad, Inclusión y Casos Situacionales",
+  "titulo": "Sesión 05 · Lengua Castellana",
+  "area": "Lengua Castellana",
+  "participante": "LuzD-León (p1)",
   "total_preguntas": 10,
   "preguntas": [
     {
+      "id": "LC-DIS-04-SESION-05",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "En el enunciado 'Aunque el informe presentaba datos sólidos, la conclusión omitió las variables socioeconómicas del sector', ¿qué relación lógico-discursiva establece el conector 'Aunque'?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Una relación de causa-efecto directa e inevitable.",
+        "B": "B. Una concesión que reconoce un aspecto favorable pero introduce una objeción.",
+        "C": "C. Una enumeración cronológica de pasos de laboratorio.",
+        "D": "D. Una repetición literal de la misma idea sin matiz."
+      },
+      "respuesta_correcta": "B",
+      "explicacion": "El nexo concesivo 'aunque' admite la solidez de los datos, pero señala una limitación relevante en la conclusión.",
       "numero": 1,
-      "id": "LC-14",
+      "area": "Lengua Castellana"
+    },
+    {
+      "id": "LC-DIS-03-SESION-05",
       "eje": "lengua_castellana_disciplinar",
-      "enunciado": "Al planear una exposición oral argumentativa en secundaria, el ensayo previo y la estructuración de ideas claves fortalecen:",
+      "enunciado": "Al analizar una novela hispanoamericana contemporánea que alterna voces narrativas y fragmentos de cartas, un docente busca que los estudiantes de noveno grado comprendan el sentido de esa estructura. ¿Qué aspecto literario resulta clave?",
       "opciones": [
         "A",
         "B",
         "C",
         "D"
       ],
-      "respuesta_correcta": "C",
       "opciones_detalle": {
-        "A": "A. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "B": "B. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "C": "C. La fluidez, la coherencia expositiva y la adecuación al auditorio.",
-        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
-      }
-    },
-    {
+        "A": "A. La polifonía y la fragmentación como recursos que construyen perspectivas múltiples.",
+        "B": "B. La rima consonante obligatoria en cada párrafo narrativo.",
+        "C": "C. La sustitución de los personajes por cuadros estadísticos.",
+        "D": "D. La eliminación de cualquier relación entre forma y significado."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "La pluralidad de voces y formas textuales en la narrativa moderna articula tensiones, memorias y puntos de vista que enriquecen el sentido del relato.",
       "numero": 2,
-      "id": "NOR-08",
-      "eje": "normatividad_educativa_y_proceso",
-      "enunciado": "En los concursos docentes, la prueba psicotécnica tiene carácter:",
+      "area": "Lengua Castellana"
+    },
+    {
+      "id": "LC-DIS-07-SESION-05",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "Al trabajar poesía modernista o lírica en secundaria, ¿qué propósito formativo resulta más coherente con el enfoque comunicativo y lector?",
       "opciones": [
         "A",
         "B",
         "C",
         "D"
       ],
-      "respuesta_correcta": "C",
       "opciones_detalle": {
-        "A": "A. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "B": "B. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "C": "C. Clasificatorio, evaluando rasgos, actitudes y adecuación al perfil y contexto educativo.",
-        "D": "D. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central."
-      }
-    },
-    {
+        "A": "A. Memorizar fechas de nacimiento sin leer ni interpretar los poemas.",
+        "B": "B. Interpretar imágenes, metáforas y ritmos a partir de la experiencia de lectura.",
+        "C": "C. Reducir el poema a un listado de palabras desconocidas sin contexto.",
+        "D": "D. Evaluar solo la velocidad de lectura en voz alta."
+      },
+      "respuesta_correcta": "B",
+      "explicacion": "La lectura literaria formativa conecta las figuras retóricas y el lenguaje simbólico con la construcción de sentido del lector.",
       "numero": 3,
-      "id": "CB-09",
-      "eje": "competencias_basicas_y_lectura_critica",
-      "enunciado": "Cuando un texto usa una analogía para explicar un fenómeno complejo, la analogía funciona mejor si:",
+      "area": "Lengua Castellana"
+    },
+    {
+      "id": "LC-DIS-05-SESION-05",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "Un estudiante de octavo grado escribe un texto expositivo pero encadena oraciones largas con comas donde deberían ir puntos o conectores claros. ¿Qué intervención didáctica favorece mayor autonomía en su producción escrita?",
       "opciones": [
         "A",
         "B",
         "C",
         "D"
       ],
-      "respuesta_correcta": "D",
       "opciones_detalle": {
-        "A": "A. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "B": "B. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "C": "C. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "D": "D. Las similitudes relevantes entre ambos casos superan las diferencias que alterarían la conclusión."
-      }
-    },
-    {
+        "A": "A. Corregir todas las comas en silencio y devolver el texto sin comentarios.",
+        "B": "B. Analizar juntos fragmentos del borrador para relacionar puntuación, pausas y sentido.",
+        "C": "C. Prohibirle redactar textos de más de dos líneas durante el año.",
+        "D": "D. Calificar únicamente la extensión total del escrito."
+      },
+      "respuesta_correcta": "B",
+      "explicacion": "La revisión guiada sobre el propio borrador ayuda a comprender que los signos de puntuación organizan las ideas y facilitan la lectura.",
       "numero": 4,
-      "id": "CB-10",
-      "eje": "competencias_basicas_y_lectura_critica",
-      "enunciado": "Si una semana tiene 7 sesiones de 10 preguntas y al día 5 ya se completaron 50 preguntas, ¿qué porcentaje de la meta semanal se ha ejecutado?",
+      "area": "Lengua Castellana"
+    },
+    {
+      "id": "LC-NUM-02-SESION-05",
+      "eje": "aptitud_numerica",
+      "enunciado": "Si 3 grupos de 30 estudiantes entregan en promedio 4 borradores cada uno en un taller de escritura, ¿cuántos borradores se revisan en total?",
       "opciones": [
         "A",
         "B",
         "C",
         "D"
       ],
-      "respuesta_correcta": "A",
       "opciones_detalle": {
-        "A": "A. 50 de 70 preguntas equivalen a aproximadamente el 71,43% (5/7 de la semana).",
-        "B": "B. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "C": "C. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
-      }
-    },
-    {
+        "A": "A. 360 borradores (90 estudiantes × 4 borradores).",
+        "B": "B. 120 borradores (30 estudiantes × 4 borradores).",
+        "C": "C. 94 borradores (90 + 4).",
+        "D": "D. 270 borradores."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "Primero se halla el total de estudiantes: 3 × 30 = 90; luego se multiplica por 4: 90 × 4 = 360.",
       "numero": 5,
-      "id": "NOR-09",
-      "eje": "normatividad_educativa_y_proceso",
-      "enunciado": "La valoración de antecedentes en el concurso docente evalúa principalmente:",
+      "area": "Lengua Castellana"
+    },
+    {
+      "id": "LC-DIS-08-SESION-05",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "En la frase 'La comisión entregó los resultados que había solicitado el consejo académico', ¿qué función cumple el pronombre relativo 'que'?",
       "opciones": [
         "A",
         "B",
         "C",
         "D"
       ],
-      "respuesta_correcta": "B",
       "opciones_detalle": {
-        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "B": "B. Formación académica adicional y experiencia relacionada, conforme a los topes y reglas del Anexo Técnico.",
-        "C": "C. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "D": "D. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo."
-      }
-    },
-    {
+        "A": "A. Introduce una subordinada adjetiva/de relativo que especifica cuáles resultados se entregaron.",
+        "B": "B. Funciona como interjección exclamativa.",
+        "C": "C. Marca un tiempo futuro en el verbo 'entregó'.",
+        "D": "D. Reemplaza el nombre del colegio por una cifra."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "Encabeza la oración de relativo vinculada al antecedente 'los resultados' dentro de la estructura sintáctica.",
       "numero": 6,
-      "id": "LC-13",
-      "eje": "lengua_castellana_disciplinar",
-      "enunciado": "En el análisis del discurso, la modalización de un enunciado (uso de adverbios, verbos modales o adjetivos valorativos) revela:",
+      "area": "Lengua Castellana"
+    },
+    {
+      "id": "LC-LEC-02-SESION-05",
+      "eje": "comprension_lectora",
+      "enunciado": "Si un editorial señala que 'evaluar únicamente con pruebas de selección múltiple empobrece la escritura argumentativa', ¿qué supuesto subyace a esa afirmación?",
       "opciones": [
         "A",
         "B",
         "C",
         "D"
       ],
-      "respuesta_correcta": "B",
       "opciones_detalle": {
-        "A": "A. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "B": "B. La actitud, certeza, duda o valoración del hablante frente a lo que enuncia.",
-        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "D": "D. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo."
-      }
-    },
-    {
+        "A": "A. Lo que no se evalúa o se practica en la escuela tiende a recibir menor atención en la enseñanza.",
+        "B": "B. Los estudiantes no deben leer textos argumentativos en secundaria.",
+        "C": "C. La ortografía carece de importancia en cualquier texto.",
+        "D": "D. Las pruebas objetivas son ilegales en Colombia."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "El argumento supone que las prácticas evaluativas orientan el énfasis pedagógico y las oportunidades de escritura de los estudiantes.",
       "numero": 7,
-      "id": "PED-14",
-      "eje": "pedagogia_didactica_y_casos",
-      "enunciado": "Si un padre de familia cuestiona una calificación argumentando que su hijo 'siempre ha sido bueno para leer', el docente debe:",
+      "area": "Lengua Castellana"
+    },
+    {
+      "id": "LC-NUM-01-SESION-05",
+      "eje": "aptitud_numerica",
+      "enunciado": "En una biblioteca escolar hay 120 libros de literatura: el 25% son de narrativa, el 40% de poesía y el resto de teatro. ¿Cuántos libros de teatro hay?",
       "opciones": [
         "A",
         "B",
         "C",
         "D"
       ],
-      "respuesta_correcta": "B",
       "opciones_detalle": {
-        "A": "A. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "B": "B. Dialogar con serenidad, mostrar evidencias objetivas y criterios de evaluación, y acordar apoyos.",
-        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "D": "D. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo."
-      }
-    },
-    {
+        "A": "A. 42 libros de teatro (35% de 120).",
+        "B": "B. 30 libros de teatro (25% de 120).",
+        "C": "C. 48 libros de teatro (40% de 120).",
+        "D": "D. 78 libros de teatro."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "El porcentaje restante es 100% - (25% + 40%) = 35%. El 35% de 120 es 0,35 × 120 = 42.",
       "numero": 8,
-      "id": "PED-15",
-      "eje": "pedagogia_didactica_y_casos",
-      "enunciado": "Integrar herramientas digitales o recursos multimodales en el aula tiene sentido pedagógico cuando:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "A",
-      "opciones_detalle": {
-        "A": "A. Potencian la comprensión, la expresión o el análisis crítico alineados con el propósito didáctico.",
-        "B": "B. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "C": "C. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
-      }
+      "area": "Lengua Castellana"
     },
     {
-      "numero": 9,
-      "id": "PED-13",
-      "eje": "pedagogia_didactica_y_casos",
-      "enunciado": "Para fomentar la participación oral de estudiantes tímidos en clase de Lengua Castellana, conviene:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "D",
-      "opciones_detalle": {
-        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "B": "B. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "D": "D. Crear dinámicas graduales (parejas o pequeños grupos) antes de pasar a intervenciones plenarias."
-      }
-    },
-    {
-      "numero": 10,
-      "id": "LC-15",
+      "id": "LC-DIS-06-SESION-05",
       "eje": "lengua_castellana_disciplinar",
-      "enunciado": "La deíxis (pronombres, demostrativos y adverbios de tiempo/lugar) depende del contexto enunciativo porque:",
+      "enunciado": "En un debate escolar sobre redes sociales y lenguaje juvenil, un participante afirma: 'Los jóvenes que usan abreviaturas en chats no saben expresarse en ningún registro'. ¿Qué debilidad argumentativa presenta esta afirmación?",
       "opciones": [
         "A",
         "B",
         "C",
         "D"
       ],
-      "respuesta_correcta": "A",
       "opciones_detalle": {
-        "A": "A. Su referente cambia según quién habla, a quién se dirige y dónde o cuándo ocurre el acto comunicativo.",
-        "B": "B. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "C": "C. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "D": "D. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central."
-      }
+        "A": "A. Generaliza indebidamente a partir de un registro informal hacia toda la competencia lingüística.",
+        "B": "B. Distingue con precisión entre registro coloquial y registro académico.",
+        "C": "C. Aporta evidencia verificable sobre todos los hablantes del país.",
+        "D": "D. Evita cualquier término valorativo."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "La adecuación del lenguaje depende del contexto y del género discursivo; usar códigos rápidos en mensajería no anula la capacidad de variar de registro.",
+      "numero": 9,
+      "area": "Lengua Castellana"
+    },
+    {
+      "id": "LC-DIS-01-SESION-05",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "En un texto argumentativo sobre políticas de lectura en educación básica, el autor sostiene que entregar libros sin mediación pedagógica ni tiempos reales de lectura reproduce la desigualdad cultural. ¿Qué función cumple este planteamiento dentro del texto?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Presenta un dato estadístico neutro sin postura valorativa.",
+        "B": "B. Formula una tesis crítica que cuestiona una solución parcial del problema.",
+        "C": "C. Resume la biografía del autor y el contexto editorial de la obra.",
+        "D": "D. Impone una sanción administrativa a las instituciones escolares."
+      },
+      "respuesta_correcta": "B",
+      "explicacion": "Cuestiona el supuesto de que basta con dotar materiales sin acompañamiento didáctico ni condiciones de práctica, delimitando la tesis central del argumento.",
+      "numero": 10,
+      "area": "Lengua Castellana"
     }
   ]
 }

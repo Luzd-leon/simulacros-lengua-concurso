@@ -1,63 +1,51 @@
-# Explicaciones y Retroalimentación - Sesión 07 (Día 7) - Integración Semana 1: Disciplina, Pedagogía, Norma y Análisis
+# Explicaciones — SESION-07 (Lengua Castellana · LuzD-León (p1))
 
-Usa esta guía cada vez que tú o el segundo participante fallen una pregunta o tengan duda en la justificación.
+## 1. LC-DIS-08-SESION-07
+- **Eje:** lengua_castellana_disciplinar
+- **Respuesta correcta:** A
+- **Por qué es la A:** Encabeza la oración de relativo vinculada al antecedente 'los resultados' dentro de la estructura sintáctica.
 
-## 1. LC-19 — Respuesta correcta: **B**
-- **Eje:** `lengua_castellana_disciplinar`
-- **Enunciado:** Cuando un texto literario emplea ironía sostenida, el lector debe:
-- **Por qué es la B:** Contrastarse el sentido literal aparente con el sentido implícito o crítico sugerido por el contexto.
-- **Si te equivocaste:** revisa el concepto clave arriba y anota en tu bitácora qué distractor te confundió.
+## 2. LC-LEC-02-SESION-07
+- **Eje:** comprension_lectora
+- **Respuesta correcta:** A
+- **Por qué es la A:** El argumento supone que las prácticas evaluativas orientan el énfasis pedagógico y las oportunidades de escritura de los estudiantes.
 
-## 2. LC-20 — Respuesta correcta: **C**
-- **Eje:** `lengua_castellana_disciplinar`
-- **Enunciado:** La anáfora y la catáfora son mecanismos de cohesión gramatical que operan mediante:
-- **Por qué es la C:** La remisión a elementos ya mencionados (anáfora) o que se mencionarán enseguida (catáfora).
-- **Si te equivocaste:** revisa el concepto clave arriba y anota en tu bitácora qué distractor te confundió.
+## 3. LC-PED-03-SESION-07
+- **Eje:** pedagogia_normativa
+- **Respuesta correcta:** A
+- **Por qué es la A:** La Ley 1620 de 2013 y el Decreto 1965 de 2013 regulan la convivencia escolar, la prevención y las rutas de atención.
 
-## 3. LC-21 — Respuesta correcta: **A**
-- **Eje:** `lengua_castellana_disciplinar`
-- **Enunciado:** En la argumentación, una falacia ad hominem ocurre cuando se ataca:
-- **Por qué es la A:** A la persona que sostiene el argumento en lugar de refutar las razones o evidencias del argumento.
-- **Si te equivocaste:** revisa el concepto clave arriba y anota en tu bitácora qué distractor te confundió.
+## 4. LC-DIS-01-SESION-07
+- **Eje:** lengua_castellana_disciplinar
+- **Respuesta correcta:** B
+- **Por qué es la B:** Cuestiona el supuesto de que basta con dotar materiales sin acompañamiento didáctico ni condiciones de práctica, delimitando la tesis central del argumento.
 
-## 4. PED-19 — Respuesta correcta: **D**
-- **Eje:** `pedagogia_didactica_y_casos`
-- **Enunciado:** Para cerrar una unidad didáctica de comprensión lectora con mirada metacognitiva, conviene pedir a los estudiantes que:
-- **Por qué es la D:** Identifiquen qué estrategias les sirvieron más, dónde tuvieron tropiezos y cómo resolverán retos similares.
-- **Si te equivocaste:** revisa el concepto clave arriba y anota en tu bitácora qué distractor te confundió.
+## 5. LC-LEC-01-SESION-07
+- **Eje:** comprension_lectora
+- **Respuesta correcta:** A
+- **Por qué es la A:** La lectura crítica exige distinguir entre correlación/asociación observada y causalidad cuando hay variables no controladas.
 
-## 5. PED-20 — Respuesta correcta: **B**
-- **Eje:** `pedagogia_didactica_y_casos`
-- **Enunciado:** Cuando dos docentes de Lengua Castellana unifican criterios de evaluación de producción textual en el mismo grado, logran:
-- **Por qué es la B:** Mayor equidad, coherencia curricular y claridad en las expectativas para los estudiantes.
-- **Si te equivocaste:** revisa el concepto clave arriba y anota en tu bitácora qué distractor te confundió.
+## 6. LC-DIS-02-SESION-07
+- **Eje:** lengua_castellana_disciplinar
+- **Respuesta correcta:** B
+- **Por qué es la B:** Bajo la forma de pregunta retórica/indirecta, el hablante busca movilizar una acción colectiva y deliberativa frente a las normas escolares.
 
-## 6. PED-21 — Respuesta correcta: **A**
-- **Eje:** `pedagogia_didactica_y_casos`
-- **Enunciado:** Si un estudiante responde con inseguridad pero acierta en el razonamiento, la retroalimentación docente debe:
-- **Por qué es la A:** Validar la solidez de su razonamiento y reforzar su confianza para argumentar con claridad.
-- **Si te equivocaste:** revisa el concepto clave arriba y anota en tu bitácora qué distractor te confundió.
+## 7. LC-PED-02-SESION-07
+- **Eje:** pedagogia_normativa
+- **Respuesta correcta:** A
+- **Por qué es la A:** La evaluación formativa orienta al estudiante sobre qué logró, qué debe ajustar y cómo mejorar antes del cierre.
 
-## 7. NOR-12 — Respuesta correcta: **C**
-- **Eje:** `normatividad_educativa_y_proceso`
-- **Enunciado:** Las reglas vinculantes de cada convocatoria docente (fechas, pruebas, ponderaciones y requisitos específicos) están fijadas en:
-- **Por qué es la C:** El respectivo Acuerdo de convocatoria, su Anexo Técnico y la OPEC registrada en SIMO.
-- **Si te equivocaste:** revisa el concepto clave arriba y anota en tu bitácora qué distractor te confundió.
+## 8. LC-DIS-03-SESION-07
+- **Eje:** lengua_castellana_disciplinar
+- **Respuesta correcta:** A
+- **Por qué es la A:** La pluralidad de voces y formas textuales en la narrativa moderna articula tensiones, memorias y puntos de vista que enriquecen el sentido del relato.
 
-## 8. NOR-13 — Respuesta correcta: **B**
-- **Eje:** `normatividad_educativa_y_proceso`
-- **Enunciado:** La prueba de aptitudes y competencias básicas en el proceso de selección docente tiene carácter:
-- **Por qué es la B:** Eliminatorio, conforme a las reglas del Acuerdo y del Anexo Técnico del proceso.
-- **Si te equivocaste:** revisa el concepto clave arriba y anota en tu bitácora qué distractor te confundió.
+## 9. LC-NUM-02-SESION-07
+- **Eje:** aptitud_numerica
+- **Respuesta correcta:** A
+- **Por qué es la A:** Primero se halla el total de estudiantes: 3 × 30 = 90; luego se multiplica por 4: 90 × 4 = 360.
 
-## 9. CB-13 — Respuesta correcta: **D**
-- **Eje:** `competencias_basicas_y_lectura_critica`
-- **Enunciado:** Si una conclusión general se apoya en un único ejemplo aislado o no representativo, se comete:
-- **Por qué es la D:** Generalización apresurada a partir de una muestra insuficiente o sesgada.
-- **Si te equivocaste:** revisa el concepto clave arriba y anota en tu bitácora qué distractor te confundió.
-
-## 10. CB-14 — Respuesta correcta: **A**
-- **Eje:** `competencias_basicas_y_lectura_critica`
-- **Enunciado:** Al finalizar la Semana 1 (70 preguntas), si un aspirante logra 56 aciertos totales, su porcentaje acumulado semanal es:
-- **Por qué es la A:** 56 dividido entre 70 equivale exactamente al 80% de aciertos.
-- **Si te equivocaste:** revisa el concepto clave arriba y anota en tu bitácora qué distractor te confundió.
+## 10. LC-PED-01-SESION-07
+- **Eje:** pedagogia_normativa
+- **Respuesta correcta:** A
+- **Por qué es la A:** Los ajustes razonables garantizan el acceso y la participación efectiva respetando el derecho a la educación inclusiva.

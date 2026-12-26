@@ -1,51 +1,51 @@
-# Explicaciones detalladas — SESION-06 (Ciencias Sociales · Edwarm)
+# Explicaciones — SESION-06 (Ciencias Sociales · Edwarm (p2))
 
-## 1. CS-HIST-06-01
-- **Eje:** ciencias_sociales_disciplinar
-- **Respuesta correcta:** C
-- **Por qué es la C:** Relaciona estructuras económicas de larga duración con transformaciones territoriales y sociales.
+## 1. CS-PSI-01-SESION-06
+- **Eje:** psicotecnica_blandas
+- **Respuesta correcta:** A
+- **Por qué es la A:** Privilegia la regulación pacífica, la escucha, el debido proceso y la convivencia escolar.
 
-## 2. CS-GEO-06-02
-- **Eje:** ciencias_sociales_disciplinar
-- **Respuesta correcta:** B
-- **Por qué es la B:** Integra la dinámica físico-espacial con las decisiones humanas y la gestión del riesgo.
-
-## 3. CS-CONST-06-03
+## 2. CS-DIS-08-SESION-06
 - **Eje:** ciencias_sociales_disciplinar
 - **Respuesta correcta:** A
-- **Por qué es la A:** Vincula la participación ciudadana y el control social con la transparencia en la gestión pública.
+- **Por qué es la A:** El enfoque de derechos orienta la comprensión de los impactos humanos y fomenta una ciudadanía crítica y solidaria.
 
-## 4. CS-CIUD-06-04
-- **Eje:** ciencias_sociales_disciplinar
-- **Respuesta correcta:** D
-- **Por qué es la D:** Promueve el diálogo deliberativo, la empatía y la construcción de acuerdos normativos.
-
-## 5. CS-DID-06-05
-- **Eje:** ciencias_sociales_disciplinar
-- **Respuesta correcta:** B
-- **Por qué es la B:** Favorece el análisis multicausal y la argumentación basada en fuentes históricas y sociales.
-
-## 6. CL-LECT-06-06
-- **Eje:** comprension_lectora
-- **Respuesta correcta:** C
-- **Por qué es la C:** Cuestiona el crecimiento desconectado de los límites ambientales y de la equidad intergeneracional.
-
-## 7. AN-NUM-06-07
+## 3. CS-NUM-02-SESION-06
 - **Eje:** aptitud_numerica
 - **Respuesta correcta:** A
-- **Por qué es la A:** Calcula el complemento respecto al 100%: 100% - (40% + 35%) = 25%.
+- **Por qué es la A:** Existe proporcionalidad directa: si la distancia en el mapa se multiplica por 3, la distancia real también se multiplica por 3.
 
-## 8. PN-NORM-06-08
-- **Eje:** pedagogia_normativa
-- **Respuesta correcta:** D
-- **Por qué es la D:** Responde a los principios de inclusión educativa, equidad y diseño universal para el aprendizaje.
+## 4. CS-LEC-01-SESION-06
+- **Eje:** comprension_lectora
+- **Respuesta correcta:** A
+- **Por qué es la A:** El texto muestra un avance en cobertura cuantitativa junto con una limitación persistente en la continuidad del servicio.
 
-## 9. PS-BLAN-06-09
-- **Eje:** psicotecnica_blandas
-- **Respuesta correcta:** B
-- **Por qué es la B:** Escucha las posturas del equipo, busca puntos comunes y orienta la decisión hacia el bien común.
+## 5. CS-LEC-03-SESION-06
+- **Eje:** comprension_lectora
+- **Respuesta correcta:** A
+- **Por qué es la A:** El anacronismo ocurre al trasladar categorías presentes a contextos pasados sin atender a sus condiciones históricas.
 
-## 10. CS-TERR-06-10
+## 6. CS-DIS-07-SESION-06
 - **Eje:** ciencias_sociales_disciplinar
-- **Respuesta correcta:** C
-- **Por qué es la C:** Examina la ruptura de redes comunitarias, el arraigo cultural y las condiciones de restitución de derechos.
+- **Respuesta correcta:** A
+- **Por qué es la A:** La urbanización latinoamericana estuvo marcada por flujos migratorios internos y retos de planeación urbana e inclusión.
+
+## 7. CS-DIS-02-SESION-06
+- **Eje:** ciencias_sociales_disciplinar
+- **Respuesta correcta:** A
+- **Por qué es la A:** La gestión del riesgo parte de reconocer vulnerabilidades, amenazas y condiciones del territorio para prevenir daños.
+
+## 8. CS-NUM-01-SESION-06
+- **Eje:** aptitud_numerica
+- **Respuesta correcta:** A
+- **Por qué es la A:** El voto en blanco corresponde al 100% - (45% + 30%) = 25%. El 25% de 200 es 50.
+
+## 9. CS-DIS-03-SESION-06
+- **Eje:** ciencias_sociales_disciplinar
+- **Respuesta correcta:** A
+- **Por qué es la A:** La democracia participativa promueve la deliberación pública, el control social y la intervención ciudadana en decisiones colectivas.
+
+## 10. CS-DIS-01-SESION-06
+- **Eje:** ciencias_sociales_disciplinar
+- **Respuesta correcta:** A
+- **Por qué es la A:** Las Ciencias Sociales abordan los fenómenos territoriales mediante la multicausalidad histórica, económica, ambiental y social.

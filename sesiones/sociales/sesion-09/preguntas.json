@@ -1,0 +1,219 @@
+{
+  "sesion": "sesion-09",
+  "titulo": "Sesión 09 · Ciencias Sociales",
+  "area": "Ciencias Sociales",
+  "participante": "Edwarm (p2)",
+  "total_preguntas": 10,
+  "preguntas": [
+    {
+      "id": "CS-LEC-03-SESION-09",
+      "eje": "comprension_lectora",
+      "enunciado": "Si un informe histórico advierte que 'interpretar el pasado exclusivamente con categorías morales actuales puede generar anacronismos', ¿qué previene el autor?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Proyectar acríticamente conceptos o valores de hoy sobre épocas con otros marcos sociales y culturales.",
+        "B": "B. Utilizar mapas o cronologías en las clases de historia.",
+        "C": "C. Leer documentos escritos en español.",
+        "D": "D. Estudiar procesos de más de diez años."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "El anacronismo ocurre al trasladar categorías presentes a contextos pasados sin atender a sus condiciones históricas.",
+      "numero": 1,
+      "area": "Ciencias Sociales"
+    },
+    {
+      "id": "CS-LEC-02-SESION-09",
+      "eje": "comprension_lectora",
+      "enunciado": "En un artículo sobre participación juvenil, el autor afirma: 'No basta con crear consejos estudiantiles si sus propuestas no son escuchadas ni tramitadas'. ¿Cuál es la idea central?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. La participación real exige incidencia efectiva y respuesta institucional, no solo instancias formales.",
+        "B": "B. Los consejos estudiantiles deben eliminarse por ley.",
+        "C": "C. Los jóvenes no tienen interés en los asuntos escolares.",
+        "D": "D. Las propuestas estudiantiles siempre deben aprobarse sin análisis."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "Señala que la existencia formal de un mecanismo no garantiza participación efectiva si carece de incidencia.",
+      "numero": 2,
+      "area": "Ciencias Sociales"
+    },
+    {
+      "id": "CS-DIS-04-SESION-09",
+      "eje": "ciencias_sociales_disciplinar",
+      "enunciado": "Un docente de Ciencias Sociales quiere que los estudiantes analicen fuentes primarias y secundarias sobre un conflicto social del siglo XX. ¿Qué criterio metodológico es fundamental?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Contrastar autoría, fecha, intencionalidad y contexto de cada fuente antes de extraer conclusiones.",
+        "B": "B. Tomar la primera fuente encontrada en internet como verdad absoluta sin verificar su origen.",
+        "C": "C. Evitar cualquier contraste entre testimonios distintos.",
+        "D": "D. Reducir el estudio histórico a copiar definiciones de enciclopedia."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "La crítica de fuentes permite identificar sesgos, puntos de vista y alcances de cada testimonio histórico.",
+      "numero": 3,
+      "area": "Ciencias Sociales"
+    },
+    {
+      "id": "CS-DIS-03-SESION-09",
+      "eje": "ciencias_sociales_disciplinar",
+      "enunciado": "Según la Constitución Política de Colombia, ¿cuál es el sentido central de mecanismos como el cabildo abierto o la consulta popular en la democracia participativa?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Ampliar la incidencia directa de la ciudadanía en asuntos públicos de interés local o nacional más allá del voto periódico.",
+        "B": "B. Reemplazar el Estado de derecho por decisiones arbitrarias sin control legal.",
+        "C": "C. Limitar la participación exclusivamente a funcionarios del nivel central.",
+        "D": "D. Anular los derechos fundamentales de las minorías."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "La democracia participativa promueve la deliberación pública, el control social y la intervención ciudadana en decisiones colectivas.",
+      "numero": 4,
+      "area": "Ciencias Sociales"
+    },
+    {
+      "id": "CS-DIS-07-SESION-09",
+      "eje": "ciencias_sociales_disciplinar",
+      "enunciado": "Al estudiar los procesos de urbanización acelerada en América Latina durante el siglo XX, ¿qué factor explica en buena medida el crecimiento de barrios periféricos?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. La migración del campo a la ciudad vinculada a cambios agrarios, búsqueda de empleo y acceso desigual a vivienda formal.",
+        "B": "B. La ausencia total de población en las ciudades hasta el siglo XXI.",
+        "C": "C. Una ley que prohibía vivir en zonas rurales.",
+        "D": "D. El descenso constante de la población urbana."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "La urbanización latinoamericana estuvo marcada por flujos migratorios internos y retos de planeación urbana e inclusión.",
+      "numero": 5,
+      "area": "Ciencias Sociales"
+    },
+    {
+      "id": "CS-DIS-01-SESION-09",
+      "eje": "ciencias_sociales_disciplinar",
+      "enunciado": "Al estudiar un proceso de colonización y cambio en el uso del suelo en una región colombiana, ¿qué análisis integra mejor la perspectiva de las Ciencias Sociales?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Examinar la interacción entre dinámicas económicas, tenencia de la tierra, actores sociales y transformaciones ambientales.",
+        "B": "B. Listar únicamente nombres de gobernantes sin relacionarlos con el territorio.",
+        "C": "C. Asumir que los cambios territoriales ocurren al azar sin relación con políticas o economía.",
+        "D": "D. Ignorar los impactos en las comunidades locales."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "Las Ciencias Sociales abordan los fenómenos territoriales mediante la multicausalidad histórica, económica, ambiental y social.",
+      "numero": 6,
+      "area": "Ciencias Sociales"
+    },
+    {
+      "id": "CS-DIS-06-SESION-09",
+      "eje": "ciencias_sociales_disciplinar",
+      "enunciado": "En una actividad de competencias ciudadanas, dos grupos de estudiantes defienden posturas opuestas sobre un proyecto ambiental escolar. ¿Qué práctica fortalece la cultura democrática?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Argumentar con evidencias, escuchar al otro sin descalificarlo y buscar acuerdos basados en el bien común.",
+        "B": "B. Imponer la postura por gritos o burlas hacia quien piensa distinto.",
+        "C": "C. Suspender el diálogo apenas surja una diferencia de opinión.",
+        "D": "D. Exigir que todos piensen idéntico antes de iniciar la discusión."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "La deliberación democrática se basa en el respeto, la argumentación y la búsqueda de soluciones colectivas.",
+      "numero": 7,
+      "area": "Ciencias Sociales"
+    },
+    {
+      "id": "CS-PED-02-SESION-09",
+      "eje": "pedagogia_normativa",
+      "enunciado": "En un colegio, el consejo académico y el consejo directivo revisan criterios de promoción y evaluación escolar. ¿Con qué norma se relaciona principalmente este tema?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Decreto 1290 de 2009 (evaluación del aprendizaje y promoción de estudiantes).",
+        "B": "B. Ley de tránsito terrestre.",
+        "C": "C. Estatuto tributario nacional.",
+        "D": "D. Ley de propiedad horizontal."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "El Decreto 1290 de 2009 reglamenta la evaluación del aprendizaje y promoción en educación básica y media.",
+      "numero": 8,
+      "area": "Ciencias Sociales"
+    },
+    {
+      "id": "CS-DIS-02-SESION-09",
+      "eje": "ciencias_sociales_disciplinar",
+      "enunciado": "En un debate sobre ordenamiento territorial y gestión del riesgo en laderas urbanas, ¿qué decisión preventiva es más coherente desde la geografía crítica y la gestión del riesgo?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Identificar zonas de amenaza por remoción en masa, proteger rondas hídricas y articular prevención con comunidades.",
+        "B": "B. Autorizar construcciones sin estudios de suelo para acelerar la urbanización.",
+        "C": "C. Actuar solo después de que ocurra una emergencia sin medidas preventivas.",
+        "D": "D. Considerar que las inundaciones o deslizamientos son inevitables e imprevisibles."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "La gestión del riesgo parte de reconocer vulnerabilidades, amenazas y condiciones del territorio para prevenir daños.",
+      "numero": 9,
+      "area": "Ciencias Sociales"
+    },
+    {
+      "id": "CS-PED-03-SESION-09",
+      "eje": "pedagogia_normativa",
+      "enunciado": "Para garantizar la participación de un estudiante con discapacidad visual en una actividad de cartografía social, ¿qué acción es más acertada según el Decreto 1421 de 2017?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Implementar ajustes razonables como mapas táctiles/relieve, descripciones verbales claras y trabajo colaborativo.",
+        "B": "B. Darle una calificación baja por no poder leer un mapa visual pequeño.",
+        "C": "C. Sacarlo de la clase mientras los demás hacen la actividad.",
+        "D": "D. Exigirle realizar la tarea sin ningún apoyo."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "El enfoque inclusivo y el PIAR buscan eliminar barreras mediante ajustes razonables pertinentes.",
+      "numero": 10,
+      "area": "Ciencias Sociales"
+    }
+  ]
+}

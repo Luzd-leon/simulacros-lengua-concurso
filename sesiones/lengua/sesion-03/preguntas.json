@@ -1,197 +1,219 @@
 {
   "sesion": "sesion-03",
-  "titulo": "Sesión 03 (Día 3) - Literatura, Figuras Retóricas y Planeación Curricular",
+  "titulo": "Sesión 03 · Lengua Castellana",
+  "area": "Lengua Castellana",
+  "participante": "LuzD-León (p1)",
   "total_preguntas": 10,
   "preguntas": [
     {
+      "id": "LC-DIS-04-SESION-03",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "En el enunciado 'Aunque el informe presentaba datos sólidos, la conclusión omitió las variables socioeconómicas del sector', ¿qué relación lógico-discursiva establece el conector 'Aunque'?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Una relación de causa-efecto directa e inevitable.",
+        "B": "B. Una concesión que reconoce un aspecto favorable pero introduce una objeción.",
+        "C": "C. Una enumeración cronológica de pasos de laboratorio.",
+        "D": "D. Una repetición literal de la misma idea sin matiz."
+      },
+      "respuesta_correcta": "B",
+      "explicacion": "El nexo concesivo 'aunque' admite la solidez de los datos, pero señala una limitación relevante en la conclusión.",
       "numero": 1,
-      "id": "CB-05",
-      "eje": "competencias_basicas_y_lectura_critica",
-      "enunciado": "Si un texto sostiene que una medida es justa solo porque la aprobó la mayoría, sin examinar derechos fundamentales, incurre en:",
+      "area": "Lengua Castellana"
+    },
+    {
+      "id": "LC-PED-03-SESION-03",
+      "eje": "pedagogia_normativa",
+      "enunciado": "Ante un caso de ciberacoso o agresión verbal reiterada entre estudiantes en redes sociales escolares, ¿qué marco orienta la ruta de atención integral y la convivencia escolar?",
       "opciones": [
         "A",
         "B",
         "C",
         "D"
       ],
-      "respuesta_correcta": "D",
       "opciones_detalle": {
-        "A": "A. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "B": "B. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "C": "C. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "D": "D. Apelación a la popularidad o mayoría como criterio suficiente de justicia o verdad."
-      }
-    },
-    {
+        "A": "A. La Ley 1620 de 2013 y su Decreto reglamentario 1965 de 2013, junto con el manual de convivencia.",
+        "B": "B. Una sanción improvisada sin activar protocolos ni informar a las instancias correspondientes.",
+        "C": "C. Ignorar el hecho por ocurrir fuera del salón de clases.",
+        "D": "D. Exponer públicamente a los implicados frente a toda la institución."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "La Ley 1620 de 2013 y el Decreto 1965 de 2013 regulan la convivencia escolar, la prevención y las rutas de atención.",
       "numero": 2,
-      "id": "LC-07",
-      "eje": "lengua_castellana_disciplinar",
-      "enunciado": "Cuando un poema atribuye sentimientos humanos a la lluvia o al viento que 'lloran sobre el tejado', predomina:",
+      "area": "Lengua Castellana"
+    },
+    {
+      "id": "LC-LEC-03-SESION-03",
+      "eje": "comprension_lectora",
+      "enunciado": "En un texto expositivo sobre bilingüismo y repertorios lingüísticos, el autor aclara que alternar lenguas o variedades no es señal de confusión mental. ¿Cuál es el propósito retórico de esa aclaración?",
       "opciones": [
         "A",
         "B",
         "C",
         "D"
       ],
-      "respuesta_correcta": "B",
       "opciones_detalle": {
-        "A": "A. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "B": "B. La prosopopeya o personificación asigna rasgos humanos a entidades inanimadas.",
-        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "D": "D. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo."
-      }
-    },
-    {
+        "A": "A. Refutar un preconcepto frecuente para sostener una mirada rigurosa del fenómeno.",
+        "B": "B. Cerrar el texto con una anécdota humorística sin relación con el tema.",
+        "C": "C. Cambiar de tema hacia la historia de la imprenta.",
+        "D": "D. Presentar una fórmula matemática."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "Desmonta una idea errónea común para dar paso a una explicación fundamentada.",
       "numero": 3,
-      "id": "PED-08",
-      "eje": "pedagogia_didactica_y_casos",
-      "enunciado": "En un proyecto de periodismo escolar en grado 9.º, contrastar noticias de distintos medios desarrolla principalmente:",
+      "area": "Lengua Castellana"
+    },
+    {
+      "id": "LC-PED-02-SESION-03",
+      "eje": "pedagogia_normativa",
+      "enunciado": "En el marco de la evaluación formativa y el Decreto 1290 de 2009, ¿qué práctica aporta mayor información para mejorar el aprendizaje durante el periodo académico?",
       "opciones": [
         "A",
         "B",
         "C",
         "D"
       ],
-      "respuesta_correcta": "B",
       "opciones_detalle": {
-        "A": "A. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "B": "B. Lectura crítica, detección de sesgos, selección de fuentes y postura argumentativa.",
-        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "D": "D. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo."
-      }
-    },
-    {
+        "A": "A. Retroalimentar criterios específicos en borradores y producciones para que el estudiante corrija y avance.",
+        "B": "B. Aplicar un único examen memorístico al final del año sin retroalimentación.",
+        "C": "C. Cambiar las reglas de evaluación sin informar a estudiantes ni familias.",
+        "D": "D. Usar la calificación como castigo disciplinario."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "La evaluación formativa orienta al estudiante sobre qué logró, qué debe ajustar y cómo mejorar antes del cierre.",
       "numero": 4,
-      "id": "NOR-04",
-      "eje": "normatividad_educativa_y_proceso",
-      "enunciado": "El Decreto Único Reglamentario del Sector Educación en Colombia es el:",
+      "area": "Lengua Castellana"
+    },
+    {
+      "id": "LC-LEC-02-SESION-03",
+      "eje": "comprension_lectora",
+      "enunciado": "Si un editorial señala que 'evaluar únicamente con pruebas de selección múltiple empobrece la escritura argumentativa', ¿qué supuesto subyace a esa afirmación?",
       "opciones": [
         "A",
         "B",
         "C",
         "D"
       ],
-      "respuesta_correcta": "C",
       "opciones_detalle": {
-        "A": "A. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "B": "B. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "C": "C. Decreto 1075 de 2015, que compila la reglamentación del sector educativo.",
-        "D": "D. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central."
-      }
-    },
-    {
+        "A": "A. Lo que no se evalúa o se practica en la escuela tiende a recibir menor atención en la enseñanza.",
+        "B": "B. Los estudiantes no deben leer textos argumentativos en secundaria.",
+        "C": "C. La ortografía carece de importancia en cualquier texto.",
+        "D": "D. Las pruebas objetivas son ilegales en Colombia."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "El argumento supone que las prácticas evaluativas orientan el énfasis pedagógico y las oportunidades de escritura de los estudiantes.",
       "numero": 5,
-      "id": "LC-08",
+      "area": "Lengua Castellana"
+    },
+    {
+      "id": "LC-DIS-01-SESION-03",
       "eje": "lengua_castellana_disciplinar",
-      "enunciado": "En narratología, un narrador homodiegético que relata desde el interior de la historia pero sin omnisciencia absoluta se diferencia del heterodiegético porque:",
+      "enunciado": "En un texto argumentativo sobre políticas de lectura en educación básica, el autor sostiene que entregar libros sin mediación pedagógica ni tiempos reales de lectura reproduce la desigualdad cultural. ¿Qué función cumple este planteamiento dentro del texto?",
       "opciones": [
         "A",
         "B",
         "C",
         "D"
       ],
-      "respuesta_correcta": "C",
       "opciones_detalle": {
-        "A": "A. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "B": "B. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "C": "C. Participa como personaje o testigo dentro del mundo narrado, con perspectiva situada.",
-        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
-      }
-    },
-    {
-      "numero": 6,
-      "id": "LC-09",
-      "eje": "lengua_castellana_disciplinar",
-      "enunciado": "El diálogo intertextual ocurre cuando un texto:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "A",
-      "opciones_detalle": {
-        "A": "A. Retoma, transforma, parodia o conversa explícita o implícitamente con otros textos previos.",
-        "B": "B. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "C": "C. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "D": "D. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central."
-      }
-    },
-    {
-      "numero": 7,
-      "id": "PED-07",
-      "eje": "pedagogia_didactica_y_casos",
-      "enunciado": "Al articular Estándares Básicos de Competencias y DBA en una unidad de Lengua Castellana, el docente debe:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "D",
-      "opciones_detalle": {
-        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "B": "B. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "D": "D. Alinear metas de aprendizaje, evidencias y actividades con el desarrollo progresivo de las competencias del lenguaje."
-      }
-    },
-    {
-      "numero": 8,
-      "id": "PED-09",
-      "eje": "pedagogia_didactica_y_casos",
-      "enunciado": "Si al cerrar una secuencia didáctica la mayoría no domina la estructura del texto argumentativo, la decisión más coherente es:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "A",
-      "opciones_detalle": {
-        "A": "A. Replantear una intervención de refuerzo focalizada en los puntos críticos antes de avanzar.",
-        "B": "B. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "C": "C. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
-      }
-    },
-    {
-      "numero": 9,
-      "id": "CB-06",
-      "eje": "competencias_basicas_y_lectura_critica",
-      "enunciado": "Una sesión de estudio dura 50 minutos: 60% se dedica a práctica de preguntas y el resto a repaso de errores. ¿Cuántos minutos van a repaso de errores?",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "A",
-      "opciones_detalle": {
-        "A": "A. El 40% restante de 50 minutos equivale a 20 minutos.",
-        "B": "B. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "C": "C. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
-      }
-    },
-    {
-      "numero": 10,
-      "id": "NOR-05",
-      "eje": "normatividad_educativa_y_proceso",
-      "enunciado": "En el proceso de selección para Bogotá D.C. (Acuerdo No. 270 de 2026), la inscripción y consulta de la OPEC se gestionan en:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
+        "A": "A. Presenta un dato estadístico neutro sin postura valorativa.",
+        "B": "B. Formula una tesis crítica que cuestiona una solución parcial del problema.",
+        "C": "C. Resume la biografía del autor y el contexto editorial de la obra.",
+        "D": "D. Impone una sanción administrativa a las instituciones escolares."
+      },
       "respuesta_correcta": "B",
+      "explicacion": "Cuestiona el supuesto de que basta con dotar materiales sin acompañamiento didáctico ni condiciones de práctica, delimitando la tesis central del argumento.",
+      "numero": 6,
+      "area": "Lengua Castellana"
+    },
+    {
+      "id": "LC-DIS-07-SESION-03",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "Al trabajar poesía modernista o lírica en secundaria, ¿qué propósito formativo resulta más coherente con el enfoque comunicativo y lector?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
       "opciones_detalle": {
-        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "B": "B. La plataforma SIMO de la Comisión Nacional del Servicio Civil (CNSC).",
-        "C": "C. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "D": "D. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo."
-      }
+        "A": "A. Memorizar fechas de nacimiento sin leer ni interpretar los poemas.",
+        "B": "B. Interpretar imágenes, metáforas y ritmos a partir de la experiencia de lectura.",
+        "C": "C. Reducir el poema a un listado de palabras desconocidas sin contexto.",
+        "D": "D. Evaluar solo la velocidad de lectura en voz alta."
+      },
+      "respuesta_correcta": "B",
+      "explicacion": "La lectura literaria formativa conecta las figuras retóricas y el lenguaje simbólico con la construcción de sentido del lector.",
+      "numero": 7,
+      "area": "Lengua Castellana"
+    },
+    {
+      "id": "LC-DIS-06-SESION-03",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "En un debate escolar sobre redes sociales y lenguaje juvenil, un participante afirma: 'Los jóvenes que usan abreviaturas en chats no saben expresarse en ningún registro'. ¿Qué debilidad argumentativa presenta esta afirmación?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Generaliza indebidamente a partir de un registro informal hacia toda la competencia lingüística.",
+        "B": "B. Distingue con precisión entre registro coloquial y registro académico.",
+        "C": "C. Aporta evidencia verificable sobre todos los hablantes del país.",
+        "D": "D. Evita cualquier término valorativo."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "La adecuación del lenguaje depende del contexto y del género discursivo; usar códigos rápidos en mensajería no anula la capacidad de variar de registro.",
+      "numero": 8,
+      "area": "Lengua Castellana"
+    },
+    {
+      "id": "LC-NUM-02-SESION-03",
+      "eje": "aptitud_numerica",
+      "enunciado": "Si 3 grupos de 30 estudiantes entregan en promedio 4 borradores cada uno en un taller de escritura, ¿cuántos borradores se revisan en total?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. 360 borradores (90 estudiantes × 4 borradores).",
+        "B": "B. 120 borradores (30 estudiantes × 4 borradores).",
+        "C": "C. 94 borradores (90 + 4).",
+        "D": "D. 270 borradores."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "Primero se halla el total de estudiantes: 3 × 30 = 90; luego se multiplica por 4: 90 × 4 = 360.",
+      "numero": 9,
+      "area": "Lengua Castellana"
+    },
+    {
+      "id": "LC-DIS-02-SESION-03",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "En la situación comunicativa '¿No crees que ya es hora de revisar los acuerdos de convivencia con los estudiantes?', ¿qué valor pragmático predomina?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Una pregunta de información pura sobre la hora del reloj.",
+        "B": "B. Una exhortación indirecta para promover la revisión participativa de una norma.",
+        "C": "C. Una definición lexicográfica de la palabra convivencia.",
+        "D": "D. Una orden unilateral sin posibilidad de réplica."
+      },
+      "respuesta_correcta": "B",
+      "explicacion": "Bajo la forma de pregunta retórica/indirecta, el hablante busca movilizar una acción colectiva y deliberativa frente a las normas escolares.",
+      "numero": 10,
+      "area": "Lengua Castellana"
     }
   ]
 }

@@ -1,197 +1,219 @@
 {
   "sesion": "sesion-04",
-  "titulo": "Sesión 04 (Día 4) - Semántica, Argumentación y Casos de Evaluación",
+  "titulo": "Sesión 04 · Lengua Castellana",
+  "area": "Lengua Castellana",
+  "participante": "LuzD-León (p1)",
   "total_preguntas": 10,
   "preguntas": [
     {
+      "id": "LC-NUM-01-SESION-04",
+      "eje": "aptitud_numerica",
+      "enunciado": "En una biblioteca escolar hay 120 libros de literatura: el 25% son de narrativa, el 40% de poesía y el resto de teatro. ¿Cuántos libros de teatro hay?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. 42 libros de teatro (35% de 120).",
+        "B": "B. 30 libros de teatro (25% de 120).",
+        "C": "C. 48 libros de teatro (40% de 120).",
+        "D": "D. 78 libros de teatro."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "El porcentaje restante es 100% - (25% + 40%) = 35%. El 35% de 120 es 0,35 × 120 = 42.",
       "numero": 1,
-      "id": "LC-10",
-      "eje": "lengua_castellana_disciplinar",
-      "enunciado": "La polisemia se distingue de la homonimia principalmente porque en la polisemia:",
+      "area": "Lengua Castellana"
+    },
+    {
+      "id": "LC-PSI-01-SESION-04",
+      "eje": "psicotecnica_blandas",
+      "enunciado": "Un acudiente reclama de forma exaltada por la nota de su hijo en Lengua Castellana. ¿Cuál es la respuesta profesional más adecuada desde el juicio situacional?",
       "opciones": [
         "A",
         "B",
         "C",
         "D"
       ],
-      "respuesta_correcta": "B",
       "opciones_detalle": {
-        "A": "A. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "B": "B. Existe un vínculo semántico o derivación de sentido entre los significados de una misma palabra.",
-        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "D": "D. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo."
-      }
-    },
-    {
+        "A": "A. Mantener la calma, escuchar el motivo del reclamo, mostrar las evidencias y criterios de evaluación y acordar un plan de mejora.",
+        "B": "B. Responder con tono agresivo y cerrar la puerta sin escuchar.",
+        "C": "C. Modificar la nota sin justificación solo para evitar el malestar inmediato.",
+        "D": "D. Culpar al estudiante frente al acudiente sin revisar los criterios."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "Combina escucha asertiva, transparencia en los criterios pedagógicos y orientación constructiva.",
       "numero": 2,
-      "id": "CB-07",
-      "eje": "competencias_basicas_y_lectura_critica",
-      "enunciado": "Si un ensayo presenta dos premisas verdaderas pero la conclusión no se sigue lógicamente de ellas, el problema radica en:",
+      "area": "Lengua Castellana"
+    },
+    {
+      "id": "LC-PED-03-SESION-04",
+      "eje": "pedagogia_normativa",
+      "enunciado": "Ante un caso de ciberacoso o agresión verbal reiterada entre estudiantes en redes sociales escolares, ¿qué marco orienta la ruta de atención integral y la convivencia escolar?",
       "opciones": [
         "A",
         "B",
         "C",
         "D"
       ],
-      "respuesta_correcta": "D",
       "opciones_detalle": {
-        "A": "A. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "B": "B. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "C": "C. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "D": "D. La validez inferencial del razonamiento, independientemente de la veracidad aislada de las premisas."
-      }
-    },
-    {
+        "A": "A. La Ley 1620 de 2013 y su Decreto reglamentario 1965 de 2013, junto con el manual de convivencia.",
+        "B": "B. Una sanción improvisada sin activar protocolos ni informar a las instancias correspondientes.",
+        "C": "C. Ignorar el hecho por ocurrir fuera del salón de clases.",
+        "D": "D. Exponer públicamente a los implicados frente a toda la institución."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "La Ley 1620 de 2013 y el Decreto 1965 de 2013 regulan la convivencia escolar, la prevención y las rutas de atención.",
       "numero": 3,
-      "id": "NOR-06",
-      "eje": "normatividad_educativa_y_proceso",
-      "enunciado": "Superado el concurso y nombrado en el cargo docente bajo el Decreto Ley 1278 de 2002, el ingreso formal a la carrera exige superar:",
+      "area": "Lengua Castellana"
+    },
+    {
+      "id": "LC-PED-01-SESION-04",
+      "eje": "pedagogia_normativa",
+      "enunciado": "Un estudiante con discapacidad presenta dificultades para organizar textos escritos extensos. Según el enfoque de educación inclusiva y el PIAR (Decreto 1421 de 2017), ¿qué actuación es pertinente en el aula?",
       "opciones": [
         "A",
         "B",
         "C",
         "D"
       ],
-      "respuesta_correcta": "C",
       "opciones_detalle": {
-        "A": "A. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "B": "B. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "C": "C. El período de prueba y las respectivas evaluaciones establecidas en la norma.",
-        "D": "D. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central."
-      }
-    },
-    {
+        "A": "A. Establecer ajustes razonables como esquemas visuales, apoyos graduados y criterios claros sin bajar el propósito formativo.",
+        "B": "B. Excluirlo de las actividades de escritura y asignarle copiar el diccionario.",
+        "C": "C. Exigirle exactamente el mismo formato sin ningún apoyo ni seguimiento.",
+        "D": "D. Remitirlo fuera del aula sin coordinar con orientación ni familia."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "Los ajustes razonables garantizan el acceso y la participación efectiva respetando el derecho a la educación inclusiva.",
       "numero": 4,
-      "id": "LC-11",
+      "area": "Lengua Castellana"
+    },
+    {
+      "id": "LC-DIS-06-SESION-04",
       "eje": "lengua_castellana_disciplinar",
-      "enunciado": "En un texto argumentativo, una garantía o respaldo sirve para:",
+      "enunciado": "En un debate escolar sobre redes sociales y lenguaje juvenil, un participante afirma: 'Los jóvenes que usan abreviaturas en chats no saben expresarse en ningún registro'. ¿Qué debilidad argumentativa presenta esta afirmación?",
       "opciones": [
         "A",
         "B",
         "C",
         "D"
       ],
-      "respuesta_correcta": "C",
       "opciones_detalle": {
-        "A": "A. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "B": "B. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "C": "C. Justificar el paso de los datos o evidencias hacia la tesis o conclusión planteada.",
-        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
-      }
-    },
-    {
+        "A": "A. Generaliza indebidamente a partir de un registro informal hacia toda la competencia lingüística.",
+        "B": "B. Distingue con precisión entre registro coloquial y registro académico.",
+        "C": "C. Aporta evidencia verificable sobre todos los hablantes del país.",
+        "D": "D. Evita cualquier término valorativo."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "La adecuación del lenguaje depende del contexto y del género discursivo; usar códigos rápidos en mensajería no anula la capacidad de variar de registro.",
       "numero": 5,
-      "id": "CB-08",
-      "eje": "competencias_basicas_y_lectura_critica",
-      "enunciado": "Dos participantes resuelven 20 preguntas: P1 acierta 15 y P2 acierta 17. ¿Cuál es la diferencia porcentual entre ambos en esa prueba?",
+      "area": "Lengua Castellana"
+    },
+    {
+      "id": "LC-LEC-02-SESION-04",
+      "eje": "comprension_lectora",
+      "enunciado": "Si un editorial señala que 'evaluar únicamente con pruebas de selección múltiple empobrece la escritura argumentativa', ¿qué supuesto subyace a esa afirmación?",
       "opciones": [
         "A",
         "B",
         "C",
         "D"
       ],
-      "respuesta_correcta": "A",
       "opciones_detalle": {
-        "A": "A. P1 obtiene 75% y P2 obtiene 85%, una diferencia de 10 puntos porcentuales (2 preguntas).",
-        "B": "B. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "C": "C. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
-      }
-    },
-    {
+        "A": "A. Lo que no se evalúa o se practica en la escuela tiende a recibir menor atención en la enseñanza.",
+        "B": "B. Los estudiantes no deben leer textos argumentativos en secundaria.",
+        "C": "C. La ortografía carece de importancia en cualquier texto.",
+        "D": "D. Las pruebas objetivas son ilegales en Colombia."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "El argumento supone que las prácticas evaluativas orientan el énfasis pedagógico y las oportunidades de escritura de los estudiantes.",
       "numero": 6,
-      "id": "LC-12",
-      "eje": "lengua_castellana_disciplinar",
-      "enunciado": "El registro formal académico se caracteriza por:",
+      "area": "Lengua Castellana"
+    },
+    {
+      "id": "LC-NUM-02-SESION-04",
+      "eje": "aptitud_numerica",
+      "enunciado": "Si 3 grupos de 30 estudiantes entregan en promedio 4 borradores cada uno en un taller de escritura, ¿cuántos borradores se revisan en total?",
       "opciones": [
         "A",
         "B",
         "C",
         "D"
       ],
-      "respuesta_correcta": "A",
       "opciones_detalle": {
-        "A": "A. Precisión léxica, sintaxis estructurada y adecuación a contextos institucionales o especializados.",
-        "B": "B. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "C": "C. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "D": "D. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central."
-      }
-    },
-    {
+        "A": "A. 360 borradores (90 estudiantes × 4 borradores).",
+        "B": "B. 120 borradores (30 estudiantes × 4 borradores).",
+        "C": "C. 94 borradores (90 + 4).",
+        "D": "D. 270 borradores."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "Primero se halla el total de estudiantes: 3 × 30 = 90; luego se multiplica por 4: 90 × 4 = 360.",
       "numero": 7,
-      "id": "PED-11",
-      "eje": "pedagogia_didactica_y_casos",
-      "enunciado": "Si un estudiante con movilidad o desplazamiento irregular retoma el curso a mitad de periodo, la práctica pedagógica más adecuada es:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "respuesta_correcta": "B",
-      "opciones_detalle": {
-        "A": "A. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "B": "B. Diagnóstico rápido, actividades modulares esenciales y acompañamiento focalizado sin excluirlo.",
-        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "D": "D. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo."
-      }
+      "area": "Lengua Castellana"
     },
     {
-      "numero": 8,
-      "id": "PED-12",
-      "eje": "pedagogia_didactica_y_casos",
-      "enunciado": "Cuando un estudiante copia literalmente un párrafo de internet sin citar, el abordaje formativo inicial debe incluir:",
+      "id": "LC-DIS-03-SESION-04",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "Al analizar una novela hispanoamericana contemporánea que alterna voces narrativas y fragmentos de cartas, un docente busca que los estudiantes de noveno grado comprendan el sentido de esa estructura. ¿Qué aspecto literario resulta clave?",
       "opciones": [
         "A",
         "B",
         "C",
         "D"
       ],
+      "opciones_detalle": {
+        "A": "A. La polifonía y la fragmentación como recursos que construyen perspectivas múltiples.",
+        "B": "B. La rima consonante obligatoria en cada párrafo narrativo.",
+        "C": "C. La sustitución de los personajes por cuadros estadísticos.",
+        "D": "D. La eliminación de cualquier relación entre forma y significado."
+      },
       "respuesta_correcta": "A",
-      "opciones_detalle": {
-        "A": "A. Explicar el sentido de la autoría y el citado, y exigir reelaboración con paráfrasis y referencia.",
-        "B": "B. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "C": "C. Impone una sanción o cierre inmediato sin escuchar las partes ni verificar el contexto comunicativo.",
-        "D": "D. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto."
-      }
+      "explicacion": "La pluralidad de voces y formas textuales en la narrativa moderna articula tensiones, memorias y puntos de vista que enriquecen el sentido del relato.",
+      "numero": 8,
+      "area": "Lengua Castellana"
     },
     {
-      "numero": 9,
-      "id": "PED-10",
-      "eje": "pedagogia_didactica_y_casos",
-      "enunciado": "Una rúbrica analítica resulta especialmente útil para evaluar ensayos porque:",
+      "id": "LC-DIS-05-SESION-04",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "Un estudiante de octavo grado escribe un texto expositivo pero encadena oraciones largas con comas donde deberían ir puntos o conectores claros. ¿Qué intervención didáctica favorece mayor autonomía en su producción escrita?",
       "opciones": [
         "A",
         "B",
         "C",
         "D"
       ],
-      "respuesta_correcta": "D",
       "opciones_detalle": {
-        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "B": "B. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "C": "C. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo.",
-        "D": "D. Desagrega criterios específicos (tesis, argumentos, cohesión, norma) con niveles descriptivos claros."
-      }
-    },
-    {
-      "numero": 10,
-      "id": "NOR-07",
-      "eje": "normatividad_educativa_y_proceso",
-      "enunciado": "La etapa de Verificación de Requisitos Mínimos (VRM) en un concurso de méritos tiene como propósito:",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
+        "A": "A. Corregir todas las comas en silencio y devolver el texto sin comentarios.",
+        "B": "B. Analizar juntos fragmentos del borrador para relacionar puntuación, pausas y sentido.",
+        "C": "C. Prohibirle redactar textos de más de dos líneas durante el año.",
+        "D": "D. Calificar únicamente la extensión total del escrito."
+      },
       "respuesta_correcta": "B",
+      "explicacion": "La revisión guiada sobre el propio borrador ayuda a comprender que los signos de puntuación organizan las ideas y facilitan la lectura.",
+      "numero": 9,
+      "area": "Lengua Castellana"
+    },
+    {
+      "id": "LC-DIS-04-SESION-04",
+      "eje": "lengua_castellana_disciplinar",
+      "enunciado": "En el enunciado 'Aunque el informe presentaba datos sólidos, la conclusión omitió las variables socioeconómicas del sector', ¿qué relación lógico-discursiva establece el conector 'Aunque'?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
       "opciones_detalle": {
-        "A": "A. Aplica una regla gramatical o de lectura literal sin atender al propósito comunicativo ni al contexto del texto.",
-        "B": "B. Comprobar que el aspirante cumple los requisitos exigidos para el empleo según la OPEC y el Acuerdo.",
-        "C": "C. Selecciona una idea secundaria o un detalle aislado como si resumiera la tesis o intención central.",
-        "D": "D. Confunde el nivel literal del enunciado con su valor inferencial, pragmático o argumentativo."
-      }
+        "A": "A. Una relación de causa-efecto directa e inevitable.",
+        "B": "B. Una concesión que reconoce un aspecto favorable pero introduce una objeción.",
+        "C": "C. Una enumeración cronológica de pasos de laboratorio.",
+        "D": "D. Una repetición literal de la misma idea sin matiz."
+      },
+      "respuesta_correcta": "B",
+      "explicacion": "El nexo concesivo 'aunque' admite la solidez de los datos, pero señala una limitación relevante en la conclusión.",
+      "numero": 10,
+      "area": "Lengua Castellana"
     }
   ]
 }

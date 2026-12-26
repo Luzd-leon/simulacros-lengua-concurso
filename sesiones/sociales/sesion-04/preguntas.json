@@ -1,17 +1,35 @@
 {
   "sesion": "sesion-04",
-  "titulo": "Sesión 04 · Ciencias Sociales (Edwarm)",
+  "titulo": "Sesión 04 · Ciencias Sociales",
   "area": "Ciencias Sociales",
   "participante": "Edwarm (p2)",
   "total_preguntas": 10,
   "preguntas": [
     {
+      "id": "CS-DIS-06-SESION-04",
+      "eje": "ciencias_sociales_disciplinar",
+      "enunciado": "En una actividad de competencias ciudadanas, dos grupos de estudiantes defienden posturas opuestas sobre un proyecto ambiental escolar. ¿Qué práctica fortalece la cultura democrática?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Argumentar con evidencias, escuchar al otro sin descalificarlo y buscar acuerdos basados en el bien común.",
+        "B": "B. Imponer la postura por gritos o burlas hacia quien piensa distinto.",
+        "C": "C. Suspender el diálogo apenas surja una diferencia de opinión.",
+        "D": "D. Exigir que todos piensen idéntico antes de iniciar la discusión."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "La deliberación democrática se basa en el respeto, la argumentación y la búsqueda de soluciones colectivas.",
       "numero": 1,
-      "id": "PS-BLAN-04-09",
+      "area": "Ciencias Sociales"
+    },
+    {
+      "id": "CS-PSI-01-SESION-04",
       "eje": "psicotecnica_blandas",
-      "area": "Ciencias Sociales",
-      "participante_sugerido": "p2",
-      "enunciado": "[SESION-04 · Caso 9] Durante una reunión de área se presenta un desacuerdo sobre el cronograma de actividades institucionales. ¿Qué actitud evidencia liderazgo pedagógico y trabajo colaborativo? (Caso de juicio situacional: identifica la actuación más ajustada a la norma, al debido proceso y a los derechos del estudiante).",
+      "enunciado": "Durante una jornada escolar, surge una discusión acalorada entre dos estudiantes por un malentendido en un juego. ¿Cuál es la actuación más adecuada del docente?",
       "opciones": [
         "A",
         "B",
@@ -19,62 +37,20 @@
         "D"
       ],
       "opciones_detalle": {
-        "A": "A. Asume una postura descriptiva superficial sin contrastar actores, derechos ni contextos territoriales.",
-        "B": "B. Escucha las posturas del equipo, busca puntos comunes y orienta la decisión hacia el bien común.",
-        "C": "C. Aplica una regla de forma rígida o permisiva sin evaluar el impacto en la convivencia y los derechos.",
-        "D": "D. Desconoce la relación entre la normativa, la participación ciudadana y las decisiones en el aula o territorio."
+        "A": "A. Intervenir con serenidad para separar el conflicto, escuchar las versiones por separado y promover el diálogo reparador y el debido proceso.",
+        "B": "B. Gritar para imponer silencio y aplicar un castigo sin escuchar a las partes.",
+        "C": "C. Ignorar el conflicto esperando que se resuelva solo aunque escale.",
+        "D": "D. Tomar partido de inmediato por el estudiante más conocido."
       },
-      "respuesta_correcta": "B"
-    },
-    {
+      "respuesta_correcta": "A",
+      "explicacion": "Privilegia la regulación pacífica, la escucha, el debido proceso y la convivencia escolar.",
       "numero": 2,
-      "id": "AN-NUM-04-07",
-      "eje": "aptitud_numerica",
-      "area": "Ciencias Sociales",
-      "participante_sugerido": "p2",
-      "enunciado": "[SESION-04 · Caso 7] Si el presupuesto de un proyecto comunitario se distribuye en 40% para formación, 35% para materiales y el resto para seguimiento, ¿qué porcentaje corresponde a seguimiento?",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "opciones_detalle": {
-        "A": "A. Calcula el complemento respecto al 100%: 100% - (40% + 35%) = 25%.",
-        "B": "B. Desconoce la relación entre la normativa, la participación ciudadana y las decisiones en el aula o territorio.",
-        "C": "C. Reduce el problema a un dato aislado o una medida extrema sin analizar causas estructurales ni el debido proceso.",
-        "D": "D. Asume una postura descriptiva superficial sin contrastar actores, derechos ni contextos territoriales."
-      },
-      "respuesta_correcta": "A"
+      "area": "Ciencias Sociales"
     },
     {
-      "numero": 3,
-      "id": "CL-LECT-04-06",
-      "eje": "comprension_lectora",
-      "area": "Ciencias Sociales",
-      "participante_sugerido": "p2",
-      "enunciado": "[SESION-04 · Caso 6] En un ensayo sobre desarrollo sostenible, el autor contrasta el crecimiento económico inmediato con la preservación de los ecosistemas estratégicos. ¿Cuál es la postura crítica del autor?",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "opciones_detalle": {
-        "A": "A. Aplica una regla de forma rígida o permisiva sin evaluar el impacto en la convivencia y los derechos.",
-        "B": "B. Desconoce la relación entre la normativa, la participación ciudadana y las decisiones en el aula o territorio.",
-        "C": "C. Cuestiona el crecimiento desconectado de los límites ambientales y de la equidad intergeneracional.",
-        "D": "D. Reduce el problema a un dato aislado o una medida extrema sin analizar causas estructurales ni el debido proceso."
-      },
-      "respuesta_correcta": "C"
-    },
-    {
-      "numero": 4,
-      "id": "PN-NORM-04-08",
+      "id": "CS-PED-03-SESION-04",
       "eje": "pedagogia_normativa",
-      "area": "Ciencias Sociales",
-      "participante_sugerido": "p2",
-      "enunciado": "[SESION-04 · Caso 8] En la planeación de aula, el docente adapta las actividades y criterios de evaluación para garantizar la participación de todos los estudiantes según sus ritmos y necesidades. ¿Con qué enfoque se alinea esta práctica? (Caso de juicio situacional: identifica la actuación más ajustada a la norma, al debido proceso y a los derechos del estudiante).",
+      "enunciado": "Para garantizar la participación de un estudiante con discapacidad visual en una actividad de cartografía social, ¿qué acción es más acertada según el Decreto 1421 de 2017?",
       "opciones": [
         "A",
         "B",
@@ -82,20 +58,62 @@
         "D"
       ],
       "opciones_detalle": {
-        "A": "A. Reduce el problema a un dato aislado o una medida extrema sin analizar causas estructurales ni el debido proceso.",
-        "B": "B. Asume una postura descriptiva superficial sin contrastar actores, derechos ni contextos territoriales.",
-        "C": "C. Aplica una regla de forma rígida o permisiva sin evaluar el impacto en la convivencia y los derechos.",
-        "D": "D. Responde a los principios de inclusión educativa, equidad y diseño universal para el aprendizaje."
+        "A": "A. Implementar ajustes razonables como mapas táctiles/relieve, descripciones verbales claras y trabajo colaborativo.",
+        "B": "B. Darle una calificación baja por no poder leer un mapa visual pequeño.",
+        "C": "C. Sacarlo de la clase mientras los demás hacen la actividad.",
+        "D": "D. Exigirle realizar la tarea sin ningún apoyo."
       },
-      "respuesta_correcta": "D"
+      "respuesta_correcta": "A",
+      "explicacion": "El enfoque inclusivo y el PIAR buscan eliminar barreras mediante ajustes razonables pertinentes.",
+      "numero": 3,
+      "area": "Ciencias Sociales"
     },
     {
+      "id": "CS-DIS-03-SESION-04",
+      "eje": "ciencias_sociales_disciplinar",
+      "enunciado": "Según la Constitución Política de Colombia, ¿cuál es el sentido central de mecanismos como el cabildo abierto o la consulta popular en la democracia participativa?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Ampliar la incidencia directa de la ciudadanía en asuntos públicos de interés local o nacional más allá del voto periódico.",
+        "B": "B. Reemplazar el Estado de derecho por decisiones arbitrarias sin control legal.",
+        "C": "C. Limitar la participación exclusivamente a funcionarios del nivel central.",
+        "D": "D. Anular los derechos fundamentales de las minorías."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "La democracia participativa promueve la deliberación pública, el control social y la intervención ciudadana en decisiones colectivas.",
+      "numero": 4,
+      "area": "Ciencias Sociales"
+    },
+    {
+      "id": "CS-NUM-01-SESION-04",
+      "eje": "aptitud_numerica",
+      "enunciado": "De 200 votantes consultados en un simulacro electoral escolar, el 45% apoyó la propuesta 1, el 30% la propuesta 2 y el resto votó en blanco. ¿Cuántos votos en blanco hubo?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. 50 votos en blanco (25% de 200).",
+        "B": "B. 90 votos en blanco (45% de 200).",
+        "C": "C. 60 votos en blanco (30% de 200).",
+        "D": "D. 150 votos en blanco."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "El voto en blanco corresponde al 100% - (45% + 30%) = 25%. El 25% de 200 es 50.",
       "numero": 5,
-      "id": "CS-TERR-04-10",
+      "area": "Ciencias Sociales"
+    },
+    {
+      "id": "CS-DIS-01-SESION-04",
       "eje": "ciencias_sociales_disciplinar",
-      "area": "Ciencias Sociales",
-      "participante_sugerido": "p2",
-      "enunciado": "[SESION-04 · Caso 10] Cuando una comunidad rural enfrenta desplazamiento por conflictos armados o proyectos extractivos, ¿qué dimensión debe priorizarse para analizar el impacto en el tejido social?",
+      "enunciado": "Al estudiar un proceso de colonización y cambio en el uso del suelo en una región colombiana, ¿qué análisis integra mejor la perspectiva de las Ciencias Sociales?",
       "opciones": [
         "A",
         "B",
@@ -103,20 +121,20 @@
         "D"
       ],
       "opciones_detalle": {
-        "A": "A. Aplica una regla de forma rígida o permisiva sin evaluar el impacto en la convivencia y los derechos.",
-        "B": "B. Desconoce la relación entre la normativa, la participación ciudadana y las decisiones en el aula o territorio.",
-        "C": "C. Examina la ruptura de redes comunitarias, el arraigo cultural y las condiciones de restitución de derechos.",
-        "D": "D. Reduce el problema a un dato aislado o una medida extrema sin analizar causas estructurales ni el debido proceso."
+        "A": "A. Examinar la interacción entre dinámicas económicas, tenencia de la tierra, actores sociales y transformaciones ambientales.",
+        "B": "B. Listar únicamente nombres de gobernantes sin relacionarlos con el territorio.",
+        "C": "C. Asumir que los cambios territoriales ocurren al azar sin relación con políticas o economía.",
+        "D": "D. Ignorar los impactos en las comunidades locales."
       },
-      "respuesta_correcta": "C"
-    },
-    {
+      "respuesta_correcta": "A",
+      "explicacion": "Las Ciencias Sociales abordan los fenómenos territoriales mediante la multicausalidad histórica, económica, ambiental y social.",
       "numero": 6,
-      "id": "CS-GEO-04-02",
+      "area": "Ciencias Sociales"
+    },
+    {
+      "id": "CS-DIS-05-SESION-04",
       "eje": "ciencias_sociales_disciplinar",
-      "area": "Ciencias Sociales",
-      "participante_sugerido": "p2",
-      "enunciado": "[SESION-04 · Caso 2] Al analizar una cuenca hidrográfica compartida por varios municipios, se observa deforestación en la parte alta y mayor riesgo de inundación en la parte baja. ¿Cuál es el enfoque geográfico más pertinente?",
+      "enunciado": "Al analizar las relaciones entre globalización económica y economías regionales, ¿qué tensión suele presentarse en territorios rurales?",
       "opciones": [
         "A",
         "B",
@@ -124,20 +142,20 @@
         "D"
       ],
       "opciones_detalle": {
-        "A": "A. Aplica una regla de forma rígida o permisiva sin evaluar el impacto en la convivencia y los derechos.",
-        "B": "B. Integra la dinámica físico-espacial con las decisiones humanas y la gestión del riesgo.",
-        "C": "C. Desconoce la relación entre la normativa, la participación ciudadana y las decisiones en el aula o territorio.",
-        "D": "D. Reduce el problema a un dato aislado o una medida extrema sin analizar causas estructurales ni el debido proceso."
+        "A": "A. Oportunidades de integración a mercados frente a riesgos de desplazamiento de cultivos locales o dependencia de precios externos.",
+        "B": "B. Ausencia total de vínculos entre comercio internacional y producción local.",
+        "C": "C. Homogeneidad absoluta de ingresos en todas las regiones del país.",
+        "D": "D. Desaparición de cualquier vínculo entre economía y política."
       },
-      "respuesta_correcta": "B"
-    },
-    {
+      "respuesta_correcta": "A",
+      "explicacion": "Los procesos de integración económica generan efectos desiguales según la capacidad productiva y las condiciones institucionales de cada territorio.",
       "numero": 7,
-      "id": "CS-HIST-04-01",
-      "eje": "ciencias_sociales_disciplinar",
-      "area": "Ciencias Sociales",
-      "participante_sugerido": "p2",
-      "enunciado": "[SESION-04 · Caso 1] Un proceso histórico regional evidencia tensiones entre el modelo agrario tradicional y la expansión urbana sin planeación territorial. ¿Qué análisis histórico permite comprender mejor este fenómeno?",
+      "area": "Ciencias Sociales"
+    },
+    {
+      "id": "CS-PED-01-SESION-04",
+      "eje": "pedagogia_normativa",
+      "enunciado": "¿Cuál de las siguientes normas colombianas regula de manera directa el Sistema Nacional de Convivencia Escolar y la ruta de atención integral?",
       "opciones": [
         "A",
         "B",
@@ -145,20 +163,20 @@
         "D"
       ],
       "opciones_detalle": {
-        "A": "A. Asume una postura descriptiva superficial sin contrastar actores, derechos ni contextos territoriales.",
-        "B": "B. Aplica una regla de forma rígida o permisiva sin evaluar el impacto en la convivencia y los derechos.",
-        "C": "C. Relaciona estructuras económicas de larga duración con transformaciones territoriales y sociales.",
-        "D": "D. Desconoce la relación entre la normativa, la participación ciudadana y las decisiones en el aula o territorio."
+        "A": "A. Ley 1620 de 2013 y Decreto 1965 de 2013.",
+        "B": "B. Código Nacional de Tránsito únicamente.",
+        "C": "C. Norma técnica de contabilidad bancaria.",
+        "D": "D. Reglamento interno de aduanas."
       },
-      "respuesta_correcta": "C"
-    },
-    {
+      "respuesta_correcta": "A",
+      "explicacion": "La Ley 1620 de 2013 y el Decreto 1965 de 2013 establecen el marco de convivencia escolar, prevención y rutas de atención.",
       "numero": 8,
-      "id": "CS-CONST-04-03",
-      "eje": "ciencias_sociales_disciplinar",
-      "area": "Ciencias Sociales",
-      "participante_sugerido": "p2",
-      "enunciado": "[SESION-04 · Caso 3] En un cabildo abierto local, la ciudadanía solicita rendición de cuentas sobre la inversión de recursos públicos en infraestructura escolar. ¿Qué principio constitucional se activa principalmente?",
+      "area": "Ciencias Sociales"
+    },
+    {
+      "id": "CS-PED-02-SESION-04",
+      "eje": "pedagogia_normativa",
+      "enunciado": "En un colegio, el consejo académico y el consejo directivo revisan criterios de promoción y evaluación escolar. ¿Con qué norma se relaciona principalmente este tema?",
       "opciones": [
         "A",
         "B",
@@ -166,41 +184,20 @@
         "D"
       ],
       "opciones_detalle": {
-        "A": "A. Vincula la participación ciudadana y el control social con la transparencia en la gestión pública.",
-        "B": "B. Desconoce la relación entre la normativa, la participación ciudadana y las decisiones en el aula o territorio.",
-        "C": "C. Reduce el problema a un dato aislado o una medida extrema sin analizar causas estructurales ni el debido proceso.",
-        "D": "D. Asume una postura descriptiva superficial sin contrastar actores, derechos ni contextos territoriales."
+        "A": "A. Decreto 1290 de 2009 (evaluación del aprendizaje y promoción de estudiantes).",
+        "B": "B. Ley de tránsito terrestre.",
+        "C": "C. Estatuto tributario nacional.",
+        "D": "D. Ley de propiedad horizontal."
       },
-      "respuesta_correcta": "A"
-    },
-    {
+      "respuesta_correcta": "A",
+      "explicacion": "El Decreto 1290 de 2009 reglamenta la evaluación del aprendizaje y promoción en educación básica y media.",
       "numero": 9,
-      "id": "CS-DID-04-05",
-      "eje": "ciencias_sociales_disciplinar",
-      "area": "Ciencias Sociales",
-      "participante_sugerido": "p2",
-      "enunciado": "[SESION-04 · Caso 5] Un docente de Ciencias Sociales busca que los estudiantes de básica secundaria comprendan las causas múltiples de un conflicto social en vez de memorizar fechas aisladas. ¿Qué estrategia didáctica es más coherente?",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "opciones_detalle": {
-        "A": "A. Asume una postura descriptiva superficial sin contrastar actores, derechos ni contextos territoriales.",
-        "B": "B. Favorece el análisis multicausal y la argumentación basada en fuentes históricas y sociales.",
-        "C": "C. Aplica una regla de forma rígida o permisiva sin evaluar el impacto en la convivencia y los derechos.",
-        "D": "D. Desconoce la relación entre la normativa, la participación ciudadana y las decisiones en el aula o territorio."
-      },
-      "respuesta_correcta": "B"
+      "area": "Ciencias Sociales"
     },
     {
-      "numero": 10,
-      "id": "CS-CIUD-04-04",
-      "eje": "ciencias_sociales_disciplinar",
-      "area": "Ciencias Sociales",
-      "participante_sugerido": "p2",
-      "enunciado": "[SESION-04 · Caso 4] Ante un conflicto en una institución educativa por el uso de espacios comunes entre distintos grupos estudiantiles, ¿qué enfoque de competencias ciudadanas favorece una solución democrática?",
+      "id": "CS-LEC-02-SESION-04",
+      "eje": "comprension_lectora",
+      "enunciado": "En un artículo sobre participación juvenil, el autor afirma: 'No basta con crear consejos estudiantiles si sus propuestas no son escuchadas ni tramitadas'. ¿Cuál es la idea central?",
       "opciones": [
         "A",
         "B",
@@ -208,12 +205,15 @@
         "D"
       ],
       "opciones_detalle": {
-        "A": "A. Reduce el problema a un dato aislado o una medida extrema sin analizar causas estructurales ni el debido proceso.",
-        "B": "B. Asume una postura descriptiva superficial sin contrastar actores, derechos ni contextos territoriales.",
-        "C": "C. Aplica una regla de forma rígida o permisiva sin evaluar el impacto en la convivencia y los derechos.",
-        "D": "D. Promueve el diálogo deliberativo, la empatía y la construcción de acuerdos normativos."
+        "A": "A. La participación real exige incidencia efectiva y respuesta institucional, no solo instancias formales.",
+        "B": "B. Los consejos estudiantiles deben eliminarse por ley.",
+        "C": "C. Los jóvenes no tienen interés en los asuntos escolares.",
+        "D": "D. Las propuestas estudiantiles siempre deben aprobarse sin análisis."
       },
-      "respuesta_correcta": "D"
+      "respuesta_correcta": "A",
+      "explicacion": "Señala que la existencia formal de un mecanismo no garantiza participación efectiva si carece de incidencia.",
+      "numero": 10,
+      "area": "Ciencias Sociales"
     }
   ]
 }

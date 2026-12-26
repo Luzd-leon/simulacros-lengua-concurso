@@ -1,0 +1,219 @@
+{
+  "sesion": "sesion-10",
+  "titulo": "Sesión 10 · Ciencias Sociales",
+  "area": "Ciencias Sociales",
+  "participante": "Edwarm (p2)",
+  "total_preguntas": 10,
+  "preguntas": [
+    {
+      "id": "CS-DIS-04-SESION-10",
+      "eje": "ciencias_sociales_disciplinar",
+      "enunciado": "Un docente de Ciencias Sociales quiere que los estudiantes analicen fuentes primarias y secundarias sobre un conflicto social del siglo XX. ¿Qué criterio metodológico es fundamental?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Contrastar autoría, fecha, intencionalidad y contexto de cada fuente antes de extraer conclusiones.",
+        "B": "B. Tomar la primera fuente encontrada en internet como verdad absoluta sin verificar su origen.",
+        "C": "C. Evitar cualquier contraste entre testimonios distintos.",
+        "D": "D. Reducir el estudio histórico a copiar definiciones de enciclopedia."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "La crítica de fuentes permite identificar sesgos, puntos de vista y alcances de cada testimonio histórico.",
+      "numero": 1,
+      "area": "Ciencias Sociales"
+    },
+    {
+      "id": "CS-PED-01-SESION-10",
+      "eje": "pedagogia_normativa",
+      "enunciado": "¿Cuál de las siguientes normas colombianas regula de manera directa el Sistema Nacional de Convivencia Escolar y la ruta de atención integral?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Ley 1620 de 2013 y Decreto 1965 de 2013.",
+        "B": "B. Código Nacional de Tránsito únicamente.",
+        "C": "C. Norma técnica de contabilidad bancaria.",
+        "D": "D. Reglamento interno de aduanas."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "La Ley 1620 de 2013 y el Decreto 1965 de 2013 establecen el marco de convivencia escolar, prevención y rutas de atención.",
+      "numero": 2,
+      "area": "Ciencias Sociales"
+    },
+    {
+      "id": "CS-DIS-01-SESION-10",
+      "eje": "ciencias_sociales_disciplinar",
+      "enunciado": "Al estudiar un proceso de colonización y cambio en el uso del suelo en una región colombiana, ¿qué análisis integra mejor la perspectiva de las Ciencias Sociales?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Examinar la interacción entre dinámicas económicas, tenencia de la tierra, actores sociales y transformaciones ambientales.",
+        "B": "B. Listar únicamente nombres de gobernantes sin relacionarlos con el territorio.",
+        "C": "C. Asumir que los cambios territoriales ocurren al azar sin relación con políticas o economía.",
+        "D": "D. Ignorar los impactos en las comunidades locales."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "Las Ciencias Sociales abordan los fenómenos territoriales mediante la multicausalidad histórica, económica, ambiental y social.",
+      "numero": 3,
+      "area": "Ciencias Sociales"
+    },
+    {
+      "id": "CS-PED-03-SESION-10",
+      "eje": "pedagogia_normativa",
+      "enunciado": "Para garantizar la participación de un estudiante con discapacidad visual en una actividad de cartografía social, ¿qué acción es más acertada según el Decreto 1421 de 2017?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Implementar ajustes razonables como mapas táctiles/relieve, descripciones verbales claras y trabajo colaborativo.",
+        "B": "B. Darle una calificación baja por no poder leer un mapa visual pequeño.",
+        "C": "C. Sacarlo de la clase mientras los demás hacen la actividad.",
+        "D": "D. Exigirle realizar la tarea sin ningún apoyo."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "El enfoque inclusivo y el PIAR buscan eliminar barreras mediante ajustes razonables pertinentes.",
+      "numero": 4,
+      "area": "Ciencias Sociales"
+    },
+    {
+      "id": "CS-NUM-01-SESION-10",
+      "eje": "aptitud_numerica",
+      "enunciado": "De 200 votantes consultados en un simulacro electoral escolar, el 45% apoyó la propuesta 1, el 30% la propuesta 2 y el resto votó en blanco. ¿Cuántos votos en blanco hubo?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. 50 votos en blanco (25% de 200).",
+        "B": "B. 90 votos en blanco (45% de 200).",
+        "C": "C. 60 votos en blanco (30% de 200).",
+        "D": "D. 150 votos en blanco."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "El voto en blanco corresponde al 100% - (45% + 30%) = 25%. El 25% de 200 es 50.",
+      "numero": 5,
+      "area": "Ciencias Sociales"
+    },
+    {
+      "id": "CS-DIS-07-SESION-10",
+      "eje": "ciencias_sociales_disciplinar",
+      "enunciado": "Al estudiar los procesos de urbanización acelerada en América Latina durante el siglo XX, ¿qué factor explica en buena medida el crecimiento de barrios periféricos?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. La migración del campo a la ciudad vinculada a cambios agrarios, búsqueda de empleo y acceso desigual a vivienda formal.",
+        "B": "B. La ausencia total de población en las ciudades hasta el siglo XXI.",
+        "C": "C. Una ley que prohibía vivir en zonas rurales.",
+        "D": "D. El descenso constante de la población urbana."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "La urbanización latinoamericana estuvo marcada por flujos migratorios internos y retos de planeación urbana e inclusión.",
+      "numero": 6,
+      "area": "Ciencias Sociales"
+    },
+    {
+      "id": "CS-NUM-02-SESION-10",
+      "eje": "aptitud_numerica",
+      "enunciado": "Un mapa está a escala donde 2 cm representan 15 km reales. ¿Cuántos kilómetros reales representan 6 cm en el mapa?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. 45 km (6 cm es el triple de 2 cm; 3 × 15 km = 45 km).",
+        "B": "B. 30 km.",
+        "C": "C. 90 km.",
+        "D": "D. 15 km."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "Existe proporcionalidad directa: si la distancia en el mapa se multiplica por 3, la distancia real también se multiplica por 3.",
+      "numero": 7,
+      "area": "Ciencias Sociales"
+    },
+    {
+      "id": "CS-PED-02-SESION-10",
+      "eje": "pedagogia_normativa",
+      "enunciado": "En un colegio, el consejo académico y el consejo directivo revisan criterios de promoción y evaluación escolar. ¿Con qué norma se relaciona principalmente este tema?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Decreto 1290 de 2009 (evaluación del aprendizaje y promoción de estudiantes).",
+        "B": "B. Ley de tránsito terrestre.",
+        "C": "C. Estatuto tributario nacional.",
+        "D": "D. Ley de propiedad horizontal."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "El Decreto 1290 de 2009 reglamenta la evaluación del aprendizaje y promoción en educación básica y media.",
+      "numero": 8,
+      "area": "Ciencias Sociales"
+    },
+    {
+      "id": "CS-DIS-06-SESION-10",
+      "eje": "ciencias_sociales_disciplinar",
+      "enunciado": "En una actividad de competencias ciudadanas, dos grupos de estudiantes defienden posturas opuestas sobre un proyecto ambiental escolar. ¿Qué práctica fortalece la cultura democrática?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Argumentar con evidencias, escuchar al otro sin descalificarlo y buscar acuerdos basados en el bien común.",
+        "B": "B. Imponer la postura por gritos o burlas hacia quien piensa distinto.",
+        "C": "C. Suspender el diálogo apenas surja una diferencia de opinión.",
+        "D": "D. Exigir que todos piensen idéntico antes de iniciar la discusión."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "La deliberación democrática se basa en el respeto, la argumentación y la búsqueda de soluciones colectivas.",
+      "numero": 9,
+      "area": "Ciencias Sociales"
+    },
+    {
+      "id": "CS-LEC-01-SESION-10",
+      "eje": "comprension_lectora",
+      "enunciado": "Lee el texto: 'Un municipio aumentó su cobertura de acueducto del 70% al 88% en cinco años, pero la continuidad del servicio sigue siendo intermitente en las veredas más altas'. ¿Qué se infiere correctamente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Ampliar la cobertura no resuelve por sí sola las brechas de calidad o continuidad en zonas de difícil acceso.",
+        "B": "B. El servicio de agua es continuo las 24 horas en todas las veredas del municipio.",
+        "C": "C. La cobertura disminuyó durante los cinco años mencionados.",
+        "D": "D. Las veredas altas no forman parte del municipio."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "El texto muestra un avance en cobertura cuantitativa junto con una limitación persistente en la continuidad del servicio.",
+      "numero": 10,
+      "area": "Ciencias Sociales"
+    }
+  ]
+}

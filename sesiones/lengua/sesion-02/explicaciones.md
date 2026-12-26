@@ -1,63 +1,51 @@
-# Explicaciones y Retroalimentación - Sesión 02 (Día 2) - Sintaxis, Cohesión Textual y Convivencia Escolar
+# Explicaciones — SESION-02 (Lengua Castellana · LuzD-León (p1))
 
-Usa esta guía cada vez que tú o el segundo participante fallen una pregunta o tengan duda en la justificación.
+## 1. LC-DIS-03-SESION-02
+- **Eje:** lengua_castellana_disciplinar
+- **Respuesta correcta:** A
+- **Por qué es la A:** La pluralidad de voces y formas textuales en la narrativa moderna articula tensiones, memorias y puntos de vista que enriquecen el sentido del relato.
 
-## 1. LC-04 — Respuesta correcta: **B**
-- **Eje:** `lengua_castellana_disciplinar`
-- **Enunciado:** ¿En qué caso el uso de la coma cambia el sentido proposicional de la oración?
-- **Por qué es la B:** La coma explicativa vs. restrictiva delimita si se refiere a todo el grupo o a un subconjunto.
-- **Si te equivocaste:** revisa el concepto clave arriba y anota en tu bitácora qué distractor te confundió.
+## 2. LC-LEC-01-SESION-02
+- **Eje:** comprension_lectora
+- **Respuesta correcta:** A
+- **Por qué es la A:** La lectura crítica exige distinguir entre correlación/asociación observada y causalidad cuando hay variables no controladas.
 
-## 2. LC-05 — Respuesta correcta: **C**
-- **Eje:** `lengua_castellana_disciplinar`
-- **Enunciado:** La cohesión léxica mediante repetición sinonímica o hiperonimia sirve principalmente para:
-- **Por qué es la C:** Mantener el hilo referencial sin caer en repeticiones mecánicas pesadas.
-- **Si te equivocaste:** revisa el concepto clave arriba y anota en tu bitácora qué distractor te confundió.
+## 3. LC-PSI-01-SESION-02
+- **Eje:** psicotecnica_blandas
+- **Respuesta correcta:** A
+- **Por qué es la A:** Combina escucha asertiva, transparencia en los criterios pedagógicos y orientación constructiva.
 
-## 3. LC-06 — Respuesta correcta: **A**
-- **Eje:** `lengua_castellana_disciplinar`
-- **Enunciado:** En un texto expositivo, la progresión temática de tema constante se caracteriza porque:
-- **Por qué es la A:** Un mismo tema base reaparece y recibe distintos remas o informaciones nuevas.
-- **Si te equivocaste:** revisa el concepto clave arriba y anota en tu bitácora qué distractor te confundió.
+## 4. LC-DIS-06-SESION-02
+- **Eje:** lengua_castellana_disciplinar
+- **Respuesta correcta:** A
+- **Por qué es la A:** La adecuación del lenguaje depende del contexto y del género discursivo; usar códigos rápidos en mensajería no anula la capacidad de variar de registro.
 
-## 4. PED-04 — Respuesta correcta: **D**
-- **Eje:** `pedagogia_didactica_y_casos`
-- **Enunciado:** Un estudiante de 7.º bloquea su escritura cuando le piden 'redactar tres páginas de una vez'. ¿Qué estrategia pedagógica resulta más pertinente?
-- **Por qué es la D:** Andamiaje por etapas: lluvia de ideas, esquema breve, borradores cortos y revisión guiada.
-- **Si te equivocaste:** revisa el concepto clave arriba y anota en tu bitácora qué distractor te confundió.
+## 5. LC-PED-02-SESION-02
+- **Eje:** pedagogia_normativa
+- **Respuesta correcta:** A
+- **Por qué es la A:** La evaluación formativa orienta al estudiante sobre qué logró, qué debe ajustar y cómo mejorar antes del cierre.
 
-## 5. PED-05 — Respuesta correcta: **B**
-- **Eje:** `pedagogia_didactica_y_casos`
-- **Enunciado:** Si un estudiante con dificultades de atención necesita consignas claras y fragmentadas, el docente debe:
-- **Por qué es la B:** Entregar instrucciones breves, secuenciadas y verificables, acompañando el inicio de la tarea.
-- **Si te equivocaste:** revisa el concepto clave arriba y anota en tu bitácora qué distractor te confundió.
+## 6. LC-DIS-05-SESION-02
+- **Eje:** lengua_castellana_disciplinar
+- **Respuesta correcta:** B
+- **Por qué es la B:** La revisión guiada sobre el propio borrador ayuda a comprender que los signos de puntuación organizan las ideas y facilitan la lectura.
 
-## 6. PED-06 — Respuesta correcta: **A**
-- **Eje:** `pedagogia_didactica_y_casos`
-- **Enunciado:** Frente a un desacuerdo verbal entre dos compañeros durante un debate en clase, el enfoque pedagógico más formativo es:
-- **Por qué es la A:** Detener la descalificación, reconducir hacia argumentos basados en evidencias y promover escucha activa.
-- **Si te equivocaste:** revisa el concepto clave arriba y anota en tu bitácora qué distractor te confundió.
+## 7. LC-PED-01-SESION-02
+- **Eje:** pedagogia_normativa
+- **Respuesta correcta:** A
+- **Por qué es la A:** Los ajustes razonables garantizan el acceso y la participación efectiva respetando el derecho a la educación inclusiva.
 
-## 7. NOR-02B — Respuesta correcta: **C**
-- **Eje:** `normatividad_educativa_y_proceso`
-- **Enunciado:** El Manual de Funciones, Requisitos y Competencias para Directivos Docentes y Docentes del sector oficial fue adoptado mediante:
-- **Por qué es la C:** La Resolución MEN No. 003842 de 2022 (con sus actos modificatorios y disposiciones vigentes).
-- **Si te equivocaste:** revisa el concepto clave arriba y anota en tu bitácora qué distractor te confundió.
+## 8. LC-DIS-08-SESION-02
+- **Eje:** lengua_castellana_disciplinar
+- **Respuesta correcta:** A
+- **Por qué es la A:** Encabeza la oración de relativo vinculada al antecedente 'los resultados' dentro de la estructura sintáctica.
 
-## 8. NOR-03 — Respuesta correcta: **B**
-- **Eje:** `normatividad_educativa_y_proceso`
-- **Enunciado:** La Ley General de Educación en Colombia corresponde a:
-- **Por qué es la B:** La Ley 115 de 1994 establece las normas generales del servicio público educativo.
-- **Si te equivocaste:** revisa el concepto clave arriba y anota en tu bitácora qué distractor te confundió.
+## 9. LC-DIS-02-SESION-02
+- **Eje:** lengua_castellana_disciplinar
+- **Respuesta correcta:** B
+- **Por qué es la B:** Bajo la forma de pregunta retórica/indirecta, el hablante busca movilizar una acción colectiva y deliberativa frente a las normas escolares.
 
-## 9. CB-03 — Respuesta correcta: **D**
-- **Eje:** `competencias_basicas_y_lectura_critica`
-- **Enunciado:** Cuando un autor reconoce un contraargumento y luego muestra sus límites, su estrategia retórica busca:
-- **Por qué es la D:** Fortalecer la credibilidad y solidez del razonamiento al anticipar objeciones.
-- **Si te equivocaste:** revisa el concepto clave arriba y anota en tu bitácora qué distractor te confundió.
-
-## 10. CB-04 — Respuesta correcta: **A**
-- **Eje:** `competencias_basicas_y_lectura_critica`
-- **Enunciado:** Si un curso de 30 estudiantes reduce de 12 a 6 los que tienen dificultades de lectura literal, ¿qué porcentaje de estudiantes superó esa dificultad en el grupo?
-- **Por qué es la A:** Pasaron de 12 a 6 (6 estudiantes menos), lo que equivale al 20% del total de 30 estudiantes.
-- **Si te equivocaste:** revisa el concepto clave arriba y anota en tu bitácora qué distractor te confundió.
+## 10. LC-LEC-02-SESION-02
+- **Eje:** comprension_lectora
+- **Respuesta correcta:** A
+- **Por qué es la A:** El argumento supone que las prácticas evaluativas orientan el énfasis pedagógico y las oportunidades de escritura de los estudiantes.
