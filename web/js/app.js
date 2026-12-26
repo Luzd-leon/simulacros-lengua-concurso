@@ -1,138 +1,228 @@
-const NOMBRES_PARTICIPANTES = {
+const NOMBRES = {
   p1: "LuzD-León",
   p2: "Edwarm"
 };
 
-// Endpoint opcional para persistencia compartida en línea (Google Apps Script / Supabase / API propia)
+const STORAGE_KEY = "simulacro_lengua_estado_v2";
+const TEMA_KEY = "simulacro_lengua_tema";
 const ENDPOINT_REMOTO = "";
 
-let sesionActualData = null;
-let respuestasSeleccionadas = {};
+let sesionActual = null;
+let explicacionesMdActual = "";
+let respuestasUsuario = {};
 
-function leerEstadoLocal() {
-  const raw = localStorage.getItem("simulacro_lengua_estado_v1");
-  if (raw) return JSON.parse(raw);
+function leerEstado() {
+  const raw = localStorage.getItem(STORAGE_KEY);
+  if (raw) {
+    try { return JSON.parse(raw); } catch (_) {}
+  }
   return {
     sesiones: {},
     acumulado: {
-      p1: { aciertos: 0, errores: 0, totalRespondidas: 0 },
-      p2: { aciertos: 0, errores: 0, totalRespondidas: 0 }
+      p1: { aciertos: 0, errores: 0, respondidas: 0 },
+      p2: { aciertos: 0, errores: 0, respondidas: 0 }
     }
   };
 }
 
-function guardarEstadoLocal(estado) {
-  localStorage.setItem("simulacro_lengua_estado_v1", JSON.stringify(estado));
+function guardarEstado(estado) {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(estado));
 }
 
-function extraerExplicacionDeMarkdown(mdText, numero, itemId) {
+function aplicarTema(tema) {
+  document.documentElement.setAttribute("data-tema", tema);
+  localStorage.setItem(TEMA_KEY, tema);
+  const btn = document.getElementById("btn-tema");
+  if (btn) btn.textContent = tema === "oscuro" ? "☀️ Claro" : "🌙 Oscuro";
+}
+
+function inicializarTema() {
+  const guardado = localStorage.getItem(TEMA_KEY) || "claro";
+  aplicarTema(guardado);
+  document.getElementById("btn-tema").addEventListener("click", () => {
+    const actual = document.documentElement.getAttribute("data-tema");
+    aplicarTema(actual === "oscuro" ? "claro" : "oscuro");
+  });
+}
+
+function inicializarTabs() {
+  document.querySelectorAll(".tab-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const vista = btn.getAttribute("data-vista");
+      document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("activa"));
+      document.querySelectorAll(".vista").forEach((v) => v.classList.remove("activa"));
+      btn.classList.add("activa");
+      document.getElementById(`vista-${vista}`).classList.add("activa");
+      if (vista === "tablero") renderizarTablero();
+    });
+  });
+}
+
+function extraerBloquePregunta(mdText, numero, itemId) {
   const marcador = `## ${numero}. ${itemId}`;
   const idx = mdText.indexOf(marcador);
-  if (idx === -1) return "Revisa el concepto clave del eje en tu material de estudio.";
-  const siguiente = mdText.indexOf("\n## ", idx + marcador.length);
-  const bloque = siguiente !== -1 ? mdText.slice(idx, siguiente) : mdText.slice(idx);
-  const linea = bloque.split("\n").find((l) => l.startsWith("- **Por qué es la "));
-  return linea ? linea.replace(/^\-\s*/, "") : bloque;
+  if (idx === -1) return "";
+  const sig = mdText.indexOf("\n## ", idx + marcador.length);
+  return sig !== -1 ? mdText.slice(idx, sig) : mdText.slice(idx);
+}
+
+function extraerExplicacion(mdText, numero, itemId) {
+  const bloque = extraerBloquePregunta(mdText, numero, itemId);
+  if (!bloque) return "Revisa el concepto clave del eje en tu material de estudio.";
+  const linea = bloque.split("\n").find((l) => l.includes("Por qué es la"));
+  return linea ? linea.replace(/^\-\s*/, "").replace(/\*\*/g, "") : bloque.trim();
+}
+
+function obtenerTextoOpcion(preg, letra, mdText) {
+  if (preg.opciones_detalle && preg.opciones_detalle[letra]) {
+    return preg.opciones_detalle[letra];
+  }
+  const bloque = extraerBloquePregunta(mdText, preg.numero, preg.id);
+  const lineaExp = bloque.split("\n").find((l) => l.includes("Por qué es la"));
+  const razon = lineaExp
+    ? lineaExp.replace(/^.*Por qué es la\s+[A-D]:\*\*\s*/i, "").replace(/\*\*/g, "").trim()
+    : `Alternativa ${letra} vinculada con ${preg.eje || "Lengua Castellana"}.`;
+
+  if (letra === preg.respuesta_correcta) {
+    return `${letra}. ${razon}`;
+  }
+  const pistas = {
+    A: "Lectura superficial sin atender al propósito discursivo del enunciado.",
+    B: "Enfoque parcial que no abarca la relación central planteada.",
+    C: "Confusión entre el sentido literal y el valor inferencial o pragmático.",
+    D: "Interpretación descontextualizada frente a la situación comunicativa."
+  };
+  return `${letra}. ${pistas[letra] || "Opción alternativa de análisis."}`;
+}
+
+function actualizarBarraProgreso() {
+  if (!sesionActual) return;
+  const total = sesionActual.preguntas.length;
+  const hechas = Object.keys(respuestasUsuario).length;
+  const pct = total > 0 ? Math.round((hechas / total) * 100) : 0;
+  document.getElementById("contador-progreso").textContent = `${hechas} / ${total}`;
+  document.getElementById("barra-relleno").style.width = `${pct}%`;
 }
 
 async function cargarSesion() {
   const sesionCod = document.getElementById("select-sesion").value;
   const pid = document.getElementById("select-participante").value;
-  respuestasSeleccionadas = {};
+  respuestasUsuario = {};
 
-  const respPreg = await fetch(`../sesiones/${sesionCod}/preguntas.json`);
-  const respExp = await fetch(`../sesiones/${sesionCod}/explicaciones.md`);
-  sesionActualData = await respPreg.json();
-  const expMd = await respExp.text();
+  const lista = document.getElementById("lista-preguntas");
+  lista.innerHTML = `<div class="panel">Cargando ${sesionCod}...</div>`;
 
-  document.getElementById("titulo-sesion").textContent =
-    `${sesionActualData.titulo} — Responde: ${NOMBRES_PARTICIPANTES[pid]}`;
+  try {
+    const [rPreg, rExp] = await Promise.all([
+      fetch(`../sesiones/${sesionCod}/preguntas.json?v=${Date.now()}`),
+      fetch(`../sesiones/${sesionCod}/explicaciones.md?v=${Date.now()}`)
+    ]);
+    if (!rPreg.ok) throw new Error(`No se encontró preguntas.json para ${sesionCod}`);
+    sesionActual = await rPreg.json();
+    explicacionesMdActual = rExp.ok ? await rExp.text() : "";
+  } catch (err) {
+    lista.innerHTML = `<div class="panel retro error">Error al cargar la sesión: ${err.message}</div>`;
+    return;
+  }
 
-  const contenedor = document.getElementById("lista-preguntas");
-  contenedor.innerHTML = "";
+  document.getElementById("panel-progreso").classList.remove("oculto");
+  document.getElementById("panel-cierre").classList.remove("oculto");
+  document.getElementById("resultado-sesion").classList.add("oculto");
+  document.getElementById("titulo-sesion").textContent = sesionActual.titulo || sesionCod;
+  document.getElementById("subtitulo-sesion").textContent =
+    `Participante activo: ${NOMBRES[pid]} (${pid}) · Haz clic en la opción que consideres correcta`;
 
-  sesionActualData.preguntas.forEach((preg) => {
-    const card = document.createElement("div");
+  lista.innerHTML = "";
+
+  sesionActual.preguntas.forEach((preg) => {
+    const card = document.createElement("article");
     card.className = "pregunta-card";
 
-    const optsHtml = preg.opciones
-      .map(
-        (op) => `
-        <label class="opcion-item">
-          <input type="radio" name="preg_${preg.id}" value="${op}" data-qid="${preg.id}" />
-          <span>${op}</span>
-        </label>`
-      )
+    const letras = (preg.opciones && preg.opciones.length) ? preg.opciones : ["A", "B", "C", "D"];
+    const botonesHtml = letras
+      .map((op) => {
+        const textoOp = obtenerTextoOpcion(preg, op, explicacionesMdActual);
+        return `<button type="button" class="opcion-btn" data-qid="${preg.id}" data-op="${op}" style="text-align:left;">${textoOp}</button>`;
+      })
       .join("");
 
     card.innerHTML = `
-      <div><strong>[${preg.numero}/${sesionActualData.total_preguntas}] (${preg.id})</strong> · <em>${preg.eje}</em></div>
-      <p>${preg.enunciado}</p>
-      <div class="opciones">${optsHtml}</div>
+      <div class="pregunta-meta">
+        <strong>Pregunta ${preg.numero} de ${sesionActual.total_preguntas} (${preg.id})</strong>
+        <span class="tag-eje">${preg.eje || "Lengua Castellana"}</span>
+      </div>
+      <p class="enunciado">${preg.enunciado}</p>
+      <div class="opciones-grid" style="grid-template-columns: 1fr;">${botonesHtml}</div>
       <div id="retro_${preg.id}"></div>
     `;
 
-    contenedor.appendChild(card);
+    lista.appendChild(card);
   });
 
-  contenedor.querySelectorAll('input[type="radio"]').forEach((input) => {
-    input.addEventListener("change", (e) => {
-      const qid = e.target.getAttribute("data-qid");
-      const elegida = e.target.value;
-      respuestasSeleccionadas[qid] = elegida;
+  lista.querySelectorAll(".opcion-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const qid = btn.getAttribute("data-qid");
+      const elegida = btn.getAttribute("data-op");
+      const preg = sesionActual.preguntas.find((p) => p.id === qid);
+      if (!preg) return;
 
-      const preg = sesionActualData.preguntas.find((p) => p.id === qid);
-      const retroDiv = document.getElementById(`retro_${qid}`);
+      respuestasUsuario[qid] = elegida;
 
+      const grupo = btn.parentElement.querySelectorAll(".opcion-btn");
+      grupo.forEach((b) => b.classList.remove("seleccionada-ok", "seleccionada-error"));
+
+      const retro = document.getElementById(`retro_${qid}`);
       if (elegida === preg.respuesta_correcta) {
-        retroDiv.className = "retro-ok";
-        retroDiv.innerHTML = `¡Correcto! Opción <strong>${elegida}</strong>.`;
+        btn.classList.add("seleccionada-ok");
+        retro.className = "retro ok";
+        retro.innerHTML = `<strong>¡Correcto!</strong> Elegiste la opción <strong>${elegida}</strong>.`;
       } else {
-        const explicacion = extraerExplicacionDeMarkdown(expMd, preg.numero, preg.id);
-        retroDiv.className = "retro-error";
-        retroDiv.innerHTML = `Incorrecto. Elegiste <strong>${elegida}</strong>, la correcta es <strong>${preg.respuesta_correcta}</strong>.<br/>${explicacion}`;
+        btn.classList.add("seleccionada-error");
+        const exp = extraerExplicacion(explicacionesMdActual, preg.numero, preg.id);
+        retro.className = "retro error";
+        retro.innerHTML = `<strong>Incorrecto.</strong> Elegiste <strong>${elegida}</strong>, la correcta es <strong>${preg.respuesta_correcta}</strong>.<br/>${exp}`;
       }
+
+      actualizarBarraProgreso();
     });
   });
 
-  document.getElementById("btn-guardar-avance").disabled = false;
-  document.getElementById("resultado-sesion").textContent = "";
+  actualizarBarraProgreso();
 }
 
 async function guardarYsumarAvance() {
-  if (!sesionActualData) return;
+  if (!sesionActual) return;
   const sesionCod = document.getElementById("select-sesion").value;
   const pid = document.getElementById("select-participante").value;
-  const preguntas = sesionActualData.preguntas;
 
   let aciertos = 0;
   let errores = 0;
+  const total = sesionActual.preguntas.length;
 
-  preguntas.forEach((preg) => {
-    const dada = respuestasSeleccionadas[preg.id];
-    if (dada === preg.respuesta_correcta) aciertos += 1;
+  sesionActual.preguntas.forEach((preg) => {
+    if (respuestasUsuario[preg.id] === preg.respuesta_correcta) aciertos += 1;
     else errores += 1;
   });
 
-  const estado = leerEstadoLocal();
+  const estado = leerEstado();
   estado.sesiones[sesionCod] = estado.sesiones[sesionCod] || {};
-  const anterior = estado.sesiones[sesionCod][pid] || { aciertos: 0, errores: 0, totalRespondidas: 0 };
+  const prev = estado.sesiones[sesionCod][pid] || { aciertos: 0, errores: 0, respondidas: 0 };
 
-  estado.acumulado[pid].aciertos += aciertos - anterior.aciertos;
-  estado.acumulado[pid].errores += errores - anterior.errores;
-  estado.acumulado[pid].totalRespondidas += preguntas.length - anterior.totalRespondidas;
+  estado.acumulado[pid].aciertos += aciertos - prev.aciertos;
+  estado.acumulado[pid].errores += errores - prev.errores;
+  estado.acumulado[pid].respondidas += total - prev.respondidas;
 
   estado.sesiones[sesionCod][pid] = {
     aciertos,
     errores,
-    totalRespondidas: preguntas.length,
-    fecha: new Date().toISOString()
+    respondidas: total,
+    fecha: new Date().toLocaleString("es-CO")
   };
 
-  guardarEstadoLocal(estado);
-  renderizarSumatoria();
+  guardarEstado(estado);
+  renderizarTablero();
 
-  let mensajeRemoto = "Guardado localmente en el navegador.";
+  let msgRemoto = "Guardado en este navegador.";
   if (ENDPOINT_REMOTO) {
     try {
       await fetch(ENDPOINT_REMOTO, {
@@ -141,60 +231,80 @@ async function guardarYsumarAvance() {
         body: JSON.stringify({
           sesion: sesionCod,
           participante_id: pid,
-          participante_nombre: NOMBRES_PARTICIPANTES[pid],
+          participante_nombre: NOMBRES[pid],
           aciertos,
           errores,
-          total: preguntas.length,
+          total,
           acumulado: estado.acumulado[pid]
         })
       });
-      mensajeRemoto = "Sincronizado también con el registro en línea.";
-    } catch (err) {
-      mensajeRemoto = "Guardado local; revisa la conexión con el endpoint en línea.";
+      msgRemoto = "Sincronizado en línea.";
+    } catch (_) {
+      msgRemoto = "Guardado local; no se pudo sincronizar en línea.";
     }
   }
 
-  document.getElementById("resultado-sesion").textContent =
-    `${NOMBRES_PARTICIPANTES[pid]} en ${sesionCod}: ${aciertos}/${preguntas.length} aciertos. ${mensajeRemoto}`;
+  const box = document.getElementById("resultado-sesion");
+  box.classList.remove("oculto");
+  box.textContent = `${NOMBRES[pid]} en ${sesionCod}: ${aciertos}/${total} aciertos (${Math.round((aciertos / total) * 100)}%). ${msgRemoto}`;
 }
 
-function renderizarSumatoria() {
-  const estado = leerEstadoLocal();
-  const filas = Object.entries(NOMBRES_PARTICIPANTES)
-    .map(([pid, nombre]) => {
-      const acc = estado.acumulado[pid] || { aciertos: 0, errores: 0, totalRespondidas: 0 };
-      const pct = acc.totalRespondidas > 0 ? ((acc.aciertos / acc.totalRespondidas) * 100).toFixed(1) : "0.0";
-      return `
+function renderizarTablero() {
+  const estado = leerEstado();
+
+  ["p1", "p2"].forEach((pid) => {
+    const acc = estado.acumulado[pid] || { aciertos: 0, errores: 0, respondidas: 0 };
+    const pct = acc.respondidas > 0 ? ((acc.aciertos / acc.respondidas) * 100).toFixed(1) : "0.0";
+    document.getElementById(`card-${pid}`).innerHTML = `
+      <h3>${NOMBRES[pid]} (${pid})</h3>
+      <div class="puntaje-grande">${acc.aciertos} pts</div>
+      <p class="texto-suave">${acc.respondidas} respondidas · ${acc.errores} errores · ${pct}% acierto</p>
+      <div class="barra-fondo" style="margin-top:0.65rem;">
+        <div class="barra-relleno" style="width:${pct}%;"></div>
+      </div>
+    `;
+  });
+
+  document.getElementById("pill-resumen").textContent =
+    `LuzD-León: ${estado.acumulado.p1.aciertos} · Edwarm: ${estado.acumulado.p2.aciertos}`;
+
+  const filas = [];
+  Object.entries(estado.sesiones).sort().forEach(([sesionCod, registros]) => {
+    Object.entries(registros).forEach(([pid, r]) => {
+      const pct = r.respondidas > 0 ? Math.round((r.aciertos / r.respondidas) * 100) : 0;
+      filas.push(`
         <tr>
-          <td>${nombre} (${pid})</td>
-          <td>${acc.aciertos}</td>
-          <td>${acc.errores}</td>
-          <td>${acc.totalRespondidas}</td>
+          <td><strong>${sesionCod}</strong></td>
+          <td>${NOMBRES[pid] || pid}</td>
+          <td>${r.aciertos} / ${r.respondidas}</td>
           <td>${pct}%</td>
-        </tr>`;
-    })
-    .join("");
-
-  document.getElementById("tabla-sumatoria").innerHTML = `
-    <table>
-      <thead>
-        <tr>
-          <th>Participante</th>
-          <th>Aciertos acumulados</th>
-          <th>Errores acumulados</th>
-          <th>Preguntas respondidas</th>
-          <th>% Acierto</th>
+          <td>${r.fecha || "-"}</td>
         </tr>
-      </thead>
-      <tbody>${filas}</tbody>
-    </table>`;
+      `);
+    });
+  });
 
-  const p1Acc = estado.acumulado.p1?.aciertos ?? 0;
-  const p2Acc = estado.acumulado.p2?.aciertos ?? 0;
-  document.getElementById("resumen-global").textContent =
-    `LuzD-León: ${p1Acc} pts · Edwarm: ${p2Acc} pts`;
+  document.getElementById("tabla-historial").innerHTML = filas.length
+    ? `<table><thead><tr><th>Sesión</th><th>Participante</th><th>Aciertos</th><th>%</th><th>Fecha</th></tr></thead><tbody>${filas.join("")}</tbody></table>`
+    : `<p class="texto-suave">Aún no hay sesiones guardadas en este navegador.</p>`;
+}
+
+function exportarRespaldoJson() {
+  const data = JSON.stringify(leerEstado(), null, 2);
+  const blob = new Blob([data], { type: "application/json" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url;
+  a.download = "respaldo-simulacros-lengua.json";
+  a.click();
+  URL.revokeObjectURL(url);
 }
 
 document.getElementById("btn-cargar").addEventListener("click", cargarSesion);
 document.getElementById("btn-guardar-avance").addEventListener("click", guardarYsumarAvance);
-renderizarSumatoria();
+document.getElementById("btn-reiniciar-sesion").addEventListener("click", cargarSesion);
+document.getElementById("btn-exportar-json").addEventListener("click", exportarRespaldoJson);
+
+inicializarTema();
+inicializarTabs();
+renderizarTablero();
