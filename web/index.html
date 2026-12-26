@@ -67,7 +67,6 @@
       </header>
 
       <main class="content">
-        <!-- VISTA INICIO + PLAN POR TIEMPO -->
         <section id="vista-inicio" class="vista activa">
           <div class="hero-header">
             <h1>Simulacros Concurso Docente</h1>
@@ -77,7 +76,7 @@
           <article class="hero-card">
             <span class="badge-recomendado">◎ Práctica diaria por sesiones</span>
             <h2>Simulacro por sesión (10 preguntas o casos)</h2>
-            <p>Cada error muestra la explicación de inmediato para afianzar el criterio antes de pasar a la siguiente pregunta.</p>
+            <p>Cada error muestra la explicación de inmediato y cada acierto activa la animación retro de los 90.</p>
             <div class="hero-meta">
               Lengua Castellana · Ciencias Sociales · Lectura crítica · Razonamiento cuantitativo · Pedagogía y normativa · Psicotécnica / Blandas
             </div>
@@ -91,7 +90,7 @@
             <div class="plan-header">
               <div>
                 <h2>Tu plan de práctica</h2>
-                <p class="texto-muted">Organiza tu repaso según el tiempo disponible. Recuerda leer con atención cada enunciado y revisar las explicaciones de cada error.</p>
+                <p class="texto-muted">Organiza tu repaso según el tiempo disponible y revisa las explicaciones de cada error.</p>
               </div>
               <div class="plan-pills" role="tablist" aria-label="Horizonte de estudio">
                 <button class="pill-plan activa" data-plan="1dia" type="button">Solo te queda 1 día</button>
@@ -108,12 +107,11 @@
               <span id="icono-acordeon">▾</span>
             </button>
             <div id="contenido-acordeon" class="acordeon-body oculto">
-              <p>En los casos situacionales del aula o la institución, varias alternativas pueden sonar razonables: la respuesta más acertada es la que <strong>cumple la norma, respeta el debido proceso y protege los derechos de los estudiantes</strong>, evitando respuestas extremas como sancionar de inmediato sin analizar o dejar pasar sin actuar. En razonamiento cuantitativo y lectura crítica, la mayoría de fallos provienen de leer rápido el enunciado o perder de vista la tesis/condición del problema.</p>
+              <p>En los casos situacionales del aula o la institución, la respuesta más acertada es la que <strong>cumple la norma, respeta el debido proceso y protege los derechos de los estudiantes</strong>, evitando respuestas extremas como sancionar de inmediato sin indagar o dejar pasar sin actuar.</p>
             </div>
           </div>
         </section>
 
-        <!-- VISTA SIMULACRO -->
         <section id="vista-simulacro" class="vista">
           <div class="card-panel">
             <div class="grid-controles">
@@ -168,7 +166,6 @@
           </div>
         </section>
 
-        <!-- VISTA TABLERO -->
         <section id="vista-tablero" class="vista">
           <div class="grid-dos">
             <div id="card-p1" class="card-panel"></div>
@@ -184,7 +181,6 @@
           </div>
         </section>
 
-        <!-- VISTA NORMATIVA CLAVE Y CASOS -->
         <section id="vista-normativa" class="vista">
           <div class="card-panel">
             <h2>Cómo responder casos situacionales</h2>
@@ -244,13 +240,12 @@
     </div>
   </div>
 
-  <script src="js/app.js"></script>
   <!-- Animación retro estilo Dancing Baby de los 90 al acertar -->
   <div id="celebracion-baile" class="toast-baile oculto" role="status" aria-live="polite">
     <div class="escenario-90s">
       <div class="baby-90s">
         <div class="baby-cabeza">
-          <div class="baby-mechón"></div>
+          <div class="baby-mechon"></div>
           <div class="baby-ojos"><span>•</span><span>•</span></div>
           <div class="baby-boca"></div>
         </div>
@@ -269,5 +264,7 @@
       <span id="mensaje-baile">¡Paso de baile desbloqueado!</span>
     </div>
   </div>
+
+  <script src="js/app.js"></script>
 </body>
 </html>

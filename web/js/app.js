@@ -42,6 +42,7 @@ let sesionActual = null;
 let explicacionesMdActual = "";
 let respuestasUsuario = {};
 let ejeFiltroActual = "all";
+let timerBaile = null;
 
 function leerEstado() {
   const raw = localStorage.getItem(STORAGE_KEY);
@@ -140,6 +141,49 @@ function actualizarProgreso() {
   document.getElementById("barra-fill").style.width = `${pct}%`;
 }
 
+function activarAnimacionAcierto() {
+  const box = document.getElementById("celebracion-baile");
+  const msg = document.getElementById("mensaje-baile");
+  if (!box) return;
+  const frases = [
+    "¡Clásico 90s activado! Respuesta correcta.",
+    "¡Cha-cha de acierto! Sigue así.",
+    "¡Paso firme! Punto sumado al ritmo."
+  ];
+  if (msg) msg.textContent = frases[Math.floor(Math.random() * frases.length)];
+  box.classList.remove("oculto");
+  if (timerBaile) clearTimeout(timerBaile);
+  timerBaile = setTimeout(() => {
+    box.classList.add("oculto");
+  }, 2400);
+}
+
+function actualizarTarjetaPregunta(preg, opElegida) {
+  const card = document.querySelector(`.pregunta-card[data-qid="${preg.id}"]`);
+  if (!card) return;
+
+  card.querySelectorAll(".opcion-btn").forEach((b) => {
+    const opBtn = b.getAttribute("data-op");
+    b.classList.remove("ok", "err");
+    if (opBtn === opElegida) {
+      b.classList.add(opElegida === preg.respuesta_correcta ? "ok" : "err");
+    }
+  });
+
+  const retro = document.getElementById(`retro_${preg.id}`);
+  if (!retro) return;
+
+  if (opElegida === preg.respuesta_correcta) {
+    retro.className = "retro ok";
+    retro.innerHTML = `<strong>¡Correcto!</strong> Elegiste <strong>${opElegida}</strong>.`;
+    activarAnimacionAcierto();
+  } else {
+    const exp = extraerExplicacion(explicacionesMdActual, preg.numero, preg.id);
+    retro.className = "retro err";
+    retro.innerHTML = `<strong>Incorrecto.</strong> Elegiste <strong>${opElegida}</strong>, la correcta es <strong>${preg.respuesta_correcta}</strong>.<br/>${exp}`;
+  }
+}
+
 function renderizarPreguntas() {
   const lista = document.getElementById("lista-preguntas");
   const pid = document.getElementById("select-participante").value;
@@ -159,6 +203,8 @@ function renderizarPreguntas() {
   filtradas.forEach((preg) => {
     const card = document.createElement("article");
     card.className = "pregunta-card";
+    card.setAttribute("data-qid", preg.id);
+
     const letras = (preg.opciones && preg.opciones.length) ? preg.opciones : ["A", "B", "C", "D"];
     const elegida = respuestasUsuario[preg.id] || "";
 
@@ -194,9 +240,11 @@ function renderizarPreguntas() {
     btn.addEventListener("click", () => {
       const qid = btn.getAttribute("data-qid");
       const op = btn.getAttribute("data-op");
+      const preg = sesionActual.preguntas.find((p) => p.id === qid);
+      if (!preg) return;
+
       respuestasUsuario[qid] = op;
-      if (preg && op === preg.respuesta_correcta) activarAnimacionAcierto();
-      renderizarPreguntas();
+      actualizarTarjetaPregunta(preg, op);
       actualizarProgreso();
     });
   });
@@ -403,27 +451,11 @@ document.getElementById("btn-cargar").addEventListener("click", cargarSesion);
 document.getElementById("btn-guardar-avance").addEventListener("click", guardarYsumarAvance);
 document.getElementById("btn-reiniciar-sesion").addEventListener("click", cargarSesion);
 document.getElementById("btn-exportar-json").addEventListener("click", exportarJson);
+document.getElementById("celebracion-baile").addEventListener("click", () => {
+  document.getElementById("celebracion-baile").classList.add("oculto");
+});
 
 aplicarTema(localStorage.getItem(TEMA_KEY) || "morado-negro");
 actualizarBadgeArea();
 renderizarPlan("1dia");
 renderizarTablero();
-
-
-let timerBaile = null;
-function activarAnimacionAcierto() {
-  const box = document.getElementById("celebracion-baile");
-  const msg = document.getElementById("mensaje-baile");
-  if (!box) return;
-  const frases = [
-    "¡Clásico 90s activado! Respuesta correcta.",
-    "¡Cha-cha de acierto! Sigue así.",
-    "¡Paso firme! Punto sumado al ritmo."
-  ];
-  if (msg) msg.textContent = frases[Math.floor(Math.random() * frases.length)];
-  box.classList.remove("oculto");
-  if (timerBaile) clearTimeout(timerBaile);
-  timerBaile = setTimeout(() => {
-    box.classList.add("oculto");
-  }, 2400);
-}
