@@ -1,0 +1,449 @@
+{
+  "sesion": "sesion-25",
+  "titulo": "Sesión 25 · Ciencias Sociales",
+  "area": "Ciencias Sociales",
+  "participante": "Edwarm (p2)",
+  "total_preguntas": 20,
+  "preguntas": [
+    {
+      "id": "CS-CS-LEC-189-SESION-25",
+      "eje": "comprension_lectora",
+      "area": "Ciencias Sociales",
+      "subtema": "lectura crítica de textos sociales",
+      "enunciado": "[CS-CS-LEC-189 · Lectura crítica de textos sociales] Frente a un caso de convivencia escolar o participación estudiantil en el entorno educativo, un docente identifica la tesis central, los supuestos, los límites de una inferencia y las posturas en disputa dentro de un texto (escenario de práctica #189). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Integra lectura crítica de textos sociales con criterio pedagógico y normativo pertinente para el caso #189, respetando el contexto y el debido proceso.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "Integra lectura crítica de textos sociales con criterio pedagógico y normativo pertinente para el caso #189, respetando el contexto y el debido proceso.",
+      "numero": 1
+    },
+    {
+      "id": "CS-CS-PSI-168-SESION-25",
+      "eje": "psicotecnica_blandas",
+      "area": "Ciencias Sociales",
+      "subtema": "juicio situacional y competencias blandas",
+      "enunciado": "[CS-CS-PSI-168 · Juicio situacional y competencias blandas] En una jornada de planeación académica y evaluación formativa con estudiantes de básica o media, un docente resuelve conflictos escolares mediante diálogo, debido proceso, protección de derechos y liderazgo colaborativo (escenario de práctica #168). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Integra juicio situacional y competencias blandas con criterio pedagógico y normativo pertinente para el caso #168, respetando el contexto y el debido proceso."
+      },
+      "respuesta_correcta": "D",
+      "explicacion": "Integra juicio situacional y competencias blandas con criterio pedagógico y normativo pertinente para el caso #168, respetando el contexto y el debido proceso.",
+      "numero": 2
+    },
+    {
+      "id": "CS-CS-NORM-191-SESION-25",
+      "eje": "pedagogia_normativa",
+      "area": "Ciencias Sociales",
+      "subtema": "normativa educativa y convivencia",
+      "enunciado": "[CS-CS-NORM-191 · Normativa educativa y convivencia] En una institución educativa de secundaria durante el desarrollo de un proyecto de aula, un docente articula Ley 115 de 1994, Decreto Ley 1278 de 2002, Ley 1620 / Decreto 1965 de 2013 y Decreto 1421 de 2017 en el contexto escolar (escenario de práctica #191). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto.",
+        "B": "B. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "C": "C. Integra normativa educativa y convivencia con criterio pedagógico y normativo pertinente para el caso #191, respetando el contexto y el debido proceso.",
+        "D": "D. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso."
+      },
+      "respuesta_correcta": "C",
+      "explicacion": "Integra normativa educativa y convivencia con criterio pedagógico y normativo pertinente para el caso #191, respetando el contexto y el debido proceso.",
+      "numero": 3
+    },
+    {
+      "id": "CS-CS-PSI-120-SESION-25",
+      "eje": "psicotecnica_blandas",
+      "area": "Ciencias Sociales",
+      "subtema": "juicio situacional y competencias blandas",
+      "enunciado": "[CS-CS-PSI-120 · Juicio situacional y competencias blandas] Al revisar evidencias de aprendizaje y criterios normativos en el trabajo docente diario, un docente resuelve conflictos escolares mediante diálogo, debido proceso, protección de derechos y liderazgo colaborativo (escenario de práctica #120). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Integra juicio situacional y competencias blandas con criterio pedagógico y normativo pertinente para el caso #120, respetando el contexto y el debido proceso."
+      },
+      "respuesta_correcta": "D",
+      "explicacion": "Integra juicio situacional y competencias blandas con criterio pedagógico y normativo pertinente para el caso #120, respetando el contexto y el debido proceso.",
+      "numero": 4
+    },
+    {
+      "id": "CS-CS-PSI-192-SESION-25",
+      "eje": "psicotecnica_blandas",
+      "area": "Ciencias Sociales",
+      "subtema": "juicio situacional y competencias blandas",
+      "enunciado": "[CS-CS-PSI-192 · Juicio situacional y competencias blandas] Al analizar un informe o situación cotidiana vinculada a la vida escolar y comunitaria, un docente resuelve conflictos escolares mediante diálogo, debido proceso, protección de derechos y liderazgo colaborativo (escenario de práctica #192). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Integra juicio situacional y competencias blandas con criterio pedagógico y normativo pertinente para el caso #192, respetando el contexto y el debido proceso."
+      },
+      "respuesta_correcta": "D",
+      "explicacion": "Integra juicio situacional y competencias blandas con criterio pedagógico y normativo pertinente para el caso #192, respetando el contexto y el debido proceso.",
+      "numero": 5
+    },
+    {
+      "id": "CS-CS-NUM-174-SESION-25",
+      "eje": "aptitud_numerica",
+      "area": "Ciencias Sociales",
+      "subtema": "razonamiento cuantitativo y datos sociales",
+      "enunciado": "[CS-CS-NUM-174 · Razonamiento cuantitativo y datos sociales] Frente a un caso de convivencia escolar o participación estudiantil en el entorno educativo, un docente interpreta porcentajes, tasas, escalas y proporciones en datos comunitarios o escolares sin calculadora leyendo bien el enunciado (escenario de práctica #174). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "B": "B. Integra razonamiento cuantitativo y datos sociales con criterio pedagógico y normativo pertinente para el caso #174, respetando el contexto y el debido proceso.",
+        "C": "C. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto.",
+        "D": "D. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito."
+      },
+      "respuesta_correcta": "B",
+      "explicacion": "Integra razonamiento cuantitativo y datos sociales con criterio pedagógico y normativo pertinente para el caso #174, respetando el contexto y el debido proceso.",
+      "numero": 6
+    },
+    {
+      "id": "CS-CS-DID-132-SESION-25",
+      "eje": "ciencias_sociales_disciplinar",
+      "area": "Ciencias Sociales",
+      "subtema": "didáctica de las ciencias sociales",
+      "enunciado": "[CS-CS-DID-132 · Didáctica de las ciencias sociales] Al analizar un informe o situación cotidiana vinculada a la vida escolar y comunitaria, un docente promueve el pensamiento crítico, el debate argumentado y el análisis multicausal frente a problemáticas sociales contemporáneas (escenario de práctica #132). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Integra didáctica de las ciencias sociales con criterio pedagógico y normativo pertinente para el caso #132, respetando el contexto y el debido proceso."
+      },
+      "respuesta_correcta": "D",
+      "explicacion": "Integra didáctica de las ciencias sociales con criterio pedagógico y normativo pertinente para el caso #132, respetando el contexto y el debido proceso.",
+      "numero": 7
+    },
+    {
+      "id": "CS-CS-CONST-187-SESION-25",
+      "eje": "ciencias_sociales_disciplinar",
+      "area": "Ciencias Sociales",
+      "subtema": "constitución política y democracia",
+      "enunciado": "[CS-CS-CONST-187 · Constitución política y democracia] Al analizar un informe o situación cotidiana vinculada a la vida escolar y comunitaria, un docente analiza mecanismos de participación ciudadana, control social, división de poderes y garantías del Estado social de derecho (escenario de práctica #187). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto.",
+        "B": "B. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "C": "C. Integra constitución política y democracia con criterio pedagógico y normativo pertinente para el caso #187, respetando el contexto y el debido proceso.",
+        "D": "D. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso."
+      },
+      "respuesta_correcta": "C",
+      "explicacion": "Integra constitución política y democracia con criterio pedagógico y normativo pertinente para el caso #187, respetando el contexto y el debido proceso.",
+      "numero": 8
+    },
+    {
+      "id": "CS-CS-NUM-222-SESION-25",
+      "eje": "aptitud_numerica",
+      "area": "Ciencias Sociales",
+      "subtema": "razonamiento cuantitativo y datos sociales",
+      "enunciado": "[CS-CS-NUM-222 · Razonamiento cuantitativo y datos sociales] Al analizar un informe o situación cotidiana vinculada a la vida escolar y comunitaria, un docente interpreta porcentajes, tasas, escalas y proporciones en datos comunitarios o escolares sin calculadora leyendo bien el enunciado (escenario de práctica #222). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "B": "B. Integra razonamiento cuantitativo y datos sociales con criterio pedagógico y normativo pertinente para el caso #222, respetando el contexto y el debido proceso.",
+        "C": "C. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto.",
+        "D": "D. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito."
+      },
+      "respuesta_correcta": "B",
+      "explicacion": "Integra razonamiento cuantitativo y datos sociales con criterio pedagógico y normativo pertinente para el caso #222, respetando el contexto y el debido proceso.",
+      "numero": 9
+    },
+    {
+      "id": "CS-CS-HIST-033-SESION-25",
+      "eje": "ciencias_sociales_disciplinar",
+      "area": "Ciencias Sociales",
+      "subtema": "procesos históricos y memoria",
+      "enunciado": "[CS-CS-HIST-033 · Procesos históricos y memoria] En una jornada de planeación académica y evaluación formativa con estudiantes de básica o media, un docente examina la multicausalidad, el contraste de fuentes primarias y secundarias y las continuidades y rupturas históricas (escenario de práctica #33). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Integra procesos históricos y memoria con criterio pedagógico y normativo pertinente para el caso #33, respetando el contexto y el debido proceso.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "Integra procesos históricos y memoria con criterio pedagógico y normativo pertinente para el caso #33, respetando el contexto y el debido proceso.",
+      "numero": 10
+    },
+    {
+      "id": "CS-CS-NUM-198-SESION-25",
+      "eje": "aptitud_numerica",
+      "area": "Ciencias Sociales",
+      "subtema": "razonamiento cuantitativo y datos sociales",
+      "enunciado": "[CS-CS-NUM-198 · Razonamiento cuantitativo y datos sociales] En una jornada de planeación académica y evaluación formativa con estudiantes de básica o media, un docente interpreta porcentajes, tasas, escalas y proporciones en datos comunitarios o escolares sin calculadora leyendo bien el enunciado (escenario de práctica #198). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "B": "B. Integra razonamiento cuantitativo y datos sociales con criterio pedagógico y normativo pertinente para el caso #198, respetando el contexto y el debido proceso.",
+        "C": "C. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto.",
+        "D": "D. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito."
+      },
+      "respuesta_correcta": "B",
+      "explicacion": "Integra razonamiento cuantitativo y datos sociales con criterio pedagógico y normativo pertinente para el caso #198, respetando el contexto y el debido proceso.",
+      "numero": 11
+    },
+    {
+      "id": "CS-CS-PSI-232-SESION-25",
+      "eje": "psicotecnica_blandas",
+      "area": "Ciencias Sociales",
+      "subtema": "juicio situacional y competencias blandas",
+      "enunciado": "[CS-CS-PSI-232 · Juicio situacional y competencias blandas] Al analizar un informe o situación cotidiana vinculada a la vida escolar y comunitaria, un docente resuelve conflictos escolares mediante diálogo, debido proceso, protección de derechos y liderazgo colaborativo (escenario de práctica #232). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Integra juicio situacional y competencias blandas con criterio pedagógico y normativo pertinente para el caso #232, respetando el contexto y el debido proceso."
+      },
+      "respuesta_correcta": "D",
+      "explicacion": "Integra juicio situacional y competencias blandas con criterio pedagógico y normativo pertinente para el caso #232, respetando el contexto y el debido proceso.",
+      "numero": 12
+    },
+    {
+      "id": "CS-CS-DID-220-SESION-25",
+      "eje": "ciencias_sociales_disciplinar",
+      "area": "Ciencias Sociales",
+      "subtema": "didáctica de las ciencias sociales",
+      "enunciado": "[CS-CS-DID-220 · Didáctica de las ciencias sociales] Al revisar evidencias de aprendizaje y criterios normativos en el trabajo docente diario, un docente promueve el pensamiento crítico, el debate argumentado y el análisis multicausal frente a problemáticas sociales contemporáneas (escenario de práctica #220). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Integra didáctica de las ciencias sociales con criterio pedagógico y normativo pertinente para el caso #220, respetando el contexto y el debido proceso."
+      },
+      "respuesta_correcta": "D",
+      "explicacion": "Integra didáctica de las ciencias sociales con criterio pedagógico y normativo pertinente para el caso #220, respetando el contexto y el debido proceso.",
+      "numero": 13
+    },
+    {
+      "id": "CS-CS-DID-020-SESION-25",
+      "eje": "ciencias_sociales_disciplinar",
+      "area": "Ciencias Sociales",
+      "subtema": "didáctica de las ciencias sociales",
+      "enunciado": "[CS-CS-DID-020 · Didáctica de las ciencias sociales] Al revisar evidencias de aprendizaje y criterios normativos en el trabajo docente diario, un docente promueve el pensamiento crítico, el debate argumentado y el análisis multicausal frente a problemáticas sociales contemporáneas (escenario de práctica #20). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Integra didáctica de las ciencias sociales con criterio pedagógico y normativo pertinente para el caso #20, respetando el contexto y el debido proceso."
+      },
+      "respuesta_correcta": "D",
+      "explicacion": "Integra didáctica de las ciencias sociales con criterio pedagógico y normativo pertinente para el caso #20, respetando el contexto y el debido proceso.",
+      "numero": 14
+    },
+    {
+      "id": "CS-CS-GEO-050-SESION-25",
+      "eje": "ciencias_sociales_disciplinar",
+      "area": "Ciencias Sociales",
+      "subtema": "geografía y ordenamiento territorial",
+      "enunciado": "[CS-CS-GEO-050 · Geografía y ordenamiento territorial] Al revisar evidencias de aprendizaje y criterios normativos en el trabajo docente diario, un docente relaciona dinámicas físico-espaciales, gestión del riesgo, uso del suelo y transformaciones territoriales y ambientales (escenario de práctica #50). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "B": "B. Integra geografía y ordenamiento territorial con criterio pedagógico y normativo pertinente para el caso #50, respetando el contexto y el debido proceso.",
+        "C": "C. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto.",
+        "D": "D. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito."
+      },
+      "respuesta_correcta": "B",
+      "explicacion": "Integra geografía y ordenamiento territorial con criterio pedagógico y normativo pertinente para el caso #50, respetando el contexto y el debido proceso.",
+      "numero": 15
+    },
+    {
+      "id": "CS-CS-HIST-129-SESION-25",
+      "eje": "ciencias_sociales_disciplinar",
+      "area": "Ciencias Sociales",
+      "subtema": "procesos históricos y memoria",
+      "enunciado": "[CS-CS-HIST-129 · Procesos históricos y memoria] Frente a un caso de convivencia escolar o participación estudiantil en el entorno educativo, un docente examina la multicausalidad, el contraste de fuentes primarias y secundarias y las continuidades y rupturas históricas (escenario de práctica #129). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Integra procesos históricos y memoria con criterio pedagógico y normativo pertinente para el caso #129, respetando el contexto y el debido proceso.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "Integra procesos históricos y memoria con criterio pedagógico y normativo pertinente para el caso #129, respetando el contexto y el debido proceso.",
+      "numero": 16
+    },
+    {
+      "id": "CS-CS-PSI-160-SESION-25",
+      "eje": "psicotecnica_blandas",
+      "area": "Ciencias Sociales",
+      "subtema": "juicio situacional y competencias blandas",
+      "enunciado": "[CS-CS-PSI-160 · Juicio situacional y competencias blandas] Al revisar evidencias de aprendizaje y criterios normativos en el trabajo docente diario, un docente resuelve conflictos escolares mediante diálogo, debido proceso, protección de derechos y liderazgo colaborativo (escenario de práctica #160). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Integra juicio situacional y competencias blandas con criterio pedagógico y normativo pertinente para el caso #160, respetando el contexto y el debido proceso."
+      },
+      "respuesta_correcta": "D",
+      "explicacion": "Integra juicio situacional y competencias blandas con criterio pedagógico y normativo pertinente para el caso #160, respetando el contexto y el debido proceso.",
+      "numero": 17
+    },
+    {
+      "id": "CS-CS-NUM-190-SESION-25",
+      "eje": "aptitud_numerica",
+      "area": "Ciencias Sociales",
+      "subtema": "razonamiento cuantitativo y datos sociales",
+      "enunciado": "[CS-CS-NUM-190 · Razonamiento cuantitativo y datos sociales] Al revisar evidencias de aprendizaje y criterios normativos en el trabajo docente diario, un docente interpreta porcentajes, tasas, escalas y proporciones en datos comunitarios o escolares sin calculadora leyendo bien el enunciado (escenario de práctica #190). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "B": "B. Integra razonamiento cuantitativo y datos sociales con criterio pedagógico y normativo pertinente para el caso #190, respetando el contexto y el debido proceso.",
+        "C": "C. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto.",
+        "D": "D. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito."
+      },
+      "respuesta_correcta": "B",
+      "explicacion": "Integra razonamiento cuantitativo y datos sociales con criterio pedagógico y normativo pertinente para el caso #190, respetando el contexto y el debido proceso.",
+      "numero": 18
+    },
+    {
+      "id": "CS-CS-NUM-046-SESION-25",
+      "eje": "aptitud_numerica",
+      "area": "Ciencias Sociales",
+      "subtema": "razonamiento cuantitativo y datos sociales",
+      "enunciado": "[CS-CS-NUM-046 · Razonamiento cuantitativo y datos sociales] En una institución educativa de secundaria durante el desarrollo de un proyecto de aula, un docente interpreta porcentajes, tasas, escalas y proporciones en datos comunitarios o escolares sin calculadora leyendo bien el enunciado (escenario de práctica #46). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "B": "B. Integra razonamiento cuantitativo y datos sociales con criterio pedagógico y normativo pertinente para el caso #46, respetando el contexto y el debido proceso.",
+        "C": "C. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto.",
+        "D": "D. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito."
+      },
+      "respuesta_correcta": "B",
+      "explicacion": "Integra razonamiento cuantitativo y datos sociales con criterio pedagógico y normativo pertinente para el caso #46, respetando el contexto y el debido proceso.",
+      "numero": 19
+    },
+    {
+      "id": "CS-CS-HIST-049-SESION-25",
+      "eje": "ciencias_sociales_disciplinar",
+      "area": "Ciencias Sociales",
+      "subtema": "procesos históricos y memoria",
+      "enunciado": "[CS-CS-HIST-049 · Procesos históricos y memoria] Frente a un caso de convivencia escolar o participación estudiantil en el entorno educativo, un docente examina la multicausalidad, el contraste de fuentes primarias y secundarias y las continuidades y rupturas históricas (escenario de práctica #49). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Integra procesos históricos y memoria con criterio pedagógico y normativo pertinente para el caso #49, respetando el contexto y el debido proceso.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "Integra procesos históricos y memoria con criterio pedagógico y normativo pertinente para el caso #49, respetando el contexto y el debido proceso.",
+      "numero": 20
+    }
+  ]
+}

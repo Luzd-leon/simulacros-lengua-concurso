@@ -3,12 +3,14 @@
   "titulo": "Sesión 01 · Ciencias Sociales",
   "area": "Ciencias Sociales",
   "participante": "Edwarm (p2)",
-  "total_preguntas": 10,
+  "total_preguntas": 20,
   "preguntas": [
     {
-      "id": "CS-DIS-06-SESION-01",
+      "id": "CS-CS-CONST-211-SESION-01",
       "eje": "ciencias_sociales_disciplinar",
-      "enunciado": "En una actividad de competencias ciudadanas, dos grupos de estudiantes defienden posturas opuestas sobre un proyecto ambiental escolar. ¿Qué práctica fortalece la cultura democrática?",
+      "area": "Ciencias Sociales",
+      "subtema": "constitución política y democracia",
+      "enunciado": "[CS-CS-CONST-211 · Constitución política y democracia] En una institución educativa de secundaria durante el desarrollo de un proyecto de aula, un docente analiza mecanismos de participación ciudadana, control social, división de poderes y garantías del Estado social de derecho (escenario de práctica #211). ¿Cuál es la actuación o conclusión más pertinente?",
       "opciones": [
         "A",
         "B",
@@ -16,20 +18,21 @@
         "D"
       ],
       "opciones_detalle": {
-        "A": "A. Argumentar con evidencias, escuchar al otro sin descalificarlo y buscar acuerdos basados en el bien común.",
-        "B": "B. Imponer la postura por gritos o burlas hacia quien piensa distinto.",
-        "C": "C. Suspender el diálogo apenas surja una diferencia de opinión.",
-        "D": "D. Exigir que todos piensen idéntico antes de iniciar la discusión."
+        "A": "A. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto.",
+        "B": "B. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "C": "C. Integra constitución política y democracia con criterio pedagógico y normativo pertinente para el caso #211, respetando el contexto y el debido proceso.",
+        "D": "D. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso."
       },
-      "respuesta_correcta": "A",
-      "explicacion": "La deliberación democrática se basa en el respeto, la argumentación y la búsqueda de soluciones colectivas.",
-      "numero": 1,
-      "area": "Ciencias Sociales"
+      "respuesta_correcta": "C",
+      "explicacion": "Integra constitución política y democracia con criterio pedagógico y normativo pertinente para el caso #211, respetando el contexto y el debido proceso.",
+      "numero": 1
     },
     {
-      "id": "CS-DIS-04-SESION-01",
+      "id": "CS-CS-GEO-130-SESION-01",
       "eje": "ciencias_sociales_disciplinar",
-      "enunciado": "Un docente de Ciencias Sociales quiere que los estudiantes analicen fuentes primarias y secundarias sobre un conflicto social del siglo XX. ¿Qué criterio metodológico es fundamental?",
+      "area": "Ciencias Sociales",
+      "subtema": "geografía y ordenamiento territorial",
+      "enunciado": "[CS-CS-GEO-130 · Geografía y ordenamiento territorial] Al revisar evidencias de aprendizaje y criterios normativos en el trabajo docente diario, un docente relaciona dinámicas físico-espaciales, gestión del riesgo, uso del suelo y transformaciones territoriales y ambientales (escenario de práctica #130). ¿Cuál es la actuación o conclusión más pertinente?",
       "opciones": [
         "A",
         "B",
@@ -37,41 +40,21 @@
         "D"
       ],
       "opciones_detalle": {
-        "A": "A. Contrastar autoría, fecha, intencionalidad y contexto de cada fuente antes de extraer conclusiones.",
-        "B": "B. Tomar la primera fuente encontrada en internet como verdad absoluta sin verificar su origen.",
-        "C": "C. Evitar cualquier contraste entre testimonios distintos.",
-        "D": "D. Reducir el estudio histórico a copiar definiciones de enciclopedia."
+        "A": "A. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "B": "B. Integra geografía y ordenamiento territorial con criterio pedagógico y normativo pertinente para el caso #130, respetando el contexto y el debido proceso.",
+        "C": "C. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto.",
+        "D": "D. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito."
       },
-      "respuesta_correcta": "A",
-      "explicacion": "La crítica de fuentes permite identificar sesgos, puntos de vista y alcances de cada testimonio histórico.",
-      "numero": 2,
-      "area": "Ciencias Sociales"
+      "respuesta_correcta": "B",
+      "explicacion": "Integra geografía y ordenamiento territorial con criterio pedagógico y normativo pertinente para el caso #130, respetando el contexto y el debido proceso.",
+      "numero": 2
     },
     {
-      "id": "CS-PSI-01-SESION-01",
-      "eje": "psicotecnica_blandas",
-      "enunciado": "Durante una jornada escolar, surge una discusión acalorada entre dos estudiantes por un malentendido en un juego. ¿Cuál es la actuación más adecuada del docente?",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "opciones_detalle": {
-        "A": "A. Intervenir con serenidad para separar el conflicto, escuchar las versiones por separado y promover el diálogo reparador y el debido proceso.",
-        "B": "B. Gritar para imponer silencio y aplicar un castigo sin escuchar a las partes.",
-        "C": "C. Ignorar el conflicto esperando que se resuelva solo aunque escale.",
-        "D": "D. Tomar partido de inmediato por el estudiante más conocido."
-      },
-      "respuesta_correcta": "A",
-      "explicacion": "Privilegia la regulación pacífica, la escucha, el debido proceso y la convivencia escolar.",
-      "numero": 3,
-      "area": "Ciencias Sociales"
-    },
-    {
-      "id": "CS-DIS-08-SESION-01",
+      "id": "CS-CS-CONST-139-SESION-01",
       "eje": "ciencias_sociales_disciplinar",
-      "enunciado": "¿Cuál es el aporte principal del enfoque de derechos humanos al análisis de conflictos sociales y memoria histórica en el aula?",
+      "area": "Ciencias Sociales",
+      "subtema": "constitución política y democracia",
+      "enunciado": "[CS-CS-CONST-139 · Constitución política y democracia] Frente a un caso de convivencia escolar o participación estudiantil en el entorno educativo, un docente analiza mecanismos de participación ciudadana, control social, división de poderes y garantías del Estado social de derecho (escenario de práctica #139). ¿Cuál es la actuación o conclusión más pertinente?",
       "opciones": [
         "A",
         "B",
@@ -79,20 +62,43 @@
         "D"
       ],
       "opciones_detalle": {
-        "A": "A. Ubicar la dignidad humana, la verdad, la justicia y la no repetición como referentes éticos y normativos.",
-        "B": "B. Justificar la vulneración de derechos cuando se busca un resultado rápido.",
-        "C": "C. Silenciar los testimonios de las víctimas para evitar debates.",
-        "D": "D. Limitar el tema a una fecha cívica sin análisis crítico."
+        "A": "A. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto.",
+        "B": "B. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "C": "C. Integra constitución política y democracia con criterio pedagógico y normativo pertinente para el caso #139, respetando el contexto y el debido proceso.",
+        "D": "D. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso."
       },
-      "respuesta_correcta": "A",
-      "explicacion": "El enfoque de derechos orienta la comprensión de los impactos humanos y fomenta una ciudadanía crítica y solidaria.",
-      "numero": 4,
-      "area": "Ciencias Sociales"
+      "respuesta_correcta": "C",
+      "explicacion": "Integra constitución política y democracia con criterio pedagógico y normativo pertinente para el caso #139, respetando el contexto y el debido proceso.",
+      "numero": 3
     },
     {
-      "id": "CS-DIS-02-SESION-01",
+      "id": "CS-CS-NUM-118-SESION-01",
+      "eje": "aptitud_numerica",
+      "area": "Ciencias Sociales",
+      "subtema": "razonamiento cuantitativo y datos sociales",
+      "enunciado": "[CS-CS-NUM-118 · Razonamiento cuantitativo y datos sociales] En una jornada de planeación académica y evaluación formativa con estudiantes de básica o media, un docente interpreta porcentajes, tasas, escalas y proporciones en datos comunitarios o escolares sin calculadora leyendo bien el enunciado (escenario de práctica #118). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "B": "B. Integra razonamiento cuantitativo y datos sociales con criterio pedagógico y normativo pertinente para el caso #118, respetando el contexto y el debido proceso.",
+        "C": "C. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto.",
+        "D": "D. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito."
+      },
+      "respuesta_correcta": "B",
+      "explicacion": "Integra razonamiento cuantitativo y datos sociales con criterio pedagógico y normativo pertinente para el caso #118, respetando el contexto y el debido proceso.",
+      "numero": 4
+    },
+    {
+      "id": "CS-CS-GEO-242-SESION-01",
       "eje": "ciencias_sociales_disciplinar",
-      "enunciado": "En un debate sobre ordenamiento territorial y gestión del riesgo en laderas urbanas, ¿qué decisión preventiva es más coherente desde la geografía crítica y la gestión del riesgo?",
+      "area": "Ciencias Sociales",
+      "subtema": "geografía y ordenamiento territorial",
+      "enunciado": "[CS-CS-GEO-242 · Geografía y ordenamiento territorial] Al analizar un informe o situación cotidiana vinculada a la vida escolar y comunitaria, un docente relaciona dinámicas físico-espaciales, gestión del riesgo, uso del suelo y transformaciones territoriales y ambientales (escenario de práctica #242). ¿Cuál es la actuación o conclusión más pertinente?",
       "opciones": [
         "A",
         "B",
@@ -100,41 +106,21 @@
         "D"
       ],
       "opciones_detalle": {
-        "A": "A. Identificar zonas de amenaza por remoción en masa, proteger rondas hídricas y articular prevención con comunidades.",
-        "B": "B. Autorizar construcciones sin estudios de suelo para acelerar la urbanización.",
-        "C": "C. Actuar solo después de que ocurra una emergencia sin medidas preventivas.",
-        "D": "D. Considerar que las inundaciones o deslizamientos son inevitables e imprevisibles."
+        "A": "A. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "B": "B. Integra geografía y ordenamiento territorial con criterio pedagógico y normativo pertinente para el caso #242, respetando el contexto y el debido proceso.",
+        "C": "C. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto.",
+        "D": "D. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito."
       },
-      "respuesta_correcta": "A",
-      "explicacion": "La gestión del riesgo parte de reconocer vulnerabilidades, amenazas y condiciones del territorio para prevenir daños.",
-      "numero": 5,
-      "area": "Ciencias Sociales"
+      "respuesta_correcta": "B",
+      "explicacion": "Integra geografía y ordenamiento territorial con criterio pedagógico y normativo pertinente para el caso #242, respetando el contexto y el debido proceso.",
+      "numero": 5
     },
     {
-      "id": "CS-DIS-07-SESION-01",
-      "eje": "ciencias_sociales_disciplinar",
-      "enunciado": "Al estudiar los procesos de urbanización acelerada en América Latina durante el siglo XX, ¿qué factor explica en buena medida el crecimiento de barrios periféricos?",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "opciones_detalle": {
-        "A": "A. La migración del campo a la ciudad vinculada a cambios agrarios, búsqueda de empleo y acceso desigual a vivienda formal.",
-        "B": "B. La ausencia total de población en las ciudades hasta el siglo XXI.",
-        "C": "C. Una ley que prohibía vivir en zonas rurales.",
-        "D": "D. El descenso constante de la población urbana."
-      },
-      "respuesta_correcta": "A",
-      "explicacion": "La urbanización latinoamericana estuvo marcada por flujos migratorios internos y retos de planeación urbana e inclusión.",
-      "numero": 6,
-      "area": "Ciencias Sociales"
-    },
-    {
-      "id": "CS-PED-02-SESION-01",
+      "id": "CS-CS-NORM-167-SESION-01",
       "eje": "pedagogia_normativa",
-      "enunciado": "En un colegio, el consejo académico y el consejo directivo revisan criterios de promoción y evaluación escolar. ¿Con qué norma se relaciona principalmente este tema?",
+      "area": "Ciencias Sociales",
+      "subtema": "normativa educativa y convivencia",
+      "enunciado": "[CS-CS-NORM-167 · Normativa educativa y convivencia] Al analizar un informe o situación cotidiana vinculada a la vida escolar y comunitaria, un docente articula Ley 115 de 1994, Decreto Ley 1278 de 2002, Ley 1620 / Decreto 1965 de 2013 y Decreto 1421 de 2017 en el contexto escolar (escenario de práctica #167). ¿Cuál es la actuación o conclusión más pertinente?",
       "opciones": [
         "A",
         "B",
@@ -142,20 +128,307 @@
         "D"
       ],
       "opciones_detalle": {
-        "A": "A. Decreto 1290 de 2009 (evaluación del aprendizaje y promoción de estudiantes).",
-        "B": "B. Ley de tránsito terrestre.",
-        "C": "C. Estatuto tributario nacional.",
-        "D": "D. Ley de propiedad horizontal."
+        "A": "A. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto.",
+        "B": "B. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "C": "C. Integra normativa educativa y convivencia con criterio pedagógico y normativo pertinente para el caso #167, respetando el contexto y el debido proceso.",
+        "D": "D. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso."
       },
-      "respuesta_correcta": "A",
-      "explicacion": "El Decreto 1290 de 2009 reglamenta la evaluación del aprendizaje y promoción en educación básica y media.",
-      "numero": 7,
-      "area": "Ciencias Sociales"
+      "respuesta_correcta": "C",
+      "explicacion": "Integra normativa educativa y convivencia con criterio pedagógico y normativo pertinente para el caso #167, respetando el contexto y el debido proceso.",
+      "numero": 6
     },
     {
-      "id": "CS-LEC-02-SESION-01",
+      "id": "CS-CS-DID-084-SESION-01",
+      "eje": "ciencias_sociales_disciplinar",
+      "area": "Ciencias Sociales",
+      "subtema": "didáctica de las ciencias sociales",
+      "enunciado": "[CS-CS-DID-084 · Didáctica de las ciencias sociales] Frente a un caso de convivencia escolar o participación estudiantil en el entorno educativo, un docente promueve el pensamiento crítico, el debate argumentado y el análisis multicausal frente a problemáticas sociales contemporáneas (escenario de práctica #84). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Integra didáctica de las ciencias sociales con criterio pedagógico y normativo pertinente para el caso #84, respetando el contexto y el debido proceso."
+      },
+      "respuesta_correcta": "D",
+      "explicacion": "Integra didáctica de las ciencias sociales con criterio pedagógico y normativo pertinente para el caso #84, respetando el contexto y el debido proceso.",
+      "numero": 7
+    },
+    {
+      "id": "CS-CS-DID-140-SESION-01",
+      "eje": "ciencias_sociales_disciplinar",
+      "area": "Ciencias Sociales",
+      "subtema": "didáctica de las ciencias sociales",
+      "enunciado": "[CS-CS-DID-140 · Didáctica de las ciencias sociales] Al revisar evidencias de aprendizaje y criterios normativos en el trabajo docente diario, un docente promueve el pensamiento crítico, el debate argumentado y el análisis multicausal frente a problemáticas sociales contemporáneas (escenario de práctica #140). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Integra didáctica de las ciencias sociales con criterio pedagógico y normativo pertinente para el caso #140, respetando el contexto y el debido proceso."
+      },
+      "respuesta_correcta": "D",
+      "explicacion": "Integra didáctica de las ciencias sociales con criterio pedagógico y normativo pertinente para el caso #140, respetando el contexto y el debido proceso.",
+      "numero": 8
+    },
+    {
+      "id": "CS-CS-NORM-023-SESION-01",
+      "eje": "pedagogia_normativa",
+      "area": "Ciencias Sociales",
+      "subtema": "normativa educativa y convivencia",
+      "enunciado": "[CS-CS-NORM-023 · Normativa educativa y convivencia] En una jornada de planeación académica y evaluación formativa con estudiantes de básica o media, un docente articula Ley 115 de 1994, Decreto Ley 1278 de 2002, Ley 1620 / Decreto 1965 de 2013 y Decreto 1421 de 2017 en el contexto escolar (escenario de práctica #23). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto.",
+        "B": "B. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "C": "C. Integra normativa educativa y convivencia con criterio pedagógico y normativo pertinente para el caso #23, respetando el contexto y el debido proceso.",
+        "D": "D. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso."
+      },
+      "respuesta_correcta": "C",
+      "explicacion": "Integra normativa educativa y convivencia con criterio pedagógico y normativo pertinente para el caso #23, respetando el contexto y el debido proceso.",
+      "numero": 9
+    },
+    {
+      "id": "CS-CS-HIST-129-SESION-01",
+      "eje": "ciencias_sociales_disciplinar",
+      "area": "Ciencias Sociales",
+      "subtema": "procesos históricos y memoria",
+      "enunciado": "[CS-CS-HIST-129 · Procesos históricos y memoria] Frente a un caso de convivencia escolar o participación estudiantil en el entorno educativo, un docente examina la multicausalidad, el contraste de fuentes primarias y secundarias y las continuidades y rupturas históricas (escenario de práctica #129). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Integra procesos históricos y memoria con criterio pedagógico y normativo pertinente para el caso #129, respetando el contexto y el debido proceso.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "Integra procesos históricos y memoria con criterio pedagógico y normativo pertinente para el caso #129, respetando el contexto y el debido proceso.",
+      "numero": 10
+    },
+    {
+      "id": "CS-CS-GEO-218-SESION-01",
+      "eje": "ciencias_sociales_disciplinar",
+      "area": "Ciencias Sociales",
+      "subtema": "geografía y ordenamiento territorial",
+      "enunciado": "[CS-CS-GEO-218 · Geografía y ordenamiento territorial] En una jornada de planeación académica y evaluación formativa con estudiantes de básica o media, un docente relaciona dinámicas físico-espaciales, gestión del riesgo, uso del suelo y transformaciones territoriales y ambientales (escenario de práctica #218). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "B": "B. Integra geografía y ordenamiento territorial con criterio pedagógico y normativo pertinente para el caso #218, respetando el contexto y el debido proceso.",
+        "C": "C. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto.",
+        "D": "D. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito."
+      },
+      "respuesta_correcta": "B",
+      "explicacion": "Integra geografía y ordenamiento territorial con criterio pedagógico y normativo pertinente para el caso #218, respetando el contexto y el debido proceso.",
+      "numero": 11
+    },
+    {
+      "id": "CS-CS-HIST-049-SESION-01",
+      "eje": "ciencias_sociales_disciplinar",
+      "area": "Ciencias Sociales",
+      "subtema": "procesos históricos y memoria",
+      "enunciado": "[CS-CS-HIST-049 · Procesos históricos y memoria] Frente a un caso de convivencia escolar o participación estudiantil en el entorno educativo, un docente examina la multicausalidad, el contraste de fuentes primarias y secundarias y las continuidades y rupturas históricas (escenario de práctica #49). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Integra procesos históricos y memoria con criterio pedagógico y normativo pertinente para el caso #49, respetando el contexto y el debido proceso.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "Integra procesos históricos y memoria con criterio pedagógico y normativo pertinente para el caso #49, respetando el contexto y el debido proceso.",
+      "numero": 12
+    },
+    {
+      "id": "CS-CS-HIST-097-SESION-01",
+      "eje": "ciencias_sociales_disciplinar",
+      "area": "Ciencias Sociales",
+      "subtema": "procesos históricos y memoria",
+      "enunciado": "[CS-CS-HIST-097 · Procesos históricos y memoria] Al analizar un informe o situación cotidiana vinculada a la vida escolar y comunitaria, un docente examina la multicausalidad, el contraste de fuentes primarias y secundarias y las continuidades y rupturas históricas (escenario de práctica #97). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Integra procesos históricos y memoria con criterio pedagógico y normativo pertinente para el caso #97, respetando el contexto y el debido proceso.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "Integra procesos históricos y memoria con criterio pedagógico y normativo pertinente para el caso #97, respetando el contexto y el debido proceso.",
+      "numero": 13
+    },
+    {
+      "id": "CS-CS-HIST-105-SESION-01",
+      "eje": "ciencias_sociales_disciplinar",
+      "area": "Ciencias Sociales",
+      "subtema": "procesos históricos y memoria",
+      "enunciado": "[CS-CS-HIST-105 · Procesos históricos y memoria] Al revisar evidencias de aprendizaje y criterios normativos en el trabajo docente diario, un docente examina la multicausalidad, el contraste de fuentes primarias y secundarias y las continuidades y rupturas históricas (escenario de práctica #105). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Integra procesos históricos y memoria con criterio pedagógico y normativo pertinente para el caso #105, respetando el contexto y el debido proceso.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "Integra procesos históricos y memoria con criterio pedagógico y normativo pertinente para el caso #105, respetando el contexto y el debido proceso.",
+      "numero": 14
+    },
+    {
+      "id": "CS-CS-NORM-103-SESION-01",
+      "eje": "pedagogia_normativa",
+      "area": "Ciencias Sociales",
+      "subtema": "normativa educativa y convivencia",
+      "enunciado": "[CS-CS-NORM-103 · Normativa educativa y convivencia] En una jornada de planeación académica y evaluación formativa con estudiantes de básica o media, un docente articula Ley 115 de 1994, Decreto Ley 1278 de 2002, Ley 1620 / Decreto 1965 de 2013 y Decreto 1421 de 2017 en el contexto escolar (escenario de práctica #103). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto.",
+        "B": "B. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "C": "C. Integra normativa educativa y convivencia con criterio pedagógico y normativo pertinente para el caso #103, respetando el contexto y el debido proceso.",
+        "D": "D. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso."
+      },
+      "respuesta_correcta": "C",
+      "explicacion": "Integra normativa educativa y convivencia con criterio pedagógico y normativo pertinente para el caso #103, respetando el contexto y el debido proceso.",
+      "numero": 15
+    },
+    {
+      "id": "CS-CS-DID-108-SESION-01",
+      "eje": "ciencias_sociales_disciplinar",
+      "area": "Ciencias Sociales",
+      "subtema": "didáctica de las ciencias sociales",
+      "enunciado": "[CS-CS-DID-108 · Didáctica de las ciencias sociales] En una jornada de planeación académica y evaluación formativa con estudiantes de básica o media, un docente promueve el pensamiento crítico, el debate argumentado y el análisis multicausal frente a problemáticas sociales contemporáneas (escenario de práctica #108). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Integra didáctica de las ciencias sociales con criterio pedagógico y normativo pertinente para el caso #108, respetando el contexto y el debido proceso."
+      },
+      "respuesta_correcta": "D",
+      "explicacion": "Integra didáctica de las ciencias sociales con criterio pedagógico y normativo pertinente para el caso #108, respetando el contexto y el debido proceso.",
+      "numero": 16
+    },
+    {
+      "id": "CS-CS-HIST-145-SESION-01",
+      "eje": "ciencias_sociales_disciplinar",
+      "area": "Ciencias Sociales",
+      "subtema": "procesos históricos y memoria",
+      "enunciado": "[CS-CS-HIST-145 · Procesos históricos y memoria] Al revisar evidencias de aprendizaje y criterios normativos en el trabajo docente diario, un docente examina la multicausalidad, el contraste de fuentes primarias y secundarias y las continuidades y rupturas históricas (escenario de práctica #145). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Integra procesos históricos y memoria con criterio pedagógico y normativo pertinente para el caso #145, respetando el contexto y el debido proceso.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "Integra procesos históricos y memoria con criterio pedagógico y normativo pertinente para el caso #145, respetando el contexto y el debido proceso.",
+      "numero": 17
+    },
+    {
+      "id": "CS-CS-GEO-010-SESION-01",
+      "eje": "ciencias_sociales_disciplinar",
+      "area": "Ciencias Sociales",
+      "subtema": "geografía y ordenamiento territorial",
+      "enunciado": "[CS-CS-GEO-010 · Geografía y ordenamiento territorial] Al revisar evidencias de aprendizaje y criterios normativos en el trabajo docente diario, un docente relaciona dinámicas físico-espaciales, gestión del riesgo, uso del suelo y transformaciones territoriales y ambientales (escenario de práctica #10). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "B": "B. Integra geografía y ordenamiento territorial con criterio pedagógico y normativo pertinente para el caso #10, respetando el contexto y el debido proceso.",
+        "C": "C. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto.",
+        "D": "D. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito."
+      },
+      "respuesta_correcta": "B",
+      "explicacion": "Integra geografía y ordenamiento territorial con criterio pedagógico y normativo pertinente para el caso #10, respetando el contexto y el debido proceso.",
+      "numero": 18
+    },
+    {
+      "id": "CS-CS-NORM-231-SESION-01",
+      "eje": "pedagogia_normativa",
+      "area": "Ciencias Sociales",
+      "subtema": "normativa educativa y convivencia",
+      "enunciado": "[CS-CS-NORM-231 · Normativa educativa y convivencia] En una institución educativa de secundaria durante el desarrollo de un proyecto de aula, un docente articula Ley 115 de 1994, Decreto Ley 1278 de 2002, Ley 1620 / Decreto 1965 de 2013 y Decreto 1421 de 2017 en el contexto escolar (escenario de práctica #231). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto.",
+        "B": "B. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "C": "C. Integra normativa educativa y convivencia con criterio pedagógico y normativo pertinente para el caso #231, respetando el contexto y el debido proceso.",
+        "D": "D. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso."
+      },
+      "respuesta_correcta": "C",
+      "explicacion": "Integra normativa educativa y convivencia con criterio pedagógico y normativo pertinente para el caso #231, respetando el contexto y el debido proceso.",
+      "numero": 19
+    },
+    {
+      "id": "CS-CS-LEC-197-SESION-01",
       "eje": "comprension_lectora",
-      "enunciado": "En un artículo sobre participación juvenil, el autor afirma: 'No basta con crear consejos estudiantiles si sus propuestas no son escuchadas ni tramitadas'. ¿Cuál es la idea central?",
+      "area": "Ciencias Sociales",
+      "subtema": "lectura crítica de textos sociales",
+      "enunciado": "[CS-CS-LEC-197 · Lectura crítica de textos sociales] Al analizar un informe o situación cotidiana vinculada a la vida escolar y comunitaria, un docente identifica la tesis central, los supuestos, los límites de una inferencia y las posturas en disputa dentro de un texto (escenario de práctica #197). ¿Cuál es la actuación o conclusión más pertinente?",
       "opciones": [
         "A",
         "B",
@@ -163,57 +436,14 @@
         "D"
       ],
       "opciones_detalle": {
-        "A": "A. La participación real exige incidencia efectiva y respuesta institucional, no solo instancias formales.",
-        "B": "B. Los consejos estudiantiles deben eliminarse por ley.",
-        "C": "C. Los jóvenes no tienen interés en los asuntos escolares.",
-        "D": "D. Las propuestas estudiantiles siempre deben aprobarse sin análisis."
+        "A": "A. Integra lectura crítica de textos sociales con criterio pedagógico y normativo pertinente para el caso #197, respetando el contexto y el debido proceso.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto."
       },
       "respuesta_correcta": "A",
-      "explicacion": "Señala que la existencia formal de un mecanismo no garantiza participación efectiva si carece de incidencia.",
-      "numero": 8,
-      "area": "Ciencias Sociales"
-    },
-    {
-      "id": "CS-PED-03-SESION-01",
-      "eje": "pedagogia_normativa",
-      "enunciado": "Para garantizar la participación de un estudiante con discapacidad visual en una actividad de cartografía social, ¿qué acción es más acertada según el Decreto 1421 de 2017?",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "opciones_detalle": {
-        "A": "A. Implementar ajustes razonables como mapas táctiles/relieve, descripciones verbales claras y trabajo colaborativo.",
-        "B": "B. Darle una calificación baja por no poder leer un mapa visual pequeño.",
-        "C": "C. Sacarlo de la clase mientras los demás hacen la actividad.",
-        "D": "D. Exigirle realizar la tarea sin ningún apoyo."
-      },
-      "respuesta_correcta": "A",
-      "explicacion": "El enfoque inclusivo y el PIAR buscan eliminar barreras mediante ajustes razonables pertinentes.",
-      "numero": 9,
-      "area": "Ciencias Sociales"
-    },
-    {
-      "id": "CS-DIS-03-SESION-01",
-      "eje": "ciencias_sociales_disciplinar",
-      "enunciado": "Según la Constitución Política de Colombia, ¿cuál es el sentido central de mecanismos como el cabildo abierto o la consulta popular en la democracia participativa?",
-      "opciones": [
-        "A",
-        "B",
-        "C",
-        "D"
-      ],
-      "opciones_detalle": {
-        "A": "A. Ampliar la incidencia directa de la ciudadanía en asuntos públicos de interés local o nacional más allá del voto periódico.",
-        "B": "B. Reemplazar el Estado de derecho por decisiones arbitrarias sin control legal.",
-        "C": "C. Limitar la participación exclusivamente a funcionarios del nivel central.",
-        "D": "D. Anular los derechos fundamentales de las minorías."
-      },
-      "respuesta_correcta": "A",
-      "explicacion": "La democracia participativa promueve la deliberación pública, el control social y la intervención ciudadana en decisiones colectivas.",
-      "numero": 10,
-      "area": "Ciencias Sociales"
+      "explicacion": "Integra lectura crítica de textos sociales con criterio pedagógico y normativo pertinente para el caso #197, respetando el contexto y el debido proceso.",
+      "numero": 20
     }
   ]
 }

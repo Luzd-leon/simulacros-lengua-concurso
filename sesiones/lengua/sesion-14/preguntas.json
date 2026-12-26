@@ -1,0 +1,449 @@
+{
+  "sesion": "sesion-14",
+  "titulo": "Sesión 14 · Lengua Castellana",
+  "area": "Lengua Castellana",
+  "participante": "LuzD-León (p1)",
+  "total_preguntas": 20,
+  "preguntas": [
+    {
+      "id": "LC-LC-LEC-037-SESION-14",
+      "eje": "comprension_lectora",
+      "area": "Lengua Castellana",
+      "subtema": "lectura crítica y argumentación",
+      "enunciado": "[LC-LC-LEC-037 · Lectura crítica y argumentación] Al analizar un informe o situación cotidiana vinculada a la vida escolar y comunitaria, un docente evalúa la solidez de una conclusión, detecta supuestos implícitos o sesgos y distingue afirmaciones literales de inferencias (escenario de práctica #37). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Integra lectura crítica y argumentación con criterio pedagógico y normativo pertinente para el caso #37, respetando el contexto y el debido proceso.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "Integra lectura crítica y argumentación con criterio pedagógico y normativo pertinente para el caso #37, respetando el contexto y el debido proceso.",
+      "numero": 1
+    },
+    {
+      "id": "LC-LC-PRAG-227-SESION-14",
+      "eje": "lengua_castellana_disciplinar",
+      "area": "Lengua Castellana",
+      "subtema": "pragmática y análisis del discurso",
+      "enunciado": "[LC-LC-PRAG-227 · Pragmática y análisis del discurso] Al analizar un informe o situación cotidiana vinculada a la vida escolar y comunitaria, un docente identifica la intención comunicativa, los actos de habla implícitos, el registro y la adecuación según el interlocutor (escenario de práctica #227). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto.",
+        "B": "B. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "C": "C. Integra pragmática y análisis del discurso con criterio pedagógico y normativo pertinente para el caso #227, respetando el contexto y el debido proceso.",
+        "D": "D. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso."
+      },
+      "respuesta_correcta": "C",
+      "explicacion": "Integra pragmática y análisis del discurso con criterio pedagógico y normativo pertinente para el caso #227, respetando el contexto y el debido proceso.",
+      "numero": 2
+    },
+    {
+      "id": "LC-LC-NORM-199-SESION-14",
+      "eje": "pedagogia_normativa",
+      "area": "Lengua Castellana",
+      "subtema": "normativa educativa y evaluación",
+      "enunciado": "[LC-LC-NORM-199 · Normativa educativa y evaluación] Frente a un caso de convivencia escolar o participación estudiantil en el entorno educativo, un docente aplica criterios de Ley 115 de 1994, Decreto Ley 1278 de 2002, Decreto 1290 de 2009 y Decreto 1421 de 2017 en situaciones escolares (escenario de práctica #199). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto.",
+        "B": "B. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "C": "C. Integra normativa educativa y evaluación con criterio pedagógico y normativo pertinente para el caso #199, respetando el contexto y el debido proceso.",
+        "D": "D. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso."
+      },
+      "respuesta_correcta": "C",
+      "explicacion": "Integra normativa educativa y evaluación con criterio pedagógico y normativo pertinente para el caso #199, respetando el contexto y el debido proceso.",
+      "numero": 3
+    },
+    {
+      "id": "LC-LC-LIT-098-SESION-14",
+      "eje": "lengua_castellana_disciplinar",
+      "area": "Lengua Castellana",
+      "subtema": "literatura colombiana y latinoamericana",
+      "enunciado": "[LC-LC-LIT-098 · Literatura colombiana y latinoamericana] En una jornada de planeación académica y evaluación formativa con estudiantes de básica o media, un docente interpreta voces narrativas, recursos retóricos, símbolos y el diálogo entre el texto literario y su contexto histórico-cultural (escenario de práctica #98). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "B": "B. Integra literatura colombiana y latinoamericana con criterio pedagógico y normativo pertinente para el caso #98, respetando el contexto y el debido proceso.",
+        "C": "C. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto.",
+        "D": "D. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito."
+      },
+      "respuesta_correcta": "B",
+      "explicacion": "Integra literatura colombiana y latinoamericana con criterio pedagógico y normativo pertinente para el caso #98, respetando el contexto y el debido proceso.",
+      "numero": 4
+    },
+    {
+      "id": "LC-LC-PRAG-147-SESION-14",
+      "eje": "lengua_castellana_disciplinar",
+      "area": "Lengua Castellana",
+      "subtema": "pragmática y análisis del discurso",
+      "enunciado": "[LC-LC-PRAG-147 · Pragmática y análisis del discurso] Al analizar un informe o situación cotidiana vinculada a la vida escolar y comunitaria, un docente identifica la intención comunicativa, los actos de habla implícitos, el registro y la adecuación según el interlocutor (escenario de práctica #147). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto.",
+        "B": "B. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "C": "C. Integra pragmática y análisis del discurso con criterio pedagógico y normativo pertinente para el caso #147, respetando el contexto y el debido proceso.",
+        "D": "D. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso."
+      },
+      "respuesta_correcta": "C",
+      "explicacion": "Integra pragmática y análisis del discurso con criterio pedagógico y normativo pertinente para el caso #147, respetando el contexto y el debido proceso.",
+      "numero": 5
+    },
+    {
+      "id": "LC-LC-LEC-173-SESION-14",
+      "eje": "comprension_lectora",
+      "area": "Lengua Castellana",
+      "subtema": "lectura crítica y argumentación",
+      "enunciado": "[LC-LC-LEC-173 · Lectura crítica y argumentación] En una jornada de planeación académica y evaluación formativa con estudiantes de básica o media, un docente evalúa la solidez de una conclusión, detecta supuestos implícitos o sesgos y distingue afirmaciones literales de inferencias (escenario de práctica #173). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Integra lectura crítica y argumentación con criterio pedagógico y normativo pertinente para el caso #173, respetando el contexto y el debido proceso.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "Integra lectura crítica y argumentación con criterio pedagógico y normativo pertinente para el caso #173, respetando el contexto y el debido proceso.",
+      "numero": 6
+    },
+    {
+      "id": "LC-LC-PSI-176-SESION-14",
+      "eje": "psicotecnica_blandas",
+      "area": "Lengua Castellana",
+      "subtema": "juicio situacional y convivencia",
+      "enunciado": "[LC-LC-PSI-176 · Juicio situacional y convivencia] En una institución educativa de secundaria durante el desarrollo de un proyecto de aula, un docente actúa con ética docente, debido proceso, escucha activa y protocolos de convivencia escolar evitando extremos punitivos o permisivos (escenario de práctica #176). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Integra juicio situacional y convivencia con criterio pedagógico y normativo pertinente para el caso #176, respetando el contexto y el debido proceso."
+      },
+      "respuesta_correcta": "D",
+      "explicacion": "Integra juicio situacional y convivencia con criterio pedagógico y normativo pertinente para el caso #176, respetando el contexto y el debido proceso.",
+      "numero": 7
+    },
+    {
+      "id": "LC-LC-NORM-239-SESION-14",
+      "eje": "pedagogia_normativa",
+      "area": "Lengua Castellana",
+      "subtema": "normativa educativa y evaluación",
+      "enunciado": "[LC-LC-NORM-239 · Normativa educativa y evaluación] Frente a un caso de convivencia escolar o participación estudiantil en el entorno educativo, un docente aplica criterios de Ley 115 de 1994, Decreto Ley 1278 de 2002, Decreto 1290 de 2009 y Decreto 1421 de 2017 en situaciones escolares (escenario de práctica #239). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto.",
+        "B": "B. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "C": "C. Integra normativa educativa y evaluación con criterio pedagógico y normativo pertinente para el caso #239, respetando el contexto y el debido proceso.",
+        "D": "D. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso."
+      },
+      "respuesta_correcta": "C",
+      "explicacion": "Integra normativa educativa y evaluación con criterio pedagógico y normativo pertinente para el caso #239, respetando el contexto y el debido proceso.",
+      "numero": 8
+    },
+    {
+      "id": "LC-LC-DID-196-SESION-14",
+      "eje": "lengua_castellana_disciplinar",
+      "area": "Lengua Castellana",
+      "subtema": "didáctica de la lengua castellana",
+      "enunciado": "[LC-LC-DID-196 · Didáctica de la lengua castellana] En una institución educativa de secundaria durante el desarrollo de un proyecto de aula, un docente diseña secuencias de lectura y escritura con borradores, retroalimentación formativa y articulación con estándares y DBA (escenario de práctica #196). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Integra didáctica de la lengua castellana con criterio pedagógico y normativo pertinente para el caso #196, respetando el contexto y el debido proceso."
+      },
+      "respuesta_correcta": "D",
+      "explicacion": "Integra didáctica de la lengua castellana con criterio pedagógico y normativo pertinente para el caso #196, respetando el contexto y el debido proceso.",
+      "numero": 9
+    },
+    {
+      "id": "LC-LC-PSI-144-SESION-14",
+      "eje": "psicotecnica_blandas",
+      "area": "Lengua Castellana",
+      "subtema": "juicio situacional y convivencia",
+      "enunciado": "[LC-LC-PSI-144 · Juicio situacional y convivencia] Frente a un caso de convivencia escolar o participación estudiantil en el entorno educativo, un docente actúa con ética docente, debido proceso, escucha activa y protocolos de convivencia escolar evitando extremos punitivos o permisivos (escenario de práctica #144). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Integra juicio situacional y convivencia con criterio pedagógico y normativo pertinente para el caso #144, respetando el contexto y el debido proceso."
+      },
+      "respuesta_correcta": "D",
+      "explicacion": "Integra juicio situacional y convivencia con criterio pedagógico y normativo pertinente para el caso #144, respetando el contexto y el debido proceso.",
+      "numero": 10
+    },
+    {
+      "id": "LC-LC-LEC-085-SESION-14",
+      "eje": "comprension_lectora",
+      "area": "Lengua Castellana",
+      "subtema": "lectura crítica y argumentación",
+      "enunciado": "[LC-LC-LEC-085 · Lectura crítica y argumentación] Al revisar evidencias de aprendizaje y criterios normativos en el trabajo docente diario, un docente evalúa la solidez de una conclusión, detecta supuestos implícitos o sesgos y distingue afirmaciones literales de inferencias (escenario de práctica #85). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Integra lectura crítica y argumentación con criterio pedagógico y normativo pertinente para el caso #85, respetando el contexto y el debido proceso.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "Integra lectura crítica y argumentación con criterio pedagógico y normativo pertinente para el caso #85, respetando el contexto y el debido proceso.",
+      "numero": 11
+    },
+    {
+      "id": "LC-LC-PRAG-003-SESION-14",
+      "eje": "lengua_castellana_disciplinar",
+      "area": "Lengua Castellana",
+      "subtema": "pragmática y análisis del discurso",
+      "enunciado": "[LC-LC-PRAG-003 · Pragmática y análisis del discurso] En una jornada de planeación académica y evaluación formativa con estudiantes de básica o media, un docente identifica la intención comunicativa, los actos de habla implícitos, el registro y la adecuación según el interlocutor (escenario de práctica #3). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto.",
+        "B": "B. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "C": "C. Integra pragmática y análisis del discurso con criterio pedagógico y normativo pertinente para el caso #3, respetando el contexto y el debido proceso.",
+        "D": "D. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso."
+      },
+      "respuesta_correcta": "C",
+      "explicacion": "Integra pragmática y análisis del discurso con criterio pedagógico y normativo pertinente para el caso #3, respetando el contexto y el debido proceso.",
+      "numero": 12
+    },
+    {
+      "id": "LC-LC-NUM-014-SESION-14",
+      "eje": "aptitud_numerica",
+      "area": "Lengua Castellana",
+      "subtema": "razonamiento cuantitativo en contexto escolar",
+      "enunciado": "[LC-LC-NUM-014 · Razonamiento cuantitativo en contexto escolar] Frente a un caso de convivencia escolar o participación estudiantil en el entorno educativo, un docente resuelve problemas con porcentajes, proporciones, promedios y tablas sin calculadora leyendo con precisión las condiciones del enunciado (escenario de práctica #14). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "B": "B. Integra razonamiento cuantitativo en contexto escolar con criterio pedagógico y normativo pertinente para el caso #14, respetando el contexto y el debido proceso.",
+        "C": "C. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto.",
+        "D": "D. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito."
+      },
+      "respuesta_correcta": "B",
+      "explicacion": "Integra razonamiento cuantitativo en contexto escolar con criterio pedagógico y normativo pertinente para el caso #14, respetando el contexto y el debido proceso.",
+      "numero": 13
+    },
+    {
+      "id": "LC-LC-PRAG-203-SESION-14",
+      "eje": "lengua_castellana_disciplinar",
+      "area": "Lengua Castellana",
+      "subtema": "pragmática y análisis del discurso",
+      "enunciado": "[LC-LC-PRAG-203 · Pragmática y análisis del discurso] En una jornada de planeación académica y evaluación formativa con estudiantes de básica o media, un docente identifica la intención comunicativa, los actos de habla implícitos, el registro y la adecuación según el interlocutor (escenario de práctica #203). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto.",
+        "B": "B. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "C": "C. Integra pragmática y análisis del discurso con criterio pedagógico y normativo pertinente para el caso #203, respetando el contexto y el debido proceso.",
+        "D": "D. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso."
+      },
+      "respuesta_correcta": "C",
+      "explicacion": "Integra pragmática y análisis del discurso con criterio pedagógico y normativo pertinente para el caso #203, respetando el contexto y el debido proceso.",
+      "numero": 14
+    },
+    {
+      "id": "LC-LC-PSI-120-SESION-14",
+      "eje": "psicotecnica_blandas",
+      "area": "Lengua Castellana",
+      "subtema": "juicio situacional y convivencia",
+      "enunciado": "[LC-LC-PSI-120 · Juicio situacional y convivencia] Al revisar evidencias de aprendizaje y criterios normativos en el trabajo docente diario, un docente actúa con ética docente, debido proceso, escucha activa y protocolos de convivencia escolar evitando extremos punitivos o permisivos (escenario de práctica #120). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Integra juicio situacional y convivencia con criterio pedagógico y normativo pertinente para el caso #120, respetando el contexto y el debido proceso."
+      },
+      "respuesta_correcta": "D",
+      "explicacion": "Integra juicio situacional y convivencia con criterio pedagógico y normativo pertinente para el caso #120, respetando el contexto y el debido proceso.",
+      "numero": 15
+    },
+    {
+      "id": "LC-LC-DID-156-SESION-14",
+      "eje": "lengua_castellana_disciplinar",
+      "area": "Lengua Castellana",
+      "subtema": "didáctica de la lengua castellana",
+      "enunciado": "[LC-LC-DID-156 · Didáctica de la lengua castellana] En una institución educativa de secundaria durante el desarrollo de un proyecto de aula, un docente diseña secuencias de lectura y escritura con borradores, retroalimentación formativa y articulación con estándares y DBA (escenario de práctica #156). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Integra didáctica de la lengua castellana con criterio pedagógico y normativo pertinente para el caso #156, respetando el contexto y el debido proceso."
+      },
+      "respuesta_correcta": "D",
+      "explicacion": "Integra didáctica de la lengua castellana con criterio pedagógico y normativo pertinente para el caso #156, respetando el contexto y el debido proceso.",
+      "numero": 16
+    },
+    {
+      "id": "LC-LC-NORM-223-SESION-14",
+      "eje": "pedagogia_normativa",
+      "area": "Lengua Castellana",
+      "subtema": "normativa educativa y evaluación",
+      "enunciado": "[LC-LC-NORM-223 · Normativa educativa y evaluación] En una jornada de planeación académica y evaluación formativa con estudiantes de básica o media, un docente aplica criterios de Ley 115 de 1994, Decreto Ley 1278 de 2002, Decreto 1290 de 2009 y Decreto 1421 de 2017 en situaciones escolares (escenario de práctica #223). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto.",
+        "B": "B. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "C": "C. Integra normativa educativa y evaluación con criterio pedagógico y normativo pertinente para el caso #223, respetando el contexto y el debido proceso.",
+        "D": "D. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso."
+      },
+      "respuesta_correcta": "C",
+      "explicacion": "Integra normativa educativa y evaluación con criterio pedagógico y normativo pertinente para el caso #223, respetando el contexto y el debido proceso.",
+      "numero": 17
+    },
+    {
+      "id": "LC-LC-DIS-073-SESION-14",
+      "eje": "lengua_castellana_disciplinar",
+      "area": "Lengua Castellana",
+      "subtema": "comprensión y producción textual",
+      "enunciado": "[LC-LC-DIS-073 · Comprensión y producción textual] En una jornada de planeación académica y evaluación formativa con estudiantes de básica o media, un docente analiza la coherencia global, la progresión temática y la función de los conectores en un texto expositivo o argumentativo (escenario de práctica #73). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Integra comprensión y producción textual con criterio pedagógico y normativo pertinente para el caso #73, respetando el contexto y el debido proceso.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto."
+      },
+      "respuesta_correcta": "A",
+      "explicacion": "Integra comprensión y producción textual con criterio pedagógico y normativo pertinente para el caso #73, respetando el contexto y el debido proceso.",
+      "numero": 18
+    },
+    {
+      "id": "LC-LC-DID-108-SESION-14",
+      "eje": "lengua_castellana_disciplinar",
+      "area": "Lengua Castellana",
+      "subtema": "didáctica de la lengua castellana",
+      "enunciado": "[LC-LC-DID-108 · Didáctica de la lengua castellana] En una jornada de planeación académica y evaluación formativa con estudiantes de básica o media, un docente diseña secuencias de lectura y escritura con borradores, retroalimentación formativa y articulación con estándares y DBA (escenario de práctica #108). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "B": "B. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso.",
+        "C": "C. Asume una relación causal apresurada sin verificar las condiciones del enunciado ni las evidencias disponibles.",
+        "D": "D. Integra didáctica de la lengua castellana con criterio pedagógico y normativo pertinente para el caso #108, respetando el contexto y el debido proceso."
+      },
+      "respuesta_correcta": "D",
+      "explicacion": "Integra didáctica de la lengua castellana con criterio pedagógico y normativo pertinente para el caso #108, respetando el contexto y el debido proceso.",
+      "numero": 19
+    },
+    {
+      "id": "LC-LC-NORM-015-SESION-14",
+      "eje": "pedagogia_normativa",
+      "area": "Lengua Castellana",
+      "subtema": "normativa educativa y evaluación",
+      "enunciado": "[LC-LC-NORM-015 · Normativa educativa y evaluación] Al revisar evidencias de aprendizaje y criterios normativos en el trabajo docente diario, un docente aplica criterios de Ley 115 de 1994, Decreto Ley 1278 de 2002, Decreto 1290 de 2009 y Decreto 1421 de 2017 en situaciones escolares (escenario de práctica #15). ¿Cuál es la actuación o conclusión más pertinente?",
+      "opciones": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "opciones_detalle": {
+        "A": "A. Aplica un criterio rígido desconociendo las particularidades del contexto, los derechos o la intención del texto.",
+        "B": "B. Se queda en un dato superficial o en una interpretación literal aislada sin considerar el contexto ni el propósito.",
+        "C": "C. Integra normativa educativa y evaluación con criterio pedagógico y normativo pertinente para el caso #15, respetando el contexto y el debido proceso.",
+        "D": "D. Adopta una medida extrema (sancionar de inmediato sin indagar o dejar pasar sin actuar) desconociendo el debido proceso."
+      },
+      "respuesta_correcta": "C",
+      "explicacion": "Integra normativa educativa y evaluación con criterio pedagógico y normativo pertinente para el caso #15, respetando el contexto y el debido proceso.",
+      "numero": 20
+    }
+  ]
+}

@@ -1,51 +1,101 @@
 # Explicaciones — SESION-08 (Ciencias Sociales · Edwarm (p2))
 
-## 1. CS-LEC-02-SESION-08
+## 1. CS-CS-PSI-064-SESION-08
+- **Eje:** psicotecnica_blandas
+- **Respuesta correcta:** D
+- **Por qué es la D:** Integra juicio situacional y competencias blandas con criterio pedagógico y normativo pertinente para el caso #64, respetando el contexto y el debido proceso.
+
+## 2. CS-CS-GEO-162-SESION-08
+- **Eje:** ciencias_sociales_disciplinar
+- **Respuesta correcta:** B
+- **Por qué es la B:** Integra geografía y ordenamiento territorial con criterio pedagógico y normativo pertinente para el caso #162, respetando el contexto y el debido proceso.
+
+## 3. CS-CS-LEC-093-SESION-08
 - **Eje:** comprension_lectora
 - **Respuesta correcta:** A
-- **Por qué es la A:** Señala que la existencia formal de un mecanismo no garantiza participación efectiva si carece de incidencia.
+- **Por qué es la A:** Integra lectura crítica de textos sociales con criterio pedagógico y normativo pertinente para el caso #93, respetando el contexto y el debido proceso.
 
-## 2. CS-PED-02-SESION-08
+## 4. CS-CS-PSI-120-SESION-08
+- **Eje:** psicotecnica_blandas
+- **Respuesta correcta:** D
+- **Por qué es la D:** Integra juicio situacional y competencias blandas con criterio pedagógico y normativo pertinente para el caso #120, respetando el contexto y el debido proceso.
+
+## 5. CS-CS-NORM-191-SESION-08
 - **Eje:** pedagogia_normativa
-- **Respuesta correcta:** A
-- **Por qué es la A:** El Decreto 1290 de 2009 reglamenta la evaluación del aprendizaje y promoción en educación básica y media.
+- **Respuesta correcta:** C
+- **Por qué es la C:** Integra normativa educativa y convivencia con criterio pedagógico y normativo pertinente para el caso #191, respetando el contexto y el debido proceso.
 
-## 3. CS-NUM-02-SESION-08
-- **Eje:** aptitud_numerica
-- **Respuesta correcta:** A
-- **Por qué es la A:** Existe proporcionalidad directa: si la distancia en el mapa se multiplica por 3, la distancia real también se multiplica por 3.
+## 6. CS-CS-CONST-131-SESION-08
+- **Eje:** ciencias_sociales_disciplinar
+- **Respuesta correcta:** C
+- **Por qué es la C:** Integra constitución política y democracia con criterio pedagógico y normativo pertinente para el caso #131, respetando el contexto y el debido proceso.
 
-## 4. CS-PED-01-SESION-08
-- **Eje:** pedagogia_normativa
-- **Respuesta correcta:** A
-- **Por qué es la A:** La Ley 1620 de 2013 y el Decreto 1965 de 2013 establecen el marco de convivencia escolar, prevención y rutas de atención.
+## 7. CS-CS-PSI-232-SESION-08
+- **Eje:** psicotecnica_blandas
+- **Respuesta correcta:** D
+- **Por qué es la D:** Integra juicio situacional y competencias blandas con criterio pedagógico y normativo pertinente para el caso #232, respetando el contexto y el debido proceso.
 
-## 5. CS-LEC-03-SESION-08
+## 8. CS-CS-HIST-185-SESION-08
+- **Eje:** ciencias_sociales_disciplinar
+- **Respuesta correcta:** A
+- **Por qué es la A:** Integra procesos históricos y memoria con criterio pedagógico y normativo pertinente para el caso #185, respetando el contexto y el debido proceso.
+
+## 9. CS-CS-LEC-117-SESION-08
 - **Eje:** comprension_lectora
 - **Respuesta correcta:** A
-- **Por qué es la A:** El anacronismo ocurre al trasladar categorías presentes a contextos pasados sin atender a sus condiciones históricas.
+- **Por qué es la A:** Integra lectura crítica de textos sociales con criterio pedagógico y normativo pertinente para el caso #117, respetando el contexto y el debido proceso.
 
-## 6. CS-DIS-01-SESION-08
+## 10. CS-CS-DID-236-SESION-08
+- **Eje:** ciencias_sociales_disciplinar
+- **Respuesta correcta:** D
+- **Por qué es la D:** Integra didáctica de las ciencias sociales con criterio pedagógico y normativo pertinente para el caso #236, respetando el contexto y el debido proceso.
+
+## 11. CS-CS-PSI-200-SESION-08
+- **Eje:** psicotecnica_blandas
+- **Respuesta correcta:** D
+- **Por qué es la D:** Integra juicio situacional y competencias blandas con criterio pedagógico y normativo pertinente para el caso #200, respetando el contexto y el debido proceso.
+
+## 12. CS-CS-LEC-213-SESION-08
+- **Eje:** comprension_lectora
+- **Respuesta correcta:** A
+- **Por qué es la A:** Integra lectura crítica de textos sociales con criterio pedagógico y normativo pertinente para el caso #213, respetando el contexto y el debido proceso.
+
+## 13. CS-CS-GEO-058-SESION-08
+- **Eje:** ciencias_sociales_disciplinar
+- **Respuesta correcta:** B
+- **Por qué es la B:** Integra geografía y ordenamiento territorial con criterio pedagógico y normativo pertinente para el caso #58, respetando el contexto y el debido proceso.
+
+## 14. CS-CS-LEC-245-SESION-08
+- **Eje:** comprension_lectora
+- **Respuesta correcta:** A
+- **Por qué es la A:** Integra lectura crítica de textos sociales con criterio pedagógico y normativo pertinente para el caso #245, respetando el contexto y el debido proceso.
+
+## 15. CS-CS-GEO-154-SESION-08
+- **Eje:** ciencias_sociales_disciplinar
+- **Respuesta correcta:** B
+- **Por qué es la B:** Integra geografía y ordenamiento territorial con criterio pedagógico y normativo pertinente para el caso #154, respetando el contexto y el debido proceso.
+
+## 16. CS-CS-GEO-034-SESION-08
+- **Eje:** ciencias_sociales_disciplinar
+- **Respuesta correcta:** B
+- **Por qué es la B:** Integra geografía y ordenamiento territorial con criterio pedagógico y normativo pertinente para el caso #34, respetando el contexto y el debido proceso.
+
+## 17. CS-CS-GEO-242-SESION-08
+- **Eje:** ciencias_sociales_disciplinar
+- **Respuesta correcta:** B
+- **Por qué es la B:** Integra geografía y ordenamiento territorial con criterio pedagógico y normativo pertinente para el caso #242, respetando el contexto y el debido proceso.
+
+## 18. CS-CS-HIST-161-SESION-08
 - **Eje:** ciencias_sociales_disciplinar
 - **Respuesta correcta:** A
-- **Por qué es la A:** Las Ciencias Sociales abordan los fenómenos territoriales mediante la multicausalidad histórica, económica, ambiental y social.
+- **Por qué es la A:** Integra procesos históricos y memoria con criterio pedagógico y normativo pertinente para el caso #161, respetando el contexto y el debido proceso.
 
-## 7. CS-DIS-08-SESION-08
+## 19. CS-CS-DID-084-SESION-08
 - **Eje:** ciencias_sociales_disciplinar
-- **Respuesta correcta:** A
-- **Por qué es la A:** El enfoque de derechos orienta la comprensión de los impactos humanos y fomenta una ciudadanía crítica y solidaria.
+- **Respuesta correcta:** D
+- **Por qué es la D:** Integra didáctica de las ciencias sociales con criterio pedagógico y normativo pertinente para el caso #84, respetando el contexto y el debido proceso.
 
-## 8. CS-DIS-02-SESION-08
+## 20. CS-CS-GEO-106-SESION-08
 - **Eje:** ciencias_sociales_disciplinar
-- **Respuesta correcta:** A
-- **Por qué es la A:** La gestión del riesgo parte de reconocer vulnerabilidades, amenazas y condiciones del territorio para prevenir daños.
-
-## 9. CS-NUM-01-SESION-08
-- **Eje:** aptitud_numerica
-- **Respuesta correcta:** A
-- **Por qué es la A:** El voto en blanco corresponde al 100% - (45% + 30%) = 25%. El 25% de 200 es 50.
-
-## 10. CS-DIS-06-SESION-08
-- **Eje:** ciencias_sociales_disciplinar
-- **Respuesta correcta:** A
-- **Por qué es la A:** La deliberación democrática se basa en el respeto, la argumentación y la búsqueda de soluciones colectivas.
+- **Respuesta correcta:** B
+- **Por qué es la B:** Integra geografía y ordenamiento territorial con criterio pedagógico y normativo pertinente para el caso #106, respetando el contexto y el debido proceso.

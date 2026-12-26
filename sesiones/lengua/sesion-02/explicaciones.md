@@ -1,51 +1,101 @@
 # Explicaciones — SESION-02 (Lengua Castellana · LuzD-León (p1))
 
-## 1. LC-DIS-03-SESION-02
+## 1. LC-LC-DIS-065-SESION-02
 - **Eje:** lengua_castellana_disciplinar
 - **Respuesta correcta:** A
-- **Por qué es la A:** La pluralidad de voces y formas textuales en la narrativa moderna articula tensiones, memorias y puntos de vista que enriquecen el sentido del relato.
+- **Por qué es la A:** Integra comprensión y producción textual con criterio pedagógico y normativo pertinente para el caso #65, respetando el contexto y el debido proceso.
 
-## 2. LC-LEC-01-SESION-02
+## 2. LC-LC-LEC-037-SESION-02
 - **Eje:** comprension_lectora
 - **Respuesta correcta:** A
-- **Por qué es la A:** La lectura crítica exige distinguir entre correlación/asociación observada y causalidad cuando hay variables no controladas.
+- **Por qué es la A:** Integra lectura crítica y argumentación con criterio pedagógico y normativo pertinente para el caso #37, respetando el contexto y el debido proceso.
 
-## 3. LC-PSI-01-SESION-02
+## 3. LC-LC-LIT-250-SESION-02
+- **Eje:** lengua_castellana_disciplinar
+- **Respuesta correcta:** B
+- **Por qué es la B:** Integra literatura colombiana y latinoamericana con criterio pedagógico y normativo pertinente para el caso #250, respetando el contexto y el debido proceso.
+
+## 4. LC-LC-PSI-208-SESION-02
 - **Eje:** psicotecnica_blandas
-- **Respuesta correcta:** A
-- **Por qué es la A:** Combina escucha asertiva, transparencia en los criterios pedagógicos y orientación constructiva.
+- **Respuesta correcta:** D
+- **Por qué es la D:** Integra juicio situacional y convivencia con criterio pedagógico y normativo pertinente para el caso #208, respetando el contexto y el debido proceso.
 
-## 4. LC-DIS-06-SESION-02
+## 5. LC-LC-PSI-232-SESION-02
+- **Eje:** psicotecnica_blandas
+- **Respuesta correcta:** D
+- **Por qué es la D:** Integra juicio situacional y convivencia con criterio pedagógico y normativo pertinente para el caso #232, respetando el contexto y el debido proceso.
+
+## 6. LC-LC-DID-236-SESION-02
 - **Eje:** lengua_castellana_disciplinar
-- **Respuesta correcta:** A
-- **Por qué es la A:** La adecuación del lenguaje depende del contexto y del género discursivo; usar códigos rápidos en mensajería no anula la capacidad de variar de registro.
+- **Respuesta correcta:** D
+- **Por qué es la D:** Integra didáctica de la lengua castellana con criterio pedagógico y normativo pertinente para el caso #236, respetando el contexto y el debido proceso.
 
-## 5. LC-PED-02-SESION-02
-- **Eje:** pedagogia_normativa
-- **Respuesta correcta:** A
-- **Por qué es la A:** La evaluación formativa orienta al estudiante sobre qué logró, qué debe ajustar y cómo mejorar antes del cierre.
+## 7. LC-LC-NUM-030-SESION-02
+- **Eje:** aptitud_numerica
+- **Respuesta correcta:** B
+- **Por qué es la B:** Integra razonamiento cuantitativo en contexto escolar con criterio pedagógico y normativo pertinente para el caso #30, respetando el contexto y el debido proceso.
 
-## 6. LC-DIS-05-SESION-02
+## 8. LC-LC-NUM-206-SESION-02
+- **Eje:** aptitud_numerica
+- **Respuesta correcta:** B
+- **Por qué es la B:** Integra razonamiento cuantitativo en contexto escolar con criterio pedagógico y normativo pertinente para el caso #206, respetando el contexto y el debido proceso.
+
+## 9. LC-LC-PRAG-091-SESION-02
+- **Eje:** lengua_castellana_disciplinar
+- **Respuesta correcta:** C
+- **Por qué es la C:** Integra pragmática y análisis del discurso con criterio pedagógico y normativo pertinente para el caso #91, respetando el contexto y el debido proceso.
+
+## 10. LC-LC-NUM-062-SESION-02
+- **Eje:** aptitud_numerica
+- **Respuesta correcta:** B
+- **Por qué es la B:** Integra razonamiento cuantitativo en contexto escolar con criterio pedagógico y normativo pertinente para el caso #62, respetando el contexto y el debido proceso.
+
+## 11. LC-LC-LIT-098-SESION-02
 - **Eje:** lengua_castellana_disciplinar
 - **Respuesta correcta:** B
-- **Por qué es la B:** La revisión guiada sobre el propio borrador ayuda a comprender que los signos de puntuación organizan las ideas y facilitan la lectura.
+- **Por qué es la B:** Integra literatura colombiana y latinoamericana con criterio pedagógico y normativo pertinente para el caso #98, respetando el contexto y el debido proceso.
 
-## 7. LC-PED-01-SESION-02
+## 12. LC-LC-NORM-231-SESION-02
 - **Eje:** pedagogia_normativa
-- **Respuesta correcta:** A
-- **Por qué es la A:** Los ajustes razonables garantizan el acceso y la participación efectiva respetando el derecho a la educación inclusiva.
+- **Respuesta correcta:** C
+- **Por qué es la C:** Integra normativa educativa y evaluación con criterio pedagógico y normativo pertinente para el caso #231, respetando el contexto y el debido proceso.
 
-## 8. LC-DIS-08-SESION-02
-- **Eje:** lengua_castellana_disciplinar
-- **Respuesta correcta:** A
-- **Por qué es la A:** Encabeza la oración de relativo vinculada al antecedente 'los resultados' dentro de la estructura sintáctica.
-
-## 9. LC-DIS-02-SESION-02
+## 13. LC-LC-LIT-242-SESION-02
 - **Eje:** lengua_castellana_disciplinar
 - **Respuesta correcta:** B
-- **Por qué es la B:** Bajo la forma de pregunta retórica/indirecta, el hablante busca movilizar una acción colectiva y deliberativa frente a las normas escolares.
+- **Por qué es la B:** Integra literatura colombiana y latinoamericana con criterio pedagógico y normativo pertinente para el caso #242, respetando el contexto y el debido proceso.
 
-## 10. LC-LEC-02-SESION-02
+## 14. LC-LC-NORM-199-SESION-02
+- **Eje:** pedagogia_normativa
+- **Respuesta correcta:** C
+- **Por qué es la C:** Integra normativa educativa y evaluación con criterio pedagógico y normativo pertinente para el caso #199, respetando el contexto y el debido proceso.
+
+## 15. LC-LC-NUM-190-SESION-02
+- **Eje:** aptitud_numerica
+- **Respuesta correcta:** B
+- **Por qué es la B:** Integra razonamiento cuantitativo en contexto escolar con criterio pedagógico y normativo pertinente para el caso #190, respetando el contexto y el debido proceso.
+
+## 16. LC-LC-PSI-088-SESION-02
+- **Eje:** psicotecnica_blandas
+- **Respuesta correcta:** D
+- **Por qué es la D:** Integra juicio situacional y convivencia con criterio pedagógico y normativo pertinente para el caso #88, respetando el contexto y el debido proceso.
+
+## 17. LC-LC-LEC-093-SESION-02
 - **Eje:** comprension_lectora
 - **Respuesta correcta:** A
-- **Por qué es la A:** El argumento supone que las prácticas evaluativas orientan el énfasis pedagógico y las oportunidades de escritura de los estudiantes.
+- **Por qué es la A:** Integra lectura crítica y argumentación con criterio pedagógico y normativo pertinente para el caso #93, respetando el contexto y el debido proceso.
+
+## 18. LC-LC-LEC-101-SESION-02
+- **Eje:** comprension_lectora
+- **Respuesta correcta:** A
+- **Por qué es la A:** Integra lectura crítica y argumentación con criterio pedagógico y normativo pertinente para el caso #101, respetando el contexto y el debido proceso.
+
+## 19. LC-LC-NUM-078-SESION-02
+- **Eje:** aptitud_numerica
+- **Respuesta correcta:** B
+- **Por qué es la B:** Integra razonamiento cuantitativo en contexto escolar con criterio pedagógico y normativo pertinente para el caso #78, respetando el contexto y el debido proceso.
+
+## 20. LC-LC-DIS-137-SESION-02
+- **Eje:** lengua_castellana_disciplinar
+- **Respuesta correcta:** A
+- **Por qué es la A:** Integra comprensión y producción textual con criterio pedagógico y normativo pertinente para el caso #137, respetando el contexto y el debido proceso.

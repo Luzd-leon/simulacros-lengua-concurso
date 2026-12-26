@@ -1,51 +1,101 @@
 # Explicaciones — SESION-04 (Ciencias Sociales · Edwarm (p2))
 
-## 1. CS-DIS-06-SESION-04
-- **Eje:** ciencias_sociales_disciplinar
-- **Respuesta correcta:** A
-- **Por qué es la A:** La deliberación democrática se basa en el respeto, la argumentación y la búsqueda de soluciones colectivas.
-
-## 2. CS-PSI-01-SESION-04
+## 1. CS-CS-PSI-232-SESION-04
 - **Eje:** psicotecnica_blandas
-- **Respuesta correcta:** A
-- **Por qué es la A:** Privilegia la regulación pacífica, la escucha, el debido proceso y la convivencia escolar.
+- **Respuesta correcta:** D
+- **Por qué es la D:** Integra juicio situacional y competencias blandas con criterio pedagógico y normativo pertinente para el caso #232, respetando el contexto y el debido proceso.
 
-## 3. CS-PED-03-SESION-04
-- **Eje:** pedagogia_normativa
-- **Respuesta correcta:** A
-- **Por qué es la A:** El enfoque inclusivo y el PIAR buscan eliminar barreras mediante ajustes razonables pertinentes.
-
-## 4. CS-DIS-03-SESION-04
+## 2. CS-CS-HIST-081-SESION-04
 - **Eje:** ciencias_sociales_disciplinar
 - **Respuesta correcta:** A
-- **Por qué es la A:** La democracia participativa promueve la deliberación pública, el control social y la intervención ciudadana en decisiones colectivas.
+- **Por qué es la A:** Integra procesos históricos y memoria con criterio pedagógico y normativo pertinente para el caso #81, respetando el contexto y el debido proceso.
 
-## 5. CS-NUM-01-SESION-04
-- **Eje:** aptitud_numerica
-- **Respuesta correcta:** A
-- **Por qué es la A:** El voto en blanco corresponde al 100% - (45% + 30%) = 25%. El 25% de 200 es 50.
-
-## 6. CS-DIS-01-SESION-04
+## 3. CS-CS-DID-036-SESION-04
 - **Eje:** ciencias_sociales_disciplinar
-- **Respuesta correcta:** A
-- **Por qué es la A:** Las Ciencias Sociales abordan los fenómenos territoriales mediante la multicausalidad histórica, económica, ambiental y social.
+- **Respuesta correcta:** D
+- **Por qué es la D:** Integra didáctica de las ciencias sociales con criterio pedagógico y normativo pertinente para el caso #36, respetando el contexto y el debido proceso.
 
-## 7. CS-DIS-05-SESION-04
+## 4. CS-CS-DID-172-SESION-04
 - **Eje:** ciencias_sociales_disciplinar
-- **Respuesta correcta:** A
-- **Por qué es la A:** Los procesos de integración económica generan efectos desiguales según la capacidad productiva y las condiciones institucionales de cada territorio.
+- **Respuesta correcta:** D
+- **Por qué es la D:** Integra didáctica de las ciencias sociales con criterio pedagógico y normativo pertinente para el caso #172, respetando el contexto y el debido proceso.
 
-## 8. CS-PED-01-SESION-04
-- **Eje:** pedagogia_normativa
-- **Respuesta correcta:** A
-- **Por qué es la A:** La Ley 1620 de 2013 y el Decreto 1965 de 2013 establecen el marco de convivencia escolar, prevención y rutas de atención.
+## 5. CS-CS-GEO-186-SESION-04
+- **Eje:** ciencias_sociales_disciplinar
+- **Respuesta correcta:** B
+- **Por qué es la B:** Integra geografía y ordenamiento territorial con criterio pedagógico y normativo pertinente para el caso #186, respetando el contexto y el debido proceso.
 
-## 9. CS-PED-02-SESION-04
-- **Eje:** pedagogia_normativa
-- **Respuesta correcta:** A
-- **Por qué es la A:** El Decreto 1290 de 2009 reglamenta la evaluación del aprendizaje y promoción en educación básica y media.
-
-## 10. CS-LEC-02-SESION-04
+## 6. CS-CS-LEC-005-SESION-04
 - **Eje:** comprension_lectora
 - **Respuesta correcta:** A
-- **Por qué es la A:** Señala que la existencia formal de un mecanismo no garantiza participación efectiva si carece de incidencia.
+- **Por qué es la A:** Integra lectura crítica de textos sociales con criterio pedagógico y normativo pertinente para el caso #5, respetando el contexto y el debido proceso.
+
+## 7. CS-CS-CONST-051-SESION-04
+- **Eje:** ciencias_sociales_disciplinar
+- **Respuesta correcta:** C
+- **Por qué es la C:** Integra constitución política y democracia con criterio pedagógico y normativo pertinente para el caso #51, respetando el contexto y el debido proceso.
+
+## 8. CS-CS-NUM-126-SESION-04
+- **Eje:** aptitud_numerica
+- **Respuesta correcta:** B
+- **Por qué es la B:** Integra razonamiento cuantitativo y datos sociales con criterio pedagógico y normativo pertinente para el caso #126, respetando el contexto y el debido proceso.
+
+## 9. CS-CS-NUM-110-SESION-04
+- **Eje:** aptitud_numerica
+- **Respuesta correcta:** B
+- **Por qué es la B:** Integra razonamiento cuantitativo y datos sociales con criterio pedagógico y normativo pertinente para el caso #110, respetando el contexto y el debido proceso.
+
+## 10. CS-CS-LEC-125-SESION-04
+- **Eje:** comprension_lectora
+- **Respuesta correcta:** A
+- **Por qué es la A:** Integra lectura crítica de textos sociales con criterio pedagógico y normativo pertinente para el caso #125, respetando el contexto y el debido proceso.
+
+## 11. CS-CS-GEO-026-SESION-04
+- **Eje:** ciencias_sociales_disciplinar
+- **Respuesta correcta:** B
+- **Por qué es la B:** Integra geografía y ordenamiento territorial con criterio pedagógico y normativo pertinente para el caso #26, respetando el contexto y el debido proceso.
+
+## 12. CS-CS-CONST-235-SESION-04
+- **Eje:** ciencias_sociales_disciplinar
+- **Respuesta correcta:** C
+- **Por qué es la C:** Integra constitución política y democracia con criterio pedagógico y normativo pertinente para el caso #235, respetando el contexto y el debido proceso.
+
+## 13. CS-CS-PSI-120-SESION-04
+- **Eje:** psicotecnica_blandas
+- **Respuesta correcta:** D
+- **Por qué es la D:** Integra juicio situacional y competencias blandas con criterio pedagógico y normativo pertinente para el caso #120, respetando el contexto y el debido proceso.
+
+## 14. CS-CS-PSI-240-SESION-04
+- **Eje:** psicotecnica_blandas
+- **Respuesta correcta:** D
+- **Por qué es la D:** Integra juicio situacional y competencias blandas con criterio pedagógico y normativo pertinente para el caso #240, respetando el contexto y el debido proceso.
+
+## 15. CS-CS-NORM-143-SESION-04
+- **Eje:** pedagogia_normativa
+- **Respuesta correcta:** C
+- **Por qué es la C:** Integra normativa educativa y convivencia con criterio pedagógico y normativo pertinente para el caso #143, respetando el contexto y el debido proceso.
+
+## 16. CS-CS-DID-044-SESION-04
+- **Eje:** ciencias_sociales_disciplinar
+- **Respuesta correcta:** D
+- **Por qué es la D:** Integra didáctica de las ciencias sociales con criterio pedagógico y normativo pertinente para el caso #44, respetando el contexto y el debido proceso.
+
+## 17. CS-CS-LEC-221-SESION-04
+- **Eje:** comprension_lectora
+- **Respuesta correcta:** A
+- **Por qué es la A:** Integra lectura crítica de textos sociales con criterio pedagógico y normativo pertinente para el caso #221, respetando el contexto y el debido proceso.
+
+## 18. CS-CS-DID-220-SESION-04
+- **Eje:** ciencias_sociales_disciplinar
+- **Respuesta correcta:** D
+- **Por qué es la D:** Integra didáctica de las ciencias sociales con criterio pedagógico y normativo pertinente para el caso #220, respetando el contexto y el debido proceso.
+
+## 19. CS-CS-HIST-041-SESION-04
+- **Eje:** ciencias_sociales_disciplinar
+- **Respuesta correcta:** A
+- **Por qué es la A:** Integra procesos históricos y memoria con criterio pedagógico y normativo pertinente para el caso #41, respetando el contexto y el debido proceso.
+
+## 20. CS-CS-HIST-057-SESION-04
+- **Eje:** ciencias_sociales_disciplinar
+- **Respuesta correcta:** A
+- **Por qué es la A:** Integra procesos históricos y memoria con criterio pedagógico y normativo pertinente para el caso #57, respetando el contexto y el debido proceso.
