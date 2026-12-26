@@ -741,3 +741,30 @@ html[data-dispositivo="pc"] .content { padding: 1.6rem; max-width: 1060px; }
     padding: 0.35rem 0.25rem;
   }
 }
+
+
+/* Fix definitivo contra recorte de texto en tarjetas y ruta de estudio */
+.app-shell,
+.main-col,
+.content,
+.vista,
+.card-panel,
+.ruta-estudio-box {
+  min-width: 0 !important;
+  max-width: 100% !important;
+}
+
+.ruta-estudio-box {
+  overflow: visible !important;
+}
+
+.ruta-estudio-titulo,
+.ruta-estudio-desc {
+  display: block !important;
+  width: 100% !important;
+  white-space: normal !important;
+  overflow: visible !important;
+  text-overflow: clip !important;
+  overflow-wrap: anywhere !important;
+  word-break: break-word !important;
+}
