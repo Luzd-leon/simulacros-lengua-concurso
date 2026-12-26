@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Concurso Docente · Lengua Castellana y Ciencias Sociales</title>
-  <link rel="stylesheet" href="css/estilos.css?v=clean1" />
+  <link rel="stylesheet" href="css/estilos.css?v=banco1" />
 </head>
 <body>
   <div class="app-shell">
@@ -38,6 +38,7 @@
       <nav class="nav-group">
         <div class="nav-label">NORMATIVA Y CRITERIO</div>
         <button class="nav-item" data-vista="normativa" type="button">📜 Normativa clave y casos</button>
+              <button class="nav-item" data-vista="banco" type="button">🗂️ Banco de preguntas</button>
       </nav>
 
       <div class="sidebar-stats">
@@ -83,6 +84,7 @@
             <div class="hero-actions">
               <button id="btn-ir-simulacro" class="btn-morado" type="button">Empezar sesión ahora</button>
               <button id="btn-ir-normativa" class="btn-borde" type="button">Ver normativa clave</button>
+              <button id="btn-ir-banco" class="btn-borde" type="button">Explorar banco de preguntas</button>
             </div>
           </article>
 
@@ -235,6 +237,50 @@
             </div>
           </div>
         </section>
+      
+        <!-- VISTA BANCO DE PREGUNTAS -->
+        <section id="vista-banco" class="vista">
+          <div class="card-panel">
+            <div class="flex-between">
+              <div>
+                <h2>Explorador y verificador del banco de preguntas</h2>
+                <p id="resumen-banco" class="texto-muted">Cargando inventario del banco...</p>
+              </div>
+              <button id="btn-recargar-banco" class="btn-borde" type="button">Actualizar inventario</button>
+            </div>
+
+            <div class="grid-controles" style="margin-top: 1rem;">
+              <label class="campo">
+                <span>Área del banco</span>
+                <select id="select-area-banco">
+                  <option value="todas">Todas (Lengua Castellana y Ciencias Sociales)</option>
+                  <option value="lengua">Lengua Castellana (LuzD-León)</option>
+                  <option value="sociales">Ciencias Sociales (Edwarm)</option>
+                </select>
+              </label>
+
+              <label class="campo">
+                <span>Estamento / Eje</span>
+                <select id="select-eje-banco">
+                  <option value="all">Todos los estamentos</option>
+                  <option value="lengua_castellana_disciplinar">Lengua Castellana (Disciplinar)</option>
+                  <option value="ciencias_sociales_disciplinar">Ciencias Sociales (Disciplinar)</option>
+                  <option value="comprension_lectora">Lectura crítica</option>
+                  <option value="aptitud_numerica">Razonamiento cuantitativo</option>
+                  <option value="pedagogia_normativa">Pedagogía y normativa</option>
+                  <option value="psicotecnica_blandas">Psicotécnica / Blandas</option>
+                </select>
+              </label>
+
+              <label class="campo">
+                <span>Buscar palabra clave</span>
+                <input id="input-buscar-banco" class="input-texto" type="search" placeholder="Ej. Ley 1620, porcentajes, tesis..." />
+              </label>
+            </div>
+          </div>
+
+          <div id="lista-banco" class="lista-preguntas"></div>
+        </section>
       </main>
 
       <footer class="footer">
@@ -268,7 +314,7 @@
     </div>
   </div>
 
-  <script src="js/app.js?v=clean1"></script>
+  <script src="js/app.js?v=banco1"></script>
   <!-- Animación retro al fallar: bebé sentado llorando -->
   <div id="llanto-error" class="toast-llanto oculto" role="status" aria-live="polite">
     <div class="escenario-llanto">

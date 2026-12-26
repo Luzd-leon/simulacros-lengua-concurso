@@ -98,7 +98,7 @@ function mostrarVista(vistaId) {
   document.querySelectorAll('.nav-item[data-vista="' + vistaId + '"]').forEach((b) => b.classList.add("activa"));
   const sidebar = document.getElementById("sidebar");
   if (sidebar) sidebar.classList.remove("abierta");
-  if (vistaId === "tablero") renderizarTablero();
+  if (vistaId === "tablero") renderizarTablero();`n  if (vistaId === "banco") cargarInventarioBanco();
 }
 
 function clasificarEje(preg) {
@@ -489,6 +489,25 @@ document.addEventListener("DOMContentLoaded", () => {
     btnIrNorm.addEventListener("click", () => mostrarVista("normativa"));
   }
 
+  const btnIrBanco = document.getElementById("btn-ir-banco");
+  if (btnIrBanco) {
+    btnIrBanco.addEventListener("click", () => {
+      mostrarVista("banco");
+      cargarInventarioBanco();
+    });
+  }
+
+  const btnRecBanco = document.getElementById("btn-recargar-banco");
+  if (btnRecBanco) btnRecBanco.addEventListener("click", cargarInventarioBanco);
+
+  ["select-area-banco", "select-eje-banco"].forEach((id) => {
+    const el = document.getElementById(id);
+    if (el) el.addEventListener("change", renderizarListaBanco);
+  });
+
+  const inpBus = document.getElementById("input-buscar-banco");
+  if (inpBus) inpBus.addEventListener("input", renderizarListaBanco);
+
   const btnCargar = document.getElementById("btn-cargar");
   if (btnCargar) btnCargar.addEventListener("click", cargarSesion);
 
@@ -542,4 +561,105 @@ function barajarLista(arr) {
     copia[j] = tmp;
   }
   return copia;
+}
+
+let itemsBancoCache = [];
+
+async function cargarInventarioBanco() {
+  const resumen = document.getElementById("resumen-banco");
+  const lista = document.getElementById("lista-banco");
+  if (!resumen || !lista) return;
+
+  resumen.textContent = "Verificando preguntas en banco_preguntas/...";
+
+  const fuentes = [
+    { carpeta: "lengua", areaLabel: "Lengua Castellana", archivo: "../banco_preguntas/banco_lengua.json" },
+    { carpeta: "sociales", areaLabel: "Ciencias Sociales", archivo: "../banco_preguntas/banco_sociales.json" }
+  ];
+
+  const acum = [];
+  const conteos = {};
+
+  for (const f of fuentes) {
+    try {
+      const res = await fetch(f.archivo + "?v=" + Date.now());
+      if (res.ok) {
+        const data = await res.json();
+        const pregs = Array.isArray(data.preguntas) ? data.preguntas : [];
+        conteos[f.carpeta] = pregs.length;
+        pregs.forEach((p) => {
+          acum.push({
+            ...p,
+            _carpeta: f.carpeta,
+            _areaLabel: p.area || f.areaLabel
+          });
+        });
+      } else {
+        conteos[f.carpeta] = 0;
+      }
+    } catch (_) {
+      conteos[f.carpeta] = 0;
+    }
+  }
+
+  itemsBancoCache = acum;
+  const lcCount = conteos.lengua ?? 0;
+  const csCount = conteos.sociales ?? 0;
+  resumen.textContent =
+    "Total en banco: " + acum.length + " preguntas (" +
+    "Lengua Castellana: " + lcCount + " · Ciencias Sociales: " + csCount + ")";
+
+  renderizarListaBanco();
+}
+
+function renderizarListaBanco() {
+  const lista = document.getElementById("lista-banco");
+  if (!lista) return;
+
+  const areaSel = document.getElementById("select-area-banco")?.value || "todas";
+  const ejeSel = document.getElementById("select-eje-banco")?.value || "all";
+  const q = (document.getElementById("input-buscar-banco")?.value || "").trim().toLowerCase();
+
+  const filtrados = itemsBancoCache.filter((p) => {
+    if (areaSel !== "todas" && p._carpeta !== areaSel) return false;
+    if (ejeSel !== "all" && clasificarEje(p) !== ejeSel) return false;
+    if (q) {
+      const texto = [
+        p.id || "",
+        p.eje || "",
+        p._areaLabel || "",
+        p.enunciado || "",
+        p.explicacion || "",
+        ...Object.values(p.opciones_detalle || {})
+      ].join(" ").toLowerCase();
+      if (!texto.includes(q)) return false;
+    }
+    return true;
+  });
+
+  if (!filtrados.length) {
+    lista.innerHTML = '<div class="card-panel">No hay preguntas que coincidan con el filtro actual.</div>';
+    return;
+  }
+
+  lista.innerHTML = filtrados.map((p) => {
+    const ops = ["A", "B", "C", "D"]
+      .map((l) => {
+        const marca = l === p.respuesta_correcta ? " ✓" : "";
+        return "<li>" + textoOpcion(p, l) + marca + "</li>";
+      })
+      .join("");
+
+    return (
+      '<article class="pregunta-card">' +
+        '<div class="pregunta-meta">' +
+          '<strong>' + (p.id || "ITEM") + " · " + p._areaLabel + "</strong>" +
+          '<span class="chip-morado">' + (p.eje || "general") + "</span>" +
+        "</div>" +
+        '<p class="enunciado">' + (p.enunciado || "") + "</p>" +
+        '<ul class="lista-normas-tips" style="margin-top:0.35rem;">' + ops + "</ul>" +
+        (p.explicacion ? '<p class="texto-muted" style="margin-top:0.65rem;"><strong>Clave (' + (p.respuesta_correcta || "-") + "):</strong> " + p.explicacion + "</p>" : "") +
+      "</article>"
+    );
+  }).join("");
 }
