@@ -402,6 +402,7 @@ async function guardarYsumarAvance() {
 
   guardarEstado(estado);
   renderizarTablero();
+  sincronizarDesdeSheets(false);
 
     let msgRemoto = "Guardado en este navegador.";
   if (ENDPOINT_REMOTO && !ENDPOINT_REMOTO.includes("TU_URL_DE_APPS_SCRIPT_AQUI")) {
@@ -583,7 +584,8 @@ function mostrarVista(vistaId) {
   if (target) target.classList.add("activa");
   const sidebar = document.getElementById("sidebar");
   if (sidebar) sidebar.classList.remove("abierta");
-  if (vistaId === "tablero") renderizarTablero();
+  if (vistaId === "tablero") { renderizarTablero();
+  sincronizarDesdeSheets(false); sincronizarDesdeSheets(false); }
   if (vistaId === "banco") cargarInventarioBanco();
 }
 
@@ -717,10 +719,58 @@ function initApp() {
   actualizarBadgeArea();
   renderizarPlan("1dia");
   renderizarTablero();
+  sincronizarDesdeSheets(false);
 }
 
 if (document.readyState === "loading") {
   document.addEventListener("DOMContentLoaded", initApp);
 } else {
   initApp();
+}
+
+
+let historialRemotoCache = [];
+
+async function sincronizarDesdeSheets(mostrarAviso = false) {
+  if (!ENDPOINT_REMOTO) return;
+  const btn = document.getElementById("btn-sync-sheets");
+  if (btn) btn.textContent = "☁️ Sincronizando...";
+
+  try {
+    const res = await fetch(ENDPOINT_REMOTO + (ENDPOINT_REMOTO.includes("?") ? "&" : "?") + "t=" + Date.now());
+    if (!res.ok) throw new Error("Respuesta HTTP " + res.status);
+    const data = await res.json();
+
+    if (data && data.ok) {
+      const estado = leerEstado();
+      if (data.acumulado) {
+        ["p1", "p2"].forEach((pid) => {
+          if (data.acumulado[pid]) {
+            estado.acumulado[pid] = {
+              aciertos: Number(data.acumulado[pid].aciertos ?? 0),
+              errores: Number(data.acumulado[pid].errores ?? 0),
+              respondidas: Number(data.acumulado[pid].respondidas ?? 0)
+            };
+          }
+        });
+      }
+      guardarEstado(estado);
+      historialRemotoCache = Array.isArray(data.historial) ? data.historial.slice().reverse() : [];
+      renderizarTablero();
+      if (mostrarAviso) {
+        const tabla = document.getElementById("tabla-historial");
+        if (tabla) {
+          const nota = document.createElement("p");
+          nota.className = "texto-muted";
+          nota.style.marginTop = "0.5rem";
+          nota.textContent = "Datos sincronizados desde Google Sheets.";
+          tabla.prepend(nota);
+        }
+      }
+    }
+  } catch (_) {
+    // Si falla la lectura remota, mantiene el estado local sin interrumpir la vista
+  } finally {
+    if (btn) btn.textContent = "☁️ Sincronizar Sheets";
+  }
 }
