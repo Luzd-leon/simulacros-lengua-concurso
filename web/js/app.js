@@ -1497,3 +1497,26 @@ async function cargarDiagnostico30() {
   }
   renderizarPreguntas();
 }
+
+document.addEventListener("click", (ev) => {
+  const t = ev.target && ev.target.closest ? ev.target : null;
+  if (!t) return;
+
+  const esPartida =
+    t.closest('[data-est-id="partida"]') ||
+    t.closest('[data-paso-num="1"]') ||
+    (t.closest(".btn-ir-paso") && /diagn[oó]stico|partida/i.test(t.closest(".btn-ir-paso").textContent || ""));
+
+  if (esPartida) {
+    ev.preventDefault();
+    ev.stopPropagation();
+    if (typeof estacionActivaId !== "undefined") estacionActivaId = "partida";
+    if (typeof renderizarMapa32Pasos === "function") renderizarMapa32Pasos();
+    if (typeof cargarDiagnostico30 === "function") {
+      cargarDiagnostico30();
+    } else if (typeof mostrarVista === "function") {
+      mostrarVista("simulacro");
+      if (typeof cargarSesion === "function") cargarSesion();
+    }
+  }
+}, true);
