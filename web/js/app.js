@@ -1,3 +1,110 @@
+
+const FASES_PLAN_25_DIAS = [
+  {
+    fase: "Días 1–6 · Arranque y diagnóstico",
+    desc: "1 sesión diaria (20 preguntas) alternando componente disciplinar y ejes transversales. Anota el motivo de cada error y revisa las fichas de Resúmenes 1 pág."
+  },
+  {
+    fase: "Día 7 · Corte 1 y repaso activo",
+    desc: "Revisa tu Tablero / Google Sheets, filtra las preguntas falladas de la semana y explica en tus propias palabras la regla o norma de cada fallo."
+  },
+  {
+    fase: "Días 8–14 · Casos situacionales y cálculo",
+    desc: "Profundiza en convivencia, evaluación formativa, inclusión y lectura/cálculo sin calculadora. En el Día 14 haz el segundo corte y ajusta trampas frecuentes."
+  },
+  {
+    fase: "Días 15–25 · Consolidación y cierre",
+    desc: "Completa las sesiones restantes con cronómetro, haz repaso espaciado en el Día 21 y cierra entre los días 22–25 repasando errores y criterios clave."
+  }
+];
+
+let soloFalladasActivo = false;
+let motivosErrorMap = {};
+let segundosRestantes = 30 * 60;
+let cronometroCorriendo = false;
+let intervaloCrono = null;
+
+function formatearSegundos(seg) {
+  const s = Math.max(0, Number(seg || 0));
+  const m = Math.floor(s / 60);
+  const r = s % 60;
+  return String(m).padStart(2, "0") + ":" + String(r).padStart(2, "0");
+}
+
+function actualizarDisplayCrono() {
+  const el = document.getElementById("cronometro-tiempo");
+  if (el) el.textContent = formatearSegundos(segundosRestantes);
+}
+
+function detenerCronometro() {
+  cronometroCorriendo = false;
+  if (intervaloCrono) {
+    clearInterval(intervaloCrono);
+    intervaloCrono = null;
+  }
+  const btn = document.getElementById("btn-crono-toggle");
+  if (btn) btn.textContent = "Iniciar";
+}
+
+function alternarCronometro() {
+  if (cronometroCorriendo) {
+    detenerCronometro();
+    return;
+  }
+  if (segundosRestantes <= 0) segundosRestantes = 30 * 60;
+  cronometroCorriendo = true;
+  const btn = document.getElementById("btn-crono-toggle");
+  if (btn) btn.textContent = "Pausar";
+
+  intervaloCrono = setInterval(() => {
+    if (segundosRestantes > 0) {
+      segundosRestantes -= 1;
+      actualizarDisplayCrono();
+    } else {
+      detenerCronometro();
+      const box = document.getElementById("resultado-sesion");
+      if (box) {
+        box.classList.remove("oculto");
+        box.textContent = "¡Tiempo cumplido en el cronómetro! Revisa tus respuestas y guarda tu avance.";
+      }
+    }
+  }, 1000);
+}
+
+function fijarMinutosCrono(min) {
+  detenerCronometro();
+  segundosRestantes = Number(min || 30) * 60;
+  actualizarDisplayCrono();
+  document.querySelectorAll("[data-min]").forEach((b) => {
+    b.classList.toggle("activa", Number(b.getAttribute("data-min")) === Number(min));
+  });
+}
+
+function actualizarContadorFalladas() {
+  const span = document.getElementById("conteo-falladas");
+  if (!span || !sesionActual) {
+    if (span) span.textContent = "0";
+    return;
+  }
+  const falladas = sesionActual.preguntas.filter((p) => {
+    const resp = respuestasUsuario[p.id];
+    return resp && resp !== p.respuesta_correcta;
+  });
+  span.textContent = String(falladas.length);
+}
+
+function renderizarDetallePlan25(clavePlan) {
+  const box = document.getElementById("plan-25-detalle");
+  if (!box) return;
+  if (clavePlan !== "25dias") {
+    box.classList.add("oculto");
+    return;
+  }
+  box.classList.remove("oculto");
+  box.innerHTML = FASES_PLAN_25_DIAS.map((f) =>
+    '<div class="fase-25-card"><strong>' + f.fase + '</strong><p>' + f.desc + '</p></div>'
+  ).join("");
+}
 const ENDPOINT_REMOTO = "https://script.google.com/macros/s/AKfycbzsXat7m0sUzzNl24-PwHkbublWnzTzsKIpVEzBdabnnSGQpUDlYKfhSdrPYBmrCxE/exec";
 const PERFILES = {
   p1: { nombre: "LuzD-León", area: "Lengua Castellana", carpeta: "lengua" },
@@ -55,6 +162,10 @@ const DISPOSITIVO_KEY = "simulacro_concurso_dispositivo";
 let sesionActual = null;
 let explicacionesMdActual = "";
 let respuestasUsuario = {};
+  motivosErrorMap = {};
+  soloFalladasActivo = false;
+  document.getElementById("btn-filtro-todas-preg")?.classList.add("activa");
+  document.getElementById("btn-filtro-falladas")?.classList.remove("activa");
 let ejeFiltroActual = "all";
 let timerBaile = null;
 let timerLlanto = null;
@@ -130,13 +241,15 @@ function actualizarBadgeArea() {
 function renderizarPlan(clavePlan) {
   const lista = document.getElementById("lista-plan");
   if (!lista) return;
-  const pasos = PLANES_TIEMPO[clavePlan] || PLANES_TIEMPO["1dia"];
+  const claveEfectiva = clavePlan === "25dias" ? "1semana" : clavePlan;
+  const pasos = PLANES_TIEMPO[claveEfectiva] || PLANES_TIEMPO["1dia"];
   document.querySelectorAll(".pill-plan").forEach((b) => {
     b.classList.toggle("activa", b.getAttribute("data-plan") === clavePlan);
   });
   lista.innerHTML = pasos
     .map((txt, idx) => '<li class="paso-item"><span class="paso-num">' + (idx + 1) + '</span><span>' + txt + '</span></li>')
     .join("");
+  renderizarDetallePlan25(clavePlan);
 }
 
 function clasificarEje(preg) {
@@ -284,8 +397,12 @@ function renderizarPreguntas() {
   lista.innerHTML = "";
 
   const filtradas = sesionActual.preguntas.filter((p) => {
-    if (ejeFiltroActual === "all") return true;
-    return clasificarEje(p) === ejeFiltroActual;
+    if (ejeFiltroActual !== "all" && clasificarEje(p) !== ejeFiltroActual) return false;
+    if (soloFalladasActivo) {
+      const resp = respuestasUsuario[p.id];
+      if (!resp || resp === p.respuesta_correcta) return false;
+    }
+    return true;
   });
 
   if (!filtradas.length) {
@@ -330,6 +447,7 @@ function renderizarPreguntas() {
   });
 
   actualizarProgreso();
+  actualizarContadorFalladas();
 }
 
 async function cargarSesion() {
@@ -338,6 +456,10 @@ async function cargarSesion() {
   const sesionCod = document.getElementById("select-sesion").value;
   actualizarBadgeArea();
   respuestasUsuario = {};
+  motivosErrorMap = {};
+  soloFalladasActivo = false;
+  document.getElementById("btn-filtro-todas-preg")?.classList.add("activa");
+  document.getElementById("btn-filtro-falladas")?.classList.remove("activa");
 
   const lista = document.getElementById("lista-preguntas");
   lista.innerHTML = '<div class="card-panel">Cargando ' + sesionCod + ' de ' + perfil.area + ' para ' + perfil.nombre + '...</div>';
@@ -711,9 +833,31 @@ function initApp() {
     respuestasUsuario[qid] = op;
     actualizarTarjetaPregunta(preg, op);
     actualizarProgreso();
+  actualizarContadorFalladas();
   });
 
   configurarModalidadRuta();
+  actualizarDisplayCrono();
+
+  document.getElementById("btn-crono-toggle")?.addEventListener("click", alternarCronometro);
+  document.getElementById("btn-crono-reset")?.addEventListener("click", () => fijarMinutosCrono(30));
+  document.querySelectorAll("[data-min]").forEach((b) => {
+    b.addEventListener("click", () => fijarMinutosCrono(b.getAttribute("data-min")));
+  });
+
+  document.getElementById("btn-filtro-todas-preg")?.addEventListener("click", () => {
+    soloFalladasActivo = false;
+    document.getElementById("btn-filtro-todas-preg")?.classList.add("activa");
+    document.getElementById("btn-filtro-falladas")?.classList.remove("activa");
+    if (sesionActual) renderizarPreguntas();
+  });
+
+  document.getElementById("btn-filtro-falladas")?.addEventListener("click", () => {
+    soloFalladasActivo = true;
+    document.getElementById("btn-filtro-falladas")?.classList.add("activa");
+    document.getElementById("btn-filtro-todas-preg")?.classList.remove("activa");
+    if (sesionActual) renderizarPreguntas();
+  });
   aplicarModoDispositivo(localStorage.getItem(DISPOSITIVO_KEY) || "auto");
   aplicarTema(localStorage.getItem(TEMA_KEY) || "morado-negro");
   actualizarBadgeArea();

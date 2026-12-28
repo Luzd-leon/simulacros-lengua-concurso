@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Concurso Docente · Lengua Castellana y Ciencias Sociales</title>
-  <link rel="stylesheet" href="css/estilos.css?v=fixbox1" />
+  <link rel="stylesheet" href="css/estilos.css?v=tres1" />
 </head>
 <body>
   <div class="app-shell">
@@ -119,9 +119,11 @@
                 <button class="pill-plan activa" data-plan="1dia" type="button">Solo te queda 1 día</button>
                 <button class="pill-plan" data-plan="1semana" type="button">Tienes 1 semana</button>
                 <button class="pill-plan" data-plan="1mes" type="button">Tienes 1 mes</button>
+                <button class="pill-plan" data-plan="25dias" type="button">Plan 25 días (activo)</button>
               </div>
             </div>
             <ol id="lista-plan" class="lista-pasos"></ol>
+            <div id="plan-25-detalle" class="plan-25-grid oculto"></div>
           </div>
 
           <div class="acordeon-card">
@@ -190,6 +192,25 @@
                 <p id="subtitulo-sesion" class="texto-muted"></p>
               </div>
               <span id="contador-progreso" class="chip-morado">0 / 20</span>
+            </div>
+            
+            <div class="cronometro-box">
+              <div>
+                <span class="texto-muted" style="display:block; font-size:0.78rem;">Cronómetro de sesión</span>
+                <span id="cronometro-tiempo" class="cronometro-display">30:00</span>
+              </div>
+              <div class="cronometro-controles">
+                <button id="btn-crono-25" class="btn-mini" data-min="25" type="button">25 min</button>
+                <button id="btn-crono-30" class="btn-mini activa" data-min="30" type="button">30 min</button>
+                <button id="btn-crono-45" class="btn-mini" data-min="45" type="button">45 min</button>
+                <button id="btn-crono-toggle" class="btn-morado" type="button" style="padding:0.42rem 0.85rem; font-size:0.84rem;">Iniciar</button>
+                <button id="btn-crono-reset" class="btn-borde" type="button" style="padding:0.4rem 0.75rem; font-size:0.84rem;">Reiniciar</button>
+              </div>
+            </div>
+
+            <div class="filtro-falladas-row" style="margin-top:0.75rem;">
+              <button id="btn-filtro-todas-preg" class="btn-mini activa" type="button">Todas las preguntas</button>
+              <button id="btn-filtro-falladas" class="btn-mini" type="button">Solo falladas (<span id="conteo-falladas">0</span>)</button>
             </div>
             <div class="barra-track">
               <div id="barra-fill" class="barra-fill" style="width: 0%;"></div>
@@ -386,6 +407,6 @@
     </div>
   </div>
 
-  <script src="js/app.js?v=live2"></script>
+  <script src="js/app.js?v=tres1"></script>
 </body>
 </html>
