@@ -840,6 +840,7 @@ function initApp() {
 
   configurarObjetivoMeta();
   renderizarMapa32Pasos();
+  renderizarMapaEtapas();
   configurarModalidadRuta();
 
   document.getElementById("btn-comenzar-preguntas")?.addEventListener("click", () => {
@@ -1127,5 +1128,178 @@ function configurarObjetivoMeta() {
     const obj = OBJETIVOS_META[indiceObjetivoActual];
     tit.textContent = obj.titulo;
     sub.textContent = obj.subtitulo;
+  });
+}
+
+const ETAPAS_PREPARACION_MAPA = [
+  {
+    id: "etapa-1",
+    etiqueta: "Etapa 1",
+    titulo: "Estudiar",
+    estiloNum: "",
+    bucleTexto: "Repita los pasos 2 y 3 con cada componente y anote el motivo de error antes de avanzar.",
+    pasos: [
+      {
+        num: 1,
+        titulo: "Haga la prueba diagnóstica",
+        badge: "Punto de partida",
+        desc: "Es el arranque de su ruta. Complete la primera sesión para detectar fortalezas y puntos por reforzar.",
+        meta: "Inicio · 20 preguntas · ~30 min",
+        chips: ["Diagnóstico inicial"],
+        alTerminar: "Al terminar: vea su puntaje y ubique los ejes con menor porcentaje de acierto.",
+        vista: "simulacro",
+        cta: "Ir a sesión 01"
+      },
+      {
+        num: 2,
+        titulo: "Estudie un componente",
+        badge: "Uno a la vez",
+        desc: "Avance por bloques: primero revise el resumen del tema y luego resuelva práctica focalizada.",
+        meta: "Preparación · ~15–20 min al día",
+        chips: ["Lengua Castellana / Ciencias Sociales", "Lectura crítica", "Razonamiento cuantitativo", "Pedagogía y normativa", "Competencias blandas"],
+        alTerminar: "Al terminar: conecte la norma o criterio con situaciones reales de aula.",
+        vista: "resumenes",
+        cta: "Abrir resúmenes 1 pág."
+      },
+      {
+        num: 3,
+        titulo: "Cierre el componente",
+        badge: "Práctica activa",
+        desc: "Responda preguntas nuevas del bloque y marque en qué falló si hubo error.",
+        meta: "Práctica · 10–20 preguntas · cronómetro activo",
+        chips: ["Sin distractor extremo", "Registro de motivo de error"],
+        alTerminar: "Al terminar: si falló alguna pregunta, ese tema vuelve a su repaso.",
+        vista: "simulacro",
+        cta: "Practicar sesión"
+      }
+    ]
+  },
+  {
+    id: "etapa-2",
+    etiqueta: "Etapa 2",
+    titulo: "Medir y reforzar",
+    estiloNum: "etapa-2",
+    bucleTexto: "",
+    pasos: [
+      {
+        num: 4,
+        titulo: "Presente un simulacro con ritmo",
+        badge: "Cronómetro",
+        desc: "Resuelva una sesión completa midiendo el tiempo y cuidando la lectura atenta del enunciado.",
+        meta: "Simulacros · 20 preguntas · 25 / 30 / 45 min",
+        chips: ["Ritmo de examen", "Sincroniza con Google Sheets"],
+        alTerminar: "Al terminar: su tablero y hoja de cálculo muestran aciertos, porcentaje y qué reforzar primero.",
+        vista: "tablero",
+        cta: "Ver tablero"
+      },
+      {
+        num: 5,
+        titulo: "Refuerce lo que falló",
+        badge: "Repaso espaciado",
+        desc: "Use el filtro de preguntas falladas y las fichas de resumen para corregir patrones de error.",
+        meta: "Cortes días 7, 14, 21 y cierre",
+        chips: ["Solo falladas", "Repaso espaciado"],
+        alTerminar: "Al terminar: repita las preguntas donde dudó hasta dominar el criterio.",
+        vista: "simulacro",
+        cta: "Filtrar falladas"
+      }
+    ]
+  }
+];
+
+const PASOS_ETAPAS_KEY = "simulacro_concurso_pasos_etapas_v1";
+
+function leerPasosEtapas() {
+  const raw = localStorage.getItem(PASOS_ETAPAS_KEY);
+  if (raw) {
+    try { return JSON.parse(raw); } catch (_) {}
+  }
+  return {};
+}
+
+function guardarPasosEtapas(obj) {
+  localStorage.setItem(PASOS_ETAPAS_KEY, JSON.stringify(obj));
+}
+
+function renderizarMapaEtapas() {
+  const cont = document.getElementById("contenido-mapa-etapas");
+  const badge = document.getElementById("contador-pasos-etapas");
+  if (!cont) return;
+
+  const marcados = leerPasosEtapas();
+  const totalPasos = ETAPAS_PREPARACION_MAPA.reduce((acc, et) => acc + et.pasos.length, 0);
+  const hechos = Object.values(marcados).filter(Boolean).length;
+  if (badge) badge.textContent = hechos + " / " + totalPasos + " pasos marcados";
+
+  cont.innerHTML = ETAPAS_PREPARACION_MAPA.map((etapa) => {
+    const pasosHtml = etapa.pasos.map((p, idx) => {
+      const estaHecho = Boolean(marcados[p.num]);
+      const esUltimoDeEtapa = idx === etapa.pasos.length - 1;
+      const lineaHtml = !esUltimoDeEtapa ? '<div class="paso-linea-vert"></div>' : "";
+      return (
+        '<div class="paso-nodo">' +
+          '<div class="paso-guia-izq">' +
+            '<div class="paso-circulo-num ' + etapa.estiloNum + '">' + p.num + "</div>" +
+            lineaHtml +
+          "</div>" +
+          '<div class="paso-cuerpo">' +
+            '<div class="paso-cuerpo-head">' +
+              "<h3>" + p.titulo + "</h3>" +
+              '<span class="chip-morado">' + p.badge + "</span>" +
+            "</div>" +
+            '<p class="texto-muted" style="margin:0;">' + p.desc + "</p>" +
+            '<div class="texto-muted" style="font-size:0.8rem; font-weight:700;">' + p.meta + "</div>" +
+            '<div class="paso-chips">' + p.chips.map((c) => '<span class="mini-etiqueta">' + c + "</span>").join("") + "</div>" +
+            '<div class="paso-al-terminar">' + p.alTerminar + "</div>" +
+            '<div class="cronometro-controles" style="margin-top:0.25rem;">' +
+              '<button type="button" class="btn-mini ' + (estaHecho ? "activa" : "") + ' btn-marcar-paso" data-paso-num="' + p.num + '">' +
+                (estaHecho ? "✓ Paso completado" : "Marcar paso") +
+              "</button>" +
+              '<button type="button" class="btn-borde btn-ir-paso" data-vista-paso="' + p.vista + '" data-solo-falladas="' + (p.num === 5 ? "1" : "0") + '" style="padding:0.35rem 0.75rem; font-size:0.82rem;">' +
+                p.cta +
+              "</button>" +
+            "</div>" +
+          "</div>" +
+        "</div>"
+      );
+    }).join("");
+
+    const bucleHtml = etapa.bucleTexto
+      ? '<div class="bucle-refuerzo">↻ <strong>Ciclo continuo:</strong> ' + etapa.bucleTexto + "</div>"
+      : "";
+
+    return (
+      '<div class="etapa-bloque">' +
+        '<div class="etapa-rotulo"><span>' + etapa.etiqueta + "</span><strong>" + etapa.titulo + "</strong></div>" +
+        '<div class="pasos-timeline-col">' + pasosHtml + bucleHtml + "</div>" +
+      "</div>"
+    );
+  }).join("");
+
+  cont.querySelectorAll(".btn-marcar-paso").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const num = Number(btn.getAttribute("data-paso-num"));
+      const cur = leerPasosEtapas();
+      cur[num] = !cur[num];
+      guardarPasosEtapas(cur);
+      renderizarMapaEtapas();
+    });
+  });
+
+  cont.querySelectorAll(".btn-ir-paso").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      const v = btn.getAttribute("data-vista-paso") || "simulacro";
+      const esFalladas = btn.getAttribute("data-solo-falladas") === "1";
+      mostrarVista(v);
+      if (v === "simulacro") {
+        if (!sesionActual) cargarSesion();
+        if (esFalladas) {
+          soloFalladasActivo = true;
+          document.getElementById("btn-filtro-falladas")?.classList.add("activa");
+          document.getElementById("btn-filtro-todas-preg")?.classList.remove("activa");
+          if (sesionActual) renderizarPreguntas();
+        }
+      }
+    });
   });
 }

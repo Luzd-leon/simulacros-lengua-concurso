@@ -1064,3 +1064,144 @@ html[data-dispositivo="pc"] .content { padding: 1.6rem; max-width: 1060px; }
   align-items: center;
   gap: 0.75rem;
 }
+
+/* Mapa vertical por etapas y pasos numerados */
+.mapa-etapas-timeline {
+  display: grid;
+  gap: 1.15rem;
+  margin-top: 0.5rem;
+}
+
+.etapa-bloque {
+  display: grid;
+  grid-template-columns: 145px 1fr;
+  gap: 1rem;
+  align-items: start;
+}
+
+.etapa-rotulo {
+  position: sticky;
+  top: 0.75rem;
+  padding-top: 0.25rem;
+}
+
+.etapa-rotulo span {
+  display: block;
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.etapa-rotulo strong {
+  display: block;
+  font-size: 1.05rem;
+  color: var(--purple-bright);
+  margin-top: 0.1rem;
+}
+
+.pasos-timeline-col {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.paso-nodo {
+  display: grid;
+  grid-template-columns: 38px 1fr;
+  gap: 0.85rem;
+  align-items: stretch;
+}
+
+.paso-guia-izq {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.paso-circulo-num {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--purple), var(--purple-dark));
+  color: #fff;
+  font-weight: 800;
+  font-size: 0.9rem;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+
+.paso-circulo-num.etapa-2 {
+  background: linear-gradient(135deg, #a16207, #ca8a04);
+}
+
+.paso-linea-vert {
+  width: 2px;
+  flex: 1;
+  min-height: 18px;
+  background: var(--border);
+  margin-top: 0.35rem;
+}
+
+.paso-cuerpo {
+  background: var(--surface-2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0.9rem 1rem;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.paso-cuerpo-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.paso-cuerpo-head h3 {
+  margin: 0;
+  font-size: 1.02rem;
+}
+
+.paso-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.mini-etiqueta {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.16rem 0.5rem;
+  font-size: 0.74rem;
+  font-weight: 700;
+}
+
+.paso-al-terminar {
+  font-size: 0.86rem;
+  color: var(--purple-bright);
+  font-weight: 700;
+}
+
+.bucle-refuerzo {
+  background: var(--purple-soft);
+  border: 1px dashed var(--purple-bright);
+  border-radius: 10px;
+  padding: 0.7rem 0.9rem;
+  font-size: 0.86rem;
+}
+
+@media (max-width: 720px) {
+  .etapa-bloque {
+    grid-template-columns: 1fr;
+    gap: 0.45rem;
+  }
+  .etapa-rotulo {
+    position: static;
+  }
+}
