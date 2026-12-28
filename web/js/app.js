@@ -1041,12 +1041,12 @@ const ETAPAS_PREPARACION_MAPA = [
         num: 1,
         titulo: "Haga la prueba diagnóstica",
         badge: "Punto de partida",
-        desc: "Es el arranque de su ruta. Complete la primera sesión para detectar fortalezas y puntos por reforzar.",
+        desc: "Punto de partida (30 preguntas: 10 disciplinares LC/CS, 10 lectura/cuantitativo y 10 pedagogía/normativa/situacional). Identifica tu línea base y qué reforzar primero.",
         meta: "Inicio · 20 preguntas · ~30 min",
         chips: ["Diagnóstico inicial"],
         alTerminar: "Al terminar: vea su puntaje y ubique los ejes con menor porcentaje de acierto.",
         vista: "simulacro",
-        cta: "Ir a sesión 01"
+        cta: "Iniciar diagnóstico (30)"
       },
       {
         num: 2,
@@ -1455,4 +1455,45 @@ function manejarClickGlobal(ev) {
     actualizarProgreso();
     if (typeof actualizarContadorFalladas === "function") actualizarContadorFalladas();
   }
+}
+
+async function cargarDiagnostico30() {
+  const pid = document.getElementById("select-participante")?.value || "p1";
+  const perfil = PERFILES[pid] || PERFILES.p1;
+  actualizarBadgeArea();
+  respuestasUsuario = {};
+  if (typeof motivosErrorMap !== "undefined") motivosErrorMap = {};
+  if (typeof soloFalladasActivo !== "undefined") soloFalladasActivo = false;
+
+  mostrarVista("simulacro");
+  const lista = document.getElementById("lista-preguntas");
+  if (!lista) return;
+  lista.innerHTML = '<div class="card-panel">Cargando diagnóstico de 30 preguntas...</div>';
+
+  try {
+    const stamp = Date.now();
+    const [rPreg, rExp] = await Promise.all([
+      fetch("../banco_preguntas/diagnostico-30.json?v=" + stamp),
+      fetch("../banco_preguntas/diagnostico-30.md?v=" + stamp)
+    ]);
+    if (!rPreg.ok) throw new Error("No se encontró banco_preguntas/diagnostico-30.json");
+    const rawSes = await rPreg.json();
+    rawSes.preguntas = (rawSes.preguntas || []).map((p, i) => ({ ...p, numero: i + 1 }));
+    sesionActual = rawSes;
+    explicacionesMdActual = rExp.ok ? await rExp.text() : "";
+  } catch (err) {
+    lista.innerHTML = '<div class="card-panel retro err">Error al cargar diagnóstico: ' + err.message + '</div>';
+    return;
+  }
+
+  document.getElementById("panel-progreso")?.classList.remove("oculto");
+  document.getElementById("panel-cierre")?.classList.remove("oculto");
+  document.getElementById("resultado-sesion")?.classList.add("oculto");
+  document.getElementById("titulo-sesion").textContent = sesionActual.titulo || "Prueba Diagnóstica · 30 Preguntas";
+  document.getElementById("subtitulo-sesion").textContent = "Concursante: " + perfil.nombre + " · Área principal: " + perfil.area;
+
+  if (typeof mostrarContextualizacionSesion === "function") {
+    mostrarContextualizacionSesion(perfil, "DIAG-30");
+  }
+  renderizarPreguntas();
 }
