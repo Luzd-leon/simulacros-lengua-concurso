@@ -1205,3 +1205,69 @@ html[data-dispositivo="pc"] .content { padding: 1.6rem; max-width: 1060px; }
     position: static;
   }
 }
+
+/* Matices armónicos dentro de la gama violeta / índigo / magenta por pestaña */
+[data-vista="inicio"] {
+  --tab-accent: #a78bfa;
+  --tab-grad-a: #7c3aed;
+  --tab-grad-b: #5b21b6;
+  --tab-soft: rgba(124, 58, 237, 0.18);
+}
+
+[data-vista="simulacro"] {
+  --tab-accent: #c084fc;
+  --tab-grad-a: #9333ea;
+  --tab-grad-b: #6b21a8;
+  --tab-soft: rgba(147, 51, 234, 0.18);
+}
+
+[data-vista="tablero"] {
+  --tab-accent: #a5b4fc;
+  --tab-grad-a: #6366f1;
+  --tab-grad-b: #4338ca;
+  --tab-soft: rgba(99, 102, 241, 0.18);
+}
+
+[data-vista="normativa"] {
+  --tab-accent: #ddd6fe;
+  --tab-grad-a: #8b5cf6;
+  --tab-grad-b: #6d28d9;
+  --tab-soft: rgba(139, 92, 246, 0.18);
+}
+
+[data-vista="banco"] {
+  --tab-accent: #e879f9;
+  --tab-grad-a: #a21caf;
+  --tab-grad-b: #701a75;
+  --tab-soft: rgba(162, 28, 175, 0.18);
+}
+
+[data-vista="resumenes"] {
+  --tab-accent: #f0abfc;
+  --tab-grad-a: #c026d3;
+  --tab-grad-b: #86198f;
+  --tab-soft: rgba(192, 38, 211, 0.18);
+}
+
+.nav-item[data-vista],
+.bottom-nav-btn[data-vista] {
+  border-left: 3px solid var(--tab-grad-a, var(--purple));
+}
+
+.nav-item[data-vista] .nav-icon,
+.bottom-nav-btn[data-vista] {
+  color: var(--tab-accent, var(--purple-bright));
+}
+
+.nav-item[data-vista].activa,
+.bottom-nav-btn[data-vista].activa {
+  background: linear-gradient(135deg, var(--tab-grad-a, var(--purple)), var(--tab-grad-b, var(--purple-dark)));
+  color: #ffffff;
+  border-color: var(--tab-accent, var(--purple-bright));
+}
+
+:root[data-tema="claro"] .nav-item[data-vista]:not(.activa),
+:root[data-tema="claro"] .bottom-nav-btn[data-vista]:not(.activa) {
+  background: var(--tab-soft, rgba(124, 58, 237, 0.1));
+  color: var(--tab-grad-b, #4c1d95);
+}
