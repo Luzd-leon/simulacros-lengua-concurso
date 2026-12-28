@@ -1,3 +1,125 @@
+const RESUMENES_1_PAG = [
+  {
+    id: "guia-34",
+    tituloBoton: "Guía 34 · Mejoramiento",
+    etiqueta: "RESUMEN · DIRECTIVOS Y DOCENTES",
+    titulo: "Guía 34: ruta de mejoramiento institucional",
+    subtitulo: "Tres etapas articuladas con el PEI para la calidad educativa",
+    conceptoClave: "Proceso sistemático y cíclico que, según la Guía 34 del MEN, comprende tres etapas: autoevaluación institucional, plan de mejoramiento y seguimiento, articuladas con el PEI.",
+    ideaCentral: "La Guía 34 del MEN establece una ruta de mejoramiento institucional con tres etapas complementarias que se articulan con el PEI para fortalecer la calidad educativa.",
+    caja1Titulo: "AUTOEVALUACIÓN INSTITUCIONAL",
+    caja1Texto: "Primera etapa de la ruta. Permite valorar integralmente la gestión institucional (pedagógica, directiva, administrativa, comunitaria y de convivencia) para identificar fortalezas y aspectos por mejorar.",
+    ejemplo: "En una I.E., el equipo directivo y los docentes realizan una autoevaluación con base en su PEI, identifican que deben fortalecer la convivencia escolar, formulan un plan de mejoramiento con acciones concretas y hacen seguimiento periódico.",
+    errorFrecuente: "Formular acciones aisladas o sin relación con el PEI, lo que dispersa esfuerzos y dificulta el seguimiento de los resultados de la mejora institucional.",
+    formula: "AUTOEVALUACIÓN + PLAN DE MEJORAMIENTO + SEGUIMIENTO = MEJORA INSTITUCIONAL",
+    pasosMentales: [
+      "Identifique el estado de la gestión.",
+      "Defina acciones de mejora.",
+      "Verifique avances y ajuste lo necesario.",
+      "Todo articulado con el PEI."
+    ],
+    flujo: [
+      { titulo: "1. Autoevaluación", texto: "Valora la gestión institucional." },
+      { titulo: "2. Plan de mejoramiento", texto: "Define acciones y metas." },
+      { titulo: "3. Seguimiento", texto: "Verifica avances y ajusta." }
+    ],
+    paraFijar: [
+      "La Guía 34 del MEN propone tres etapas.",
+      "La ruta se articula con el PEI.",
+      "Es un proceso cíclico de planeación y seguimiento."
+    ]
+  },
+  {
+    id: "ley-1620",
+    tituloBoton: "Ley 1620 · Convivencia",
+    etiqueta: "RESUMEN · CONVIVENCIA ESCOLAR",
+    titulo: "Ley 1620 y Decreto 1965: ruta de atención integral",
+    subtitulo: "Promoción, prevención, atención y seguimiento en el entorno escolar",
+    conceptoClave: "Sistema Nacional de Convivencia Escolar y formación para los derechos humanos, la educación para la sexualidad y la prevención y mitigación de la violencia escolar.",
+    ideaCentral: "Ante un conflicto o agresión, el docente activa la ruta y respeta el debido proceso; no improvisa castigos ni ignora la situación.",
+    caja1Titulo: "CLASIFICACIÓN DE SITUACIONES",
+    caja1Texto: "Tipo I (conflictos esporádicos), Tipo II (agresión escolar, acoso o ciberacoso repetitivo sin delito) y Tipo III (presuntos delitos contra la libertad o integridad).",
+    ejemplo: "Dos estudiantes difunden mensajes ofensivos reiterados en un grupo de chat. Se activa protocolo Tipo II, se protege a la víctima, se informa a acudientes y se reporta al comité de convivencia.",
+    errorFrecuente: "Resolver un caso Tipo II o III únicamente en el salón con un regaño verbal o ignorarlo porque ocurrió en redes sociales fuera de clase.",
+    formula: "PROMOCIÓN + PREVENCIÓN + ATENCIÓN + SEGUIMIENTO = CONVIVENCIA ESCOLAR",
+    pasosMentales: [
+      "Identifique la gravedad (Tipo I, II o III).",
+      "Garantice protección inmediata.",
+      "Active el protocolo institucional.",
+      "Documente y haga seguimiento."
+    ],
+    flujo: [
+      { titulo: "Tipo I", texto: "Mediación pedagógica y acuerdos." },
+      { titulo: "Tipo II", texto: "Atención en salud/familia y comité." },
+      { titulo: "Tipo III", texto: "Remisión inmediata a autoridades." }
+    ],
+    paraFijar: [
+      "Nunca exponer públicamente a los implicados.",
+      "Informar siempre a las familias y al comité según el tipo.",
+      "Priorizar el debido proceso y el enfoque restaurativo."
+    ]
+  },
+  {
+    id: "decreto-1290",
+    tituloBoton: "Decreto 1290 · Evaluación",
+    etiqueta: "RESUMEN · EVALUACIÓN ESCOLAR",
+    titulo: "Decreto 1290: evaluación y promoción estudiantil",
+    subtitulo: "Del examen único punitivo a la evaluación formativa con SIEE",
+    conceptoClave: "Reglamenta la evaluación del aprendizaje y la promoción de los estudiantes en educación básica y media mediante el Sistema Institucional de Evaluación de los Estudiantes (SIEE).",
+    ideaCentral: "Evaluar es un proceso continuo e integral que busca identificar avances y dificultades para ofrecer retroalimentación y estrategias de apoyo.",
+    caja1Titulo: "ESCALA NACIONAL",
+    caja1Texto: "Desempeño Superior, Alto, Básico y Bajo. Cada institución define sus equivalencias numéricas en el SIEE con participación de la comunidad educativa.",
+    ejemplo: "Antes de cerrar el periodo, una docente revisa borradores con una rúbrica conocida desde el inicio y brinda actividades de refuerzo a quienes presentan desempeño bajo.",
+    errorFrecuente: "Cambiar los criterios de evaluación sobre la marcha sin informar a los estudiantes o usar la nota como castigo disciplinario.",
+    formula: "CRITERIOS CLAROS + RETROALIMENTACIÓN + APOYO = EVALUACIÓN FORMATIVA",
+    pasosMentales: [
+      "Publique los criterios antes de evaluar.",
+      "Valore procesos y evidencias diversas.",
+      "Retroalimente antes del cierre.",
+      "Aplique el SIEE para la promoción."
+    ],
+    flujo: [
+      { titulo: "SIEE", texto: "Reglas institucionales claras." },
+      { titulo: "Escala", texto: "Superior, Alto, Básico y Bajo." },
+      { titulo: "Apoyo", texto: "Refuerzo y seguimiento continuo." }
+    ],
+    paraFijar: [
+      "La nota refleja aprendizaje, no indisciplina.",
+      "El estudiante y la familia tienen derecho a conocer los criterios.",
+      "La evaluación busca mejorar, no excluir."
+    ]
+  },
+  {
+    id: "decreto-1421",
+    tituloBoton: "Decreto 1421 · Inclusión",
+    etiqueta: "RESUMEN · EDUCACIÓN INCLUSIVA",
+    titulo: "Decreto 1421: inclusión y ajustes razonables (PIAR)",
+    subtitulo: "Garantía de acceso, permanencia y aprendizaje para estudiantes con discapacidad",
+    conceptoClave: "Reglamenta en el marco de la educación inclusiva la atención educativa a la población con discapacidad, promoviendo el Diseño Universal del Aprendizaje (DUA) y el Plan Individual de Ajustes Razonables (PIAR).",
+    ideaCentral: "La inclusión no consiste en separar al estudiante ni en bajar metas sin apoyo, sino en eliminar barreras con ajustes razonables para que participe y aprenda junto a su grupo.",
+    caja1Titulo: "PIAR Y DUA",
+    caja1Texto: "El DUA beneficia a todo el curso con múltiples formas de representación y expresión; el PIAR concreta los apoyos y ajustes específicos para un estudiante que los requiere.",
+    ejemplo: "Una docente ofrece textos con apoyo visual, tiempos flexibles y evaluación oral complementaria para un estudiante con discapacidad, manteniendo el mismo objetivo de aprendizaje del curso.",
+    errorFrecuente: "Asignar una tarea aislada sin relación con la clase o exigir exactamente el mismo formato sin implementar los ajustes razonables acordados en el PIAR.",
+    formula: "DUA + AJUSTES RAZONABLES (PIAR) + CORRESPONSABILIDAD = EDUCACIÓN INCLUSIVA",
+    pasosMentales: [
+      "Identifique las barreras del contexto (no solo del estudiante).",
+      "Aplique estrategias DUA para todo el grupo.",
+      "Implemente los ajustes razonables acordados en el PIAR.",
+      "Haga seguimiento con familia y equipo de apoyo."
+    ],
+    flujo: [
+      { titulo: "1. DUA", texto: "Flexibilidad para todo el aula." },
+      { titulo: "2. PIAR", texto: "Ajustes razonables individuales." },
+      { titulo: "3. Seguimiento", texto: "Acuerdos familia-escuela." }
+    ],
+    paraFijar: [
+      "El PIAR se construye de forma colaborativa y se revisa periódicamente.",
+      "Se busca participación real en el currículo común, no aislamiento.",
+      "La evaluación también se ajusta según los apoyos definidos."
+    ]
+  }
+];
 
 const FASES_PLAN_25_DIAS = [
   {
@@ -1518,5 +1640,98 @@ document.addEventListener("click", (ev) => {
       mostrarVista("simulacro");
       if (typeof cargarSesion === "function") cargarSesion();
     }
+  }
+}, true);
+
+function activarVistaYModulo(vistaId, opts = {}) {
+  if (typeof mostrarVista === "function") {
+    mostrarVista(vistaId);
+  } else {
+    document.querySelectorAll(".vista").forEach((v) => v.classList.remove("activa"));
+    document.getElementById("vista-" + vistaId)?.classList.add("activa");
+    document.querySelectorAll(".nav-item[data-vista], .bottom-nav-btn[data-vista]").forEach((b) => {
+      b.classList.toggle("activa", b.getAttribute("data-vista") === vistaId);
+    });
+  }
+
+  if (vistaId === "resumenes" && typeof renderizarResumenes === "function") {
+    renderizarResumenes(opts.resumenId || "guia-34");
+  } else if (vistaId === "banco" && typeof cargarInventarioBanco === "function") {
+    cargarInventarioBanco();
+  } else if (vistaId === "tablero" && typeof renderizarTablero === "function") {
+    renderizarTablero();
+  } else if (vistaId === "simulacro") {
+    if (opts.diagnostico && typeof cargarDiagnostico30 === "function") {
+      cargarDiagnostico30();
+    } else if (typeof sesionActual !== "undefined" && !sesionActual && typeof cargarSesion === "function") {
+      cargarSesion();
+    }
+  }
+}
+
+document.addEventListener("click", (ev) => {
+  const t = ev.target && ev.target.closest ? ev.target : null;
+  if (!t) return;
+
+  const navBtn = t.closest(".nav-item[data-vista], .bottom-nav-btn[data-vista]");
+  if (navBtn) {
+    ev.preventDefault();
+    const v = navBtn.getAttribute("data-vista");
+    activarVistaYModulo(v);
+    return;
+  }
+
+  const estBtn = t.closest(".estacion-btn");
+  if (estBtn) {
+    ev.preventDefault();
+    const idEst = estBtn.getAttribute("data-est-id") || "partida";
+    if (typeof estacionActivaId !== "undefined") estacionActivaId = idEst;
+    if (typeof renderizarMapa32Pasos === "function") renderizarMapa32Pasos();
+
+    const rutasEstacion = {
+      partida: { vista: "simulacro", diagnostico: true },
+      leer: { vista: "simulacro", diagnostico: false },
+      mod1: { vista: "resumenes", resumenId: "guia-34" },
+      practica: { vista: "simulacro", diagnostico: false },
+      mod2: { vista: "resumenes", resumenId: "decreto-1290" },
+      mod3: { vista: "resumenes", resumenId: "decreto-1421" },
+      resolver: { vista: "simulacro", diagnostico: false },
+      envivo: { vista: "resumenes", resumenId: "ley-1620" },
+      ensayar: { vista: "simulacro", diagnostico: false },
+      meta: { vista: "tablero", diagnostico: false }
+    };
+    activarVistaYModulo(rutasEstacion[idEst]?.vista || "resumenes", rutasEstacion[idEst] || {});
+    return;
+  }
+
+  const btnIrPaso = t.closest(".btn-ir-paso");
+  if (btnIrPaso) {
+    ev.preventDefault();
+    const texto = btnIrPaso.textContent || "";
+    const v = btnIrPaso.getAttribute("data-vista-paso") || "resumenes";
+    const esFalladas = btnIrPaso.getAttribute("data-solo-falladas") === "1";
+    const esDiag = /diagn[oó]stico/i.test(texto);
+    activarVistaYModulo(v, { diagnostico: esDiag, resumenId: "guia-34" });
+    if (v === "simulacro" && esFalladas && typeof soloFalladasActivo !== "undefined") {
+      soloFalladasActivo = true;
+      document.getElementById("btn-filtro-falladas")?.classList.add("activa");
+      document.getElementById("btn-filtro-todas-preg")?.classList.remove("activa");
+      if (typeof sesionActual !== "undefined" && sesionActual && typeof renderizarPreguntas === "function") {
+        renderizarPreguntas();
+      }
+    }
+    return;
+  }
+
+  if (t.closest("#btn-ir-estacion")) {
+    ev.preventDefault();
+    const actualId = (typeof estacionActivaId !== "undefined") ? estacionActivaId : "partida";
+    const estObj = (typeof ESTACIONES_32_PASOS !== "undefined")
+      ? ESTACIONES_32_PASOS.find((e) => e.id === actualId)
+      : null;
+    activarVistaYModulo((estObj && estObj.vista) || "resumenes", {
+      diagnostico: actualId === "partida",
+      resumenId: actualId === "mod2" ? "decreto-1290" : (actualId === "mod3" ? "decreto-1421" : "guia-34")
+    });
   }
 }, true);
