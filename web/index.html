@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Concurso Docente · Lengua Castellana y Ciencias Sociales</title>
-  <link rel="stylesheet" href="css/estilos.css?v=tres1" />
+  <link rel="stylesheet" href="css/estilos.css?v=ctx1" />
 </head>
 <body>
   <div class="app-shell">
@@ -182,6 +182,20 @@
               <div class="campo-btn">
                 <button id="btn-cargar" class="btn-morado" type="button">Cargar sesión</button>
               </div>
+            </div>
+          </div>
+
+          
+          <div id="panel-contextualizacion" class="contexto-previo-card oculto">
+            <div class="contexto-previo-head">
+              <h3 id="titulo-contextualizacion" class="contexto-previo-titulo">Contextualización de la sesión</h3>
+              <span id="etiqueta-contextualizacion" class="chip-morado">Preparación previa</span>
+            </div>
+            <p id="texto-contextualizacion" class="texto-muted" style="margin:0; font-size:0.92rem;"></p>
+            <ul id="puntos-contextualizacion" class="contexto-previo-lista"></ul>
+            <div class="contexto-previo-acciones">
+              <button id="btn-comenzar-preguntas" class="btn-morado" type="button">Iniciar preguntas ahora</button>
+              <button id="btn-alternar-contextualizacion" class="btn-borde" type="button">Ocultar / Mostrar</button>
             </div>
           </div>
 
@@ -407,6 +421,6 @@
     </div>
   </div>
 
-  <script src="js/app.js?v=tres1"></script>
+  <script src="js/app.js?v=ctx1"></script>
 </body>
 </html>

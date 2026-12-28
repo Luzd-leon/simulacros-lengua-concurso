@@ -869,3 +869,48 @@ html[data-dispositivo="pc"] .content { padding: 1.6rem; max-width: 1060px; }
   font-size: 0.85rem;
   color: var(--muted);
 }
+
+/* Contextualización previa antes de iniciar cada sesión */
+.contexto-previo-card {
+  background: linear-gradient(145deg, rgba(139, 92, 246, 0.14), var(--surface));
+  border: 1.5px solid var(--purple);
+  border-radius: 14px;
+  padding: 1.15rem 1.3rem;
+  display: grid;
+  gap: 0.7rem;
+}
+
+.contexto-previo-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.contexto-previo-titulo {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.contexto-previo-lista {
+  margin: 0;
+  padding-left: 1.15rem;
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.contexto-previo-lista strong {
+  color: var(--text);
+}
+
+.contexto-previo-acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 0.2rem;
+}

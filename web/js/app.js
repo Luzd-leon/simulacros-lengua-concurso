@@ -486,6 +486,7 @@ async function cargarSesion() {
   document.getElementById("titulo-sesion").textContent = sesionActual.titulo || (sesionCod + " · " + perfil.area);
   document.getElementById("subtitulo-sesion").textContent = "Concursante: " + perfil.nombre + " · Área: " + perfil.area;
 
+  mostrarContextualizacionSesion(perfil, sesionCod);
   renderizarPreguntas();
 }
 
@@ -719,7 +720,8 @@ function aplicarFiltroEje(eje) {
   const badgeEje = document.getElementById("badge-eje-activo");
   if (badgeEje) badgeEje.textContent = "Estamento: " + (ETIQUETAS_EJES[eje] || eje);
   mostrarVista("simulacro");
-  if (sesionActual) renderizarPreguntas();
+  if (sesionActual) mostrarContextualizacionSesion(perfil, sesionCod);
+  renderizarPreguntas();
 }
 
 function configurarModalidadRuta() {
@@ -837,6 +839,17 @@ function initApp() {
   });
 
   configurarModalidadRuta();
+
+  document.getElementById("btn-comenzar-preguntas")?.addEventListener("click", () => {
+    document.getElementById("lista-preguntas")?.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
+
+  document.getElementById("btn-alternar-contextualizacion")?.addEventListener("click", () => {
+    const txt = document.getElementById("texto-contextualizacion");
+    const ul = document.getElementById("puntos-contextualizacion");
+    if (txt) txt.classList.toggle("oculto");
+    if (ul) ul.classList.toggle("oculto");
+  });
   actualizarDisplayCrono();
 
   document.getElementById("btn-crono-toggle")?.addEventListener("click", alternarCronometro);
@@ -849,14 +862,16 @@ function initApp() {
     soloFalladasActivo = false;
     document.getElementById("btn-filtro-todas-preg")?.classList.add("activa");
     document.getElementById("btn-filtro-falladas")?.classList.remove("activa");
-    if (sesionActual) renderizarPreguntas();
+    if (sesionActual) mostrarContextualizacionSesion(perfil, sesionCod);
+  renderizarPreguntas();
   });
 
   document.getElementById("btn-filtro-falladas")?.addEventListener("click", () => {
     soloFalladasActivo = true;
     document.getElementById("btn-filtro-falladas")?.classList.add("activa");
     document.getElementById("btn-filtro-todas-preg")?.classList.remove("activa");
-    if (sesionActual) renderizarPreguntas();
+    if (sesionActual) mostrarContextualizacionSesion(perfil, sesionCod);
+  renderizarPreguntas();
   });
   aplicarModoDispositivo(localStorage.getItem(DISPOSITIVO_KEY) || "auto");
   aplicarTema(localStorage.getItem(TEMA_KEY) || "morado-negro");
@@ -917,4 +932,43 @@ async function sincronizarDesdeSheets(mostrarAviso = false) {
   } finally {
     if (btn) btn.textContent = "☁️ Sincronizar Sheets";
   }
+}
+
+const CONTEXTO_POR_AREA = {
+  lengua: {
+    titulo: "Marco de lectura · Lengua Castellana",
+    intro: "Antes de responder cada ítem, identifica qué exige el enunciado: interpretar el sentido global del texto, analizar la intención comunicativa y el discurso, o tomar una decisión didáctica y normativa en el aula.",
+    puntos: [
+      "<strong>Lectura crítica y pragmática:</strong> distingue lo dicho literalmente de lo implícito, el propósito del autor y el efecto sobre el interlocutor.",
+      "<strong>Literatura y didáctica:</strong> ubica recursos, voces o estrategias de escritura en su contexto y en el desarrollo de competencias de los estudiantes.",
+      "<strong>Casos y normativa:</strong> privilegia el debido proceso, la evaluación formativa y la protección de derechos frente a soluciones extremas."
+    ]
+  },
+  sociales: {
+    titulo: "Marco de análisis · Ciencias Sociales",
+    intro: "Antes de marcar tu opción, observa el fenómeno social, histórico, geográfico o ciudadano planteado y evalúa las causas, los actores implicados y los criterios normativos o pedagógicos del caso.",
+    puntos: [
+      "<strong>Historia, espacio y ciudadanía:</strong> relaciona causas múltiples, fuentes, dinámicas territoriales y principios del Estado social de derecho.",
+      "<strong>Lectura y datos en contexto:</strong> verifica las condiciones exactas del enunciado o tabla antes de inferir o calcular sin calculadora.",
+      "<strong>Convivencia y ética docente:</strong> actúa con escucha, protocolos institucionales y enfoque formativo en lugar de medidas apresuradas."
+    ]
+  }
+};
+
+function mostrarContextualizacionSesion(perfil, sesionCod) {
+  const panel = document.getElementById("panel-contextualizacion");
+  const tit = document.getElementById("titulo-contextualizacion");
+  const etq = document.getElementById("etiqueta-contextualizacion");
+  const txt = document.getElementById("texto-contextualizacion");
+  const ul = document.getElementById("puntos-contextualizacion");
+  if (!panel || !tit || !txt || !ul) return;
+
+  const cfg = CONTEXTO_POR_AREA[perfil.carpeta] || CONTEXTO_POR_AREA.lengua;
+  tit.textContent = cfg.titulo + " · " + sesionCod.toUpperCase();
+  if (etq) etq.textContent = perfil.nombre + " (" + perfil.area + ")";
+  txt.textContent = cfg.intro;
+  ul.innerHTML = cfg.puntos.map((p) => "<li>" + p + "</li>").join("");
+  panel.classList.remove("oculto");
+  ul.classList.remove("oculto");
+  txt.classList.remove("oculto");
 }
