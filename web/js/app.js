@@ -838,6 +838,8 @@ function initApp() {
   actualizarContadorFalladas();
   });
 
+  configurarObjetivoMeta();
+  renderizarMapa32Pasos();
   configurarModalidadRuta();
 
   document.getElementById("btn-comenzar-preguntas")?.addEventListener("click", () => {
@@ -971,4 +973,159 @@ function mostrarContextualizacionSesion(perfil, sesionCod) {
   panel.classList.remove("oculto");
   ul.classList.remove("oculto");
   txt.classList.remove("oculto");
+}
+
+const OBJETIVOS_META = [
+  {
+    titulo: "Ingresar a la carrera docente",
+    subtitulo: "La meta: presentar el concurso de méritos y ganarte la plaza."
+  },
+  {
+    titulo: "Ascenso o reubicación salarial",
+    subtitulo: "La meta: consolidar práctica pedagógica, normativa y evidencias para avanzar."
+  }
+];
+
+const ESTACIONES_32_PASOS = [
+  { id: "partida", nombre: "PUNTO DE PARTIDA", desc: "Conoce la meta", total: 3, vista: "inicio", accionLabel: "Ir al plan de 25 días" },
+  { id: "leer", nombre: "LEER", desc: "Lectura crítica e inferencial", total: 3, vista: "simulacro", accionLabel: "Abrir simulacro" },
+  { id: "mod1", nombre: "MÓDULO 1", desc: "El ser maestro", total: 4, vista: "normativa", accionLabel: "Ver normativa clave" },
+  { id: "practica", nombre: "PRÁCTICA", desc: "Planear y enseñar", total: 3, vista: "simulacro", accionLabel: "Practicar sesión" },
+  { id: "mod2", nombre: "MÓDULO 2", desc: "Normativa y régimen", total: 5, vista: "resumenes", accionLabel: "Ver resúmenes 1 pág." },
+  { id: "mod3", nombre: "MÓDULO 3", desc: "Los profes en contexto", total: 4, vista: "normativa", accionLabel: "Revisar casos" },
+  { id: "resolver", nombre: "RESOLVER", desc: "Práctica diaria", total: 3, vista: "simulacro", accionLabel: "Resolver preguntas" },
+  { id: "envivo", nombre: "EN VIVO", desc: "Repaso y análisis", total: 2, vista: "banco", accionLabel: "Explorar 500 ítems" },
+  { id: "ensayar", nombre: "ENSAYAR", desc: "Simulacros con ritmo", total: 4, vista: "simulacro", accionLabel: "Iniciar con cronómetro" },
+  { id: "meta", nombre: "LA META", desc: "Presentar el concurso", total: 1, vista: "tablero", accionLabel: "Ver tablero y avance" }
+];
+
+const PASOS_32_KEY = "simulacro_concurso_pasos32_v1";
+let indiceObjetivoActual = 0;
+let estacionActivaId = "partida";
+
+function leerPasos32() {
+  const raw = localStorage.getItem(PASOS_32_KEY);
+  if (raw) {
+    try { return JSON.parse(raw); } catch (_) {}
+  }
+  const init = {};
+  ESTACIONES_32_PASOS.forEach((e) => { init[e.id] = 0; });
+  return init;
+}
+
+function guardarPasos32(mapa) {
+  localStorage.setItem(PASOS_32_KEY, JSON.stringify(mapa));
+}
+
+async function sincronizarPasosEnSheets(completados, totalPasos) {
+  if (!ENDPOINT_REMOTO) return;
+  try {
+    const pid = document.getElementById("select-participante")?.value || "p1";
+    const perfil = PERFILES[pid] || PERFILES.p1;
+    await fetch(ENDPOINT_REMOTO, {
+      method: "POST",
+      mode: "no-cors",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify({
+        sesion: "RUTA-32-PASOS (" + completados + "/" + totalPasos + ")",
+        area: perfil.area,
+        participante_id: pid,
+        participante_nombre: perfil.nombre,
+        aciertos: completados,
+        errores: Math.max(0, totalPasos - completados),
+        total: totalPasos
+      })
+    });
+  } catch (_) {}
+}
+
+function renderizarMapa32Pasos() {
+  const contMapa = document.getElementById("mapa-estaciones");
+  const contDet = document.getElementById("detalle-estacion-activa");
+  const txtProg = document.getElementById("texto-progreso-32");
+  const barra = document.getElementById("barra-meta-32");
+  const badgeSync = document.getElementById("badge-sync-meta");
+  if (!contMapa || !contDet) return;
+
+  const pasosMap = leerPasos32();
+  const totalPasos = ESTACIONES_32_PASOS.reduce((acc, e) => acc + e.total, 0);
+  const completados = ESTACIONES_32_PASOS.reduce((acc, e) => acc + Math.min(e.total, Number(pasosMap[e.id] || 0)), 0);
+  const pct = totalPasos > 0 ? Math.round((completados / totalPasos) * 100) : 0;
+
+  if (txtProg) txtProg.textContent = pct + "% · " + completados + " de " + totalPasos + " pasos";
+  if (barra) barra.style.width = pct + "%";
+  if (badgeSync) {
+    badgeSync.textContent = ENDPOINT_REMOTO ? "Conectado a Google Sheets" : "Guardado local";
+  }
+
+  contMapa.innerHTML = ESTACIONES_32_PASOS.map((est) => {
+    const hechos = Math.min(est.total, Number(pasosMap[est.id] || 0));
+    const activa = est.id === estacionActivaId ? "activa" : "";
+    const completa = hechos >= est.total ? "completa" : "";
+    return (
+      '<button type="button" class="estacion-btn ' + activa + ' ' + completa + '" data-est-id="' + est.id + '">' +
+        '<span class="estacion-circulo">' + hechos + "/" + est.total + "</span>" +
+        '<span class="estacion-nombre">' + est.nombre + "</span>" +
+        '<span class="estacion-desc">' + est.desc + "</span>" +
+      "</button>"
+    );
+  }).join("");
+
+  contMapa.querySelectorAll(".estacion-btn").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      estacionActivaId = btn.getAttribute("data-est-id") || "partida";
+      renderizarMapa32Pasos();
+    });
+  });
+
+  const estSel = ESTACIONES_32_PASOS.find((e) => e.id === estacionActivaId) || ESTACIONES_32_PASOS[0];
+  const hechosSel = Math.min(estSel.total, Number(pasosMap[estSel.id] || 0));
+
+  contDet.innerHTML =
+    '<div>' +
+      '<strong>' + estSel.nombre + " · " + estSel.desc + " (" + hechosSel + "/" + estSel.total + ")</strong>" +
+      '<p class="texto-muted">Marca los pasos completados en esta etapa y se reflejarán en tu barra general.</p>' +
+    "</div>" +
+    '<div class="cronometro-controles">' +
+      '<button id="btn-paso-menos" class="btn-mini" type="button">-1 paso</button>' +
+      '<button id="btn-paso-mas" class="btn-morado" type="button" style="padding:0.42rem 0.85rem; font-size:0.84rem;">+1 paso completado</button>' +
+      '<button id="btn-ir-estacion" class="btn-borde" type="button" style="padding:0.4rem 0.75rem; font-size:0.84rem;">' + estSel.accionLabel + "</button>" +
+    "</div>";
+
+  document.getElementById("btn-paso-mas")?.addEventListener("click", async () => {
+    const actualMap = leerPasos32();
+    const cur = Number(actualMap[estSel.id] || 0);
+    actualMap[estSel.id] = Math.min(estSel.total, cur + 1);
+    guardarPasos32(actualMap);
+    renderizarMapa32Pasos();
+    const nuevoTotal = ESTACIONES_32_PASOS.reduce((acc, e) => acc + Math.min(e.total, Number(actualMap[e.id] || 0)), 0);
+    await sincronizarPasosEnSheets(nuevoTotal, totalPasos);
+  });
+
+  document.getElementById("btn-paso-menos")?.addEventListener("click", () => {
+    const actualMap = leerPasos32();
+    const cur = Number(actualMap[estSel.id] || 0);
+    actualMap[estSel.id] = Math.max(0, cur - 1);
+    guardarPasos32(actualMap);
+    renderizarMapa32Pasos();
+  });
+
+  document.getElementById("btn-ir-estacion")?.addEventListener("click", () => {
+    mostrarVista(estSel.vista);
+    if (estSel.vista === "simulacro" && !sesionActual) cargarSesion();
+  });
+}
+
+function configurarObjetivoMeta() {
+  const btn = document.getElementById("btn-cambiar-objetivo");
+  const tit = document.getElementById("meta-titulo");
+  const sub = document.getElementById("meta-subtitulo");
+  if (!btn || !tit || !sub) return;
+
+  btn.addEventListener("click", () => {
+    indiceObjetivoActual = (indiceObjetivoActual + 1) % OBJETIVOS_META.length;
+    const obj = OBJETIVOS_META[indiceObjetivoActual];
+    tit.textContent = obj.titulo;
+    sub.textContent = obj.subtitulo;
+  });
 }

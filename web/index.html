@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Concurso Docente · Lengua Castellana y Ciencias Sociales</title>
-  <link rel="stylesheet" href="css/estilos.css?v=ctx1" />
+  <link rel="stylesheet" href="css/estilos.css?v=mapa32" />
 </head>
 <body>
   <div class="app-shell">
@@ -78,6 +78,35 @@
           <div class="hero-header">
             <h1>Simulacros Concurso Docente</h1>
             <p>Preparación diferenciada para <strong>LuzD-León</strong> (<strong>Lengua Castellana</strong>) y <strong>Edwarm</strong> (<strong>Ciencias Sociales</strong>), adaptada automáticamente a celular y computador.</p>
+          </div>
+
+          
+          <div id="meta-32-pasos" class="meta-card">
+            <div class="meta-top">
+              <div class="meta-identidad">
+                <div class="meta-icono">✦</div>
+                <div>
+                  <h2 id="meta-titulo" class="meta-titulo">Ingresar a la carrera docente</h2>
+                  <p id="meta-subtitulo" class="meta-sub">La meta: presentar el concurso de méritos y ganarte la plaza.</p>
+                </div>
+              </div>
+              <button id="btn-cambiar-objetivo" class="btn-borde" type="button">Cambiar mi objetivo</button>
+            </div>
+
+            <div class="barra-track">
+              <div id="barra-meta-32" class="barra-fill" style="width: 0%;"></div>
+            </div>
+
+            <div class="meta-resumen-linea">
+              <span><strong id="texto-progreso-32">0% · 0 de 32 pasos</strong> · Empieza por donde quieras: el mapa recuerda en qué ibas.</span>
+              <span id="badge-sync-meta" class="chip-borde">Sincronizado con Google Sheets</span>
+            </div>
+
+            <div class="mapa-scroll">
+              <div id="mapa-estaciones" class="mapa-estaciones"></div>
+            </div>
+
+            <div id="detalle-estacion-activa" class="estacion-detalle-box"></div>
           </div>
 
           <article class="hero-card">
@@ -421,6 +450,6 @@
     </div>
   </div>
 
-  <script src="js/app.js?v=ctx1"></script>
+  <script src="js/app.js?v=mapa32"></script>
 </body>
 </html>
