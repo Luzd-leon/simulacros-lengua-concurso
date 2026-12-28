@@ -1925,3 +1925,24 @@ document.addEventListener("DOMContentLoaded", () => {
 
   document.getElementById("form-crear-usuario")?.addEventListener("submit", registrarNuevoUsuario);
 });
+
+function aplicarFiltroProgresoUsuario() {
+  const ses = (typeof leerSesionUsuario === "function") ? leerSesionUsuario() : null;
+  const msgEl = document.getElementById("auth-mensaje");
+  if (!ses || !ses.usuario) return;
+
+  const esAdmin = (ses.rol || "").toLowerCase() === "admin";
+  if (msgEl) {
+    msgEl.textContent = esAdmin
+      ? "Modo administrador (" + (ses.nombre || ses.usuario) + "): puedes consultar el progreso general y crear usuarios."
+      : "Consultando progreso de " + (ses.nombre || ses.usuario) + " (@" + ses.usuario + ").";
+  }
+
+  if (typeof renderizarTablero === "function") {
+    renderizarTablero();
+  }
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  aplicarFiltroProgresoUsuario();
+});
