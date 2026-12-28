@@ -1271,3 +1271,41 @@ html[data-dispositivo="pc"] .content { padding: 1.6rem; max-width: 1060px; }
   background: var(--tab-soft, rgba(124, 58, 237, 0.1));
   color: var(--tab-grad-b, #4c1d95);
 }
+
+/* Autenticación por usuario y contraseña para consultar progreso */
+.auth-panel-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1rem 1.15rem;
+  margin-bottom: 1rem;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.auth-form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.auth-input {
+  background: var(--surface-2);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 0.52rem 0.75rem;
+  font-size: 0.88rem;
+  font-family: inherit;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.auth-estado-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.6rem;
+}

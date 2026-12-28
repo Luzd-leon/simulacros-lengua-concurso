@@ -1735,3 +1735,193 @@ document.addEventListener("click", (ev) => {
     });
   }
 }, true);
+
+const AUTH_SESION_KEY = "simulacro_concurso_usuario_activo_v1";
+const USUARIOS_LOCAL_KEY = "simulacro_concurso_usuarios_local_v1";
+
+async function calcularHashSha256(texto) {
+  const enc = new TextEncoder();
+  const data = enc.encode(String(texto || ""));
+  const buf = await crypto.subtle.digest("SHA-256", data);
+  return Array.from(new Uint8Array(buf)).map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+function leerSesionUsuario() {
+  try {
+    const raw = localStorage.getItem(AUTH_SESION_KEY);
+    return raw ? JSON.parse(raw) : null;
+  } catch (_) {
+    return null;
+  }
+}
+
+function guardarSesionUsuario(usr) {
+  if (usr) {
+    localStorage.setItem(AUTH_SESION_KEY, JSON.stringify(usr));
+  } else {
+    localStorage.removeItem(AUTH_SESION_KEY);
+  }
+}
+
+function leerUsuariosLocales() {
+  try {
+    const raw = localStorage.getItem(USUARIOS_LOCAL_KEY);
+    return raw ? JSON.parse(raw) : [];
+  } catch (_) {
+    return [];
+  }
+}
+
+function guardarUsuariosLocales(lista) {
+  localStorage.setItem(USUARIOS_LOCAL_KEY, JSON.stringify(lista || []));
+}
+
+function actualizarVistaAuth() {
+  const ses = leerSesionUsuario();
+  const boxLog = document.getElementById("auth-estado-logueado");
+  const formLogin = document.getElementById("form-login-usuario");
+  const nomEl = document.getElementById("auth-nombre-activo");
+  const metaEl = document.getElementById("auth-meta-activo");
+  const btnCrear = document.getElementById("btn-toggle-crear-usuario");
+  const formCrear = document.getElementById("form-crear-usuario");
+
+  if (!boxLog || !formLogin) return;
+
+  if (ses && ses.usuario) {
+    boxLog.classList.remove("oculto");
+    formLogin.classList.add("oculto");
+    if (nomEl) nomEl.textContent = ses.nombre || ses.usuario;
+    if (metaEl) metaEl.textContent = "(@" + ses.usuario + " · " + (ses.area || "General") + " · " + (ses.rol || "lector_progreso") + ")";
+    if (btnCrear) {
+      const esAdmin = (ses.rol || "").toLowerCase() === "admin";
+      btnCrear.classList.toggle("oculto", !esAdmin);
+    }
+  } else {
+    boxLog.classList.add("oculto");
+    formLogin.classList.remove("oculto");
+    if (formCrear) formCrear.classList.add("oculto");
+  }
+}
+
+async function autenticarUsuario(usuario, password) {
+  const usrClean = String(usuario || "").trim().toLowerCase();
+  const passHash = await calcularHashSha256(password);
+  const msgEl = document.getElementById("auth-mensaje");
+
+  if (typeof ENDPOINT_REMOTO !== "undefined" && ENDPOINT_REMOTO) {
+    try {
+      const url = ENDPOINT_REMOTO + (ENDPOINT_REMOTO.includes("?") ? "&" : "?") +
+        "action=login&usuario=" + encodeURIComponent(usrClean) +
+        "&password_hash=" + encodeURIComponent(passHash);
+      const res = await fetch(url);
+      if (res.ok) {
+        const data = await res.json();
+        if (data && data.ok && data.usuario) {
+          guardarSesionUsuario(data.usuario);
+          actualizarVistaAuth();
+          if (msgEl) msgEl.textContent = "Sesión iniciada para " + (data.usuario.nombre || usrClean) + ".";
+          if (typeof sincronizarDesdeSheets === "function") sincronizarDesdeSheets(true);
+          return;
+        }
+      }
+    } catch (_) {}
+  }
+
+  const locales = leerUsuariosLocales();
+  const encontrado = locales.find((u) => u.usuario === usrClean && u.password_hash === passHash);
+  if (encontrado) {
+    const perfilActivo = {
+      usuario: encontrado.usuario,
+      nombre: encontrado.nombre || encontrado.usuario,
+      area: encontrado.area || "General",
+      rol: encontrado.rol || "lector_progreso"
+    };
+    guardarSesionUsuario(perfilActivo);
+    actualizarVistaAuth();
+    if (msgEl) msgEl.textContent = "Sesión local iniciada para " + perfilActivo.nombre + ".";
+    return;
+  }
+
+  if (msgEl) {
+    msgEl.textContent = "Usuario o contraseña no válidos. Verifica tus datos o configura la pestaña Usuarios en Google Sheets.";
+  }
+}
+
+async function registrarNuevoUsuario(ev) {
+  ev.preventDefault();
+  const ses = leerSesionUsuario();
+  const msgEl = document.getElementById("auth-mensaje");
+  if (!ses || (ses.rol || "").toLowerCase() !== "admin") {
+    if (msgEl) msgEl.textContent = "Solo una cuenta con rol admin puede crear nuevos usuarios.";
+    return;
+  }
+
+  const username = String(document.getElementById("nuevo-usr-username")?.value || "").trim().toLowerCase();
+  const nombre = String(document.getElementById("nuevo-usr-nombre")?.value || "").trim();
+  const area = String(document.getElementById("nuevo-usr-area")?.value || "General").trim();
+  const pass = String(document.getElementById("nuevo-usr-pass")?.value || "");
+
+  if (!username || !pass) {
+    if (msgEl) msgEl.textContent = "Indica al menos el nombre de usuario y una contraseña inicial.";
+    return;
+  }
+
+  const password_hash = await calcularHashSha256(pass);
+  const nuevoObj = {
+    usuario: username,
+    nombre: nombre || username,
+    area,
+    rol: "lector_progreso",
+    password_hash
+  };
+
+  const lista = leerUsuariosLocales().filter((u) => u.usuario !== username);
+  lista.push(nuevoObj);
+  guardarUsuariosLocales(lista);
+
+  if (typeof ENDPOINT_REMOTO !== "undefined" && ENDPOINT_REMOTO) {
+    try {
+      await fetch(ENDPOINT_REMOTO, {
+        method: "POST",
+        mode: "no-cors",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify({
+          action: "crear_usuario",
+          usuario: nuevoObj.usuario,
+          nombre: nuevoObj.nombre,
+          area: nuevoObj.area,
+          rol: nuevoObj.rol,
+          password_hash: nuevoObj.password_hash
+        })
+      });
+    } catch (_) {}
+  }
+
+  document.getElementById("form-crear-usuario")?.reset();
+  document.getElementById("form-crear-usuario")?.classList.add("oculto");
+  if (msgEl) msgEl.textContent = "Usuario '" + username + "' creado. Compártele su usuario y contraseña para que consulte su progreso.";
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  actualizarVistaAuth();
+
+  document.getElementById("form-login-usuario")?.addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    const u = document.getElementById("login-usuario")?.value || "";
+    const p = document.getElementById("login-password")?.value || "";
+    await autenticarUsuario(u, p);
+  });
+
+  document.getElementById("btn-cerrar-sesion-usr")?.addEventListener("click", () => {
+    guardarSesionUsuario(null);
+    actualizarVistaAuth();
+    const msg = document.getElementById("auth-mensaje");
+    if (msg) msg.textContent = "Sesión cerrada.";
+  });
+
+  document.getElementById("btn-toggle-crear-usuario")?.addEventListener("click", () => {
+    document.getElementById("form-crear-usuario")?.classList.toggle("oculto");
+  });
+
+  document.getElementById("form-crear-usuario")?.addEventListener("submit", registrarNuevoUsuario);
+});

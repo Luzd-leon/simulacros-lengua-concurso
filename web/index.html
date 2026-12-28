@@ -75,6 +75,35 @@
 
       <main class="content">
         <section id="vista-inicio" class="vista activa">
+
+        <div id="panel-auth-usuario" class="auth-panel-box">
+          <div id="auth-estado-logueado" class="auth-estado-bar oculto">
+            <div>
+              <strong id="auth-nombre-activo">Sesión activa</strong>
+              <span id="auth-meta-activo" class="texto-muted" style="margin-left:0.4rem; font-size:0.84rem;"></span>
+            </div>
+            <div class="cronometro-controles">
+              <button id="btn-toggle-crear-usuario" class="btn-mini oculto" type="button">+ Nuevo usuario</button>
+              <button id="btn-cerrar-sesion-usr" class="btn-borde" type="button" style="padding:0.35rem 0.7rem; font-size:0.8rem;">Cerrar sesión</button>
+            </div>
+          </div>
+
+          <form id="form-login-usuario" class="auth-form-grid">
+            <input id="login-usuario" class="auth-input" type="text" placeholder="Usuario (ej. luzd.leon)" autocomplete="username" required />
+            <input id="login-password" class="auth-input" type="password" placeholder="Contraseña" autocomplete="current-password" required />
+            <button id="btn-iniciar-sesion-usr" class="btn-morado" type="submit" style="padding:0.52rem 0.9rem; font-size:0.86rem;">Ingresar y ver progreso</button>
+          </form>
+
+          <form id="form-crear-usuario" class="auth-form-grid oculto">
+            <input id="nuevo-usr-username" class="auth-input" type="text" placeholder="Nuevo usuario" />
+            <input id="nuevo-usr-nombre" class="auth-input" type="text" placeholder="Nombre visible" />
+            <input id="nuevo-usr-area" class="auth-input" type="text" placeholder="Área (ej. Lengua / Sociales)" />
+            <input id="nuevo-usr-pass" class="auth-input" type="password" placeholder="Contraseña inicial" />
+            <button id="btn-guardar-nuevo-usr" class="btn-mini activa" type="submit">Guardar usuario</button>
+          </form>
+
+          <div id="auth-mensaje" class="texto-muted" style="font-size:0.82rem;">Inicia sesión con tu usuario y contraseña para consultar o sincronizar tu progreso.</div>
+        </div>
           <div class="hero-header">
             <h1>Simulacros Concurso Docente</h1>
             <p>Preparación diferenciada para <strong>LuzD-León</strong> (<strong>Lengua Castellana</strong>) y <strong>Edwarm</strong> (<strong>Ciencias Sociales</strong>), adaptada automáticamente a celular y computador.</p>
@@ -462,6 +491,6 @@
     </div>
   </div>
 
-  <script src="js/app.js?v=allmod1"></script>
+  <script src="js/app.js?v=authusr1"></script>
 </body>
 </html>
