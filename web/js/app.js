@@ -1202,8 +1202,29 @@ function renderizarMapaEtapas() {
   });
 }
 
+
+function entrarEnEstacionOModulo(estId, vistaDestino) {
+  if (typeof estacionActivaId !== "undefined") {
+    estacionActivaId = estId || "partida";
+  }
+  if (typeof renderizarMapa32Pasos === "function") {
+    renderizarMapa32Pasos();
+  }
+  const destino = vistaDestino || "resumenes";
+  mostrarVista(destino);
+  if (destino === "resumenes" && typeof renderizarResumenes === "function") {
+    renderizarResumenes("guia-34");
+  }
+  if (destino === "simulacro" && typeof sesionActual !== "undefined" && !sesionActual) {
+    cargarSesion();
+  }
+}
+
 function manejarClickGlobal(ev) {
-  const estBtn = ev.target && ev.target.closest ? ev.target.closest(".estacion-btn") : null;
+  const target = ev.target && ev.target.closest ? ev.target : null;
+  if (!target) return;
+
+  const estBtn = target.closest(".estacion-btn");
   if (estBtn) {
     ev.preventDefault();
     const idEst = estBtn.getAttribute("data-est-id") || "partida";
@@ -1223,7 +1244,7 @@ function manejarClickGlobal(ev) {
     return;
   }
 
-  if (ev.target && ev.target.closest && ev.target.closest("#btn-ir-estacion")) {
+  if (target.closest("#btn-ir-estacion")) {
     ev.preventDefault();
     const actualId = (typeof estacionActivaId !== "undefined") ? estacionActivaId : "partida";
     const estObj = (typeof ESTACIONES_32_PASOS !== "undefined")
@@ -1233,7 +1254,7 @@ function manejarClickGlobal(ev) {
     return;
   }
 
-  const btnMarcar = ev.target && ev.target.closest ? ev.target.closest(".btn-marcar-paso") : null;
+  const btnMarcar = target.closest(".btn-marcar-paso");
   if (btnMarcar && typeof leerPasosEtapas === "function") {
     ev.preventDefault();
     const num = Number(btnMarcar.getAttribute("data-paso-num"));
@@ -1244,7 +1265,7 @@ function manejarClickGlobal(ev) {
     return;
   }
 
-  const btnIrPaso = ev.target && ev.target.closest ? ev.target.closest(".btn-ir-paso") : null;
+  const btnIrPaso = target.closest(".btn-ir-paso");
   if (btnIrPaso) {
     ev.preventDefault();
     const v = btnIrPaso.getAttribute("data-vista-paso") || "resumenes";
@@ -1258,8 +1279,6 @@ function manejarClickGlobal(ev) {
     }
     return;
   }
-  const target = ev.target;
-  if (!target || !target.closest) return;
 
   const btnNav = target.closest(".nav-item[data-vista], .bottom-nav-btn[data-vista]");
   if (btnNav) {
@@ -1435,22 +1454,5 @@ function manejarClickGlobal(ev) {
     actualizarTarjetaPregunta(preg, op);
     actualizarProgreso();
     if (typeof actualizarContadorFalladas === "function") actualizarContadorFalladas();
-  }
-}
-
-function entrarEnEstacionOModulo(estId, vistaDestino) {
-  if (typeof estacionActivaId !== "undefined") {
-    estacionActivaId = estId || "partida";
-  }
-  if (typeof renderizarMapa32Pasos === "function") {
-    renderizarMapa32Pasos();
-  }
-  const destino = vistaDestino || "resumenes";
-  mostrarVista(destino);
-  if (destino === "resumenes" && typeof renderizarResumenes === "function") {
-    renderizarResumenes("guia-34");
-  }
-  if (destino === "simulacro" && !sesionActual) {
-    cargarSesion();
   }
 }
