@@ -751,21 +751,7 @@ function configurarModalidadRuta() {
 }
 
 function initApp() {
-  document.querySelectorAll(".nav-item[data-vista], .bottom-nav-btn[data-vista]").forEach((btn) => {
-    btn.addEventListener("click", () => mostrarVista(btn.getAttribute("data-vista")));
-  });
-
-  document.querySelectorAll(".filtro-eje").forEach((btn) => {
-    btn.addEventListener("click", () => aplicarFiltroEje(btn.getAttribute("data-eje")));
-  });
-
-  document.querySelectorAll(".pill-plan").forEach((btn) => {
-    btn.addEventListener("click", () => renderizarPlan(btn.getAttribute("data-plan")));
-  });
-
-  document.querySelectorAll(".btn-dispositivo").forEach((btn) => {
-    btn.addEventListener("click", () => aplicarModoDispositivo(btn.getAttribute("data-modo")));
-  });
+  document.addEventListener("click", manejarClickGlobal);
 
   window.addEventListener("resize", () => {
     const pref = localStorage.getItem(DISPOSITIVO_KEY) || "auto";
@@ -777,111 +763,23 @@ function initApp() {
     if (document.getElementById("vista-simulacro")?.classList.contains("activa")) cargarSesion();
   });
 
-  document.getElementById("btn-tema")?.addEventListener("click", () => {
-    const actual = document.documentElement.getAttribute("data-tema");
-    aplicarTema(actual === "claro" ? "morado-negro" : "claro");
-  });
-
-  document.getElementById("btn-menu")?.addEventListener("click", () => {
-    document.getElementById("sidebar")?.classList.toggle("abierta");
-  });
-
-  document.getElementById("btn-acordeon")?.addEventListener("click", () => {
-    const body = document.getElementById("contenido-acordeon");
-    const icon = document.getElementById("icono-acordeon");
-    if (!body) return;
-    const abierto = !body.classList.contains("oculto");
-    body.classList.toggle("oculto");
-    if (icon) icon.textContent = abierto ? "▾" : "▴";
-  });
-
-  document.getElementById("btn-ir-simulacro")?.addEventListener("click", () => {
-    mostrarVista("simulacro");
-    cargarSesion();
-  });
-
-  document.getElementById("btn-ir-normativa")?.addEventListener("click", () => mostrarVista("normativa"));
-
-  document.getElementById("btn-ir-banco")?.addEventListener("click", () => {
-    mostrarVista("banco");
-    cargarInventarioBanco();
-  });
-
-  document.getElementById("btn-recargar-banco")?.addEventListener("click", cargarInventarioBanco);
-
   ["select-area-banco", "select-eje-banco"].forEach((id) => {
     document.getElementById(id)?.addEventListener("change", renderizarListaBanco);
   });
 
   document.getElementById("input-buscar-banco")?.addEventListener("input", renderizarListaBanco);
-  document.getElementById("btn-cargar")?.addEventListener("click", cargarSesion);
-  document.getElementById("btn-guardar-avance")?.addEventListener("click", guardarYsumarAvance);
-  document.getElementById("btn-reiniciar-sesion")?.addEventListener("click", cargarSesion);
-  document.getElementById("btn-exportar-json")?.addEventListener("click", exportarJson);
-  document.getElementById("celebracion-baile")?.addEventListener("click", () => {
-    document.getElementById("celebracion-baile")?.classList.add("oculto");
-  });
-  document.getElementById("llanto-error")?.addEventListener("click", () => {
-    document.getElementById("llanto-error")?.classList.add("oculto");
-  });
 
-  document.getElementById("lista-preguntas")?.addEventListener("click", (ev) => {
-    const btn = ev.target.closest(".opcion-btn");
-    if (!btn || !sesionActual) return;
-    const qid = btn.getAttribute("data-qid");
-    const op = btn.getAttribute("data-op");
-    const preg = sesionActual.preguntas.find((p) => p.id === qid);
-    if (!preg) return;
-    respuestasUsuario[qid] = op;
-    actualizarTarjetaPregunta(preg, op);
-    actualizarProgreso();
-  actualizarContadorFalladas();
-  });
-
-  configurarObjetivoMeta();
-  renderizarMapa32Pasos();
-  renderizarMapaEtapas();
+  if (typeof configurarObjetivoMeta === "function") configurarObjetivoMeta();
+  if (typeof renderizarMapa32Pasos === "function") renderizarMapa32Pasos();
+  if (typeof renderizarMapaEtapas === "function") renderizarMapaEtapas();
   configurarModalidadRuta();
-
-  document.getElementById("btn-comenzar-preguntas")?.addEventListener("click", () => {
-    document.getElementById("lista-preguntas")?.scrollIntoView({ behavior: "smooth", block: "start" });
-  });
-
-  document.getElementById("btn-alternar-contextualizacion")?.addEventListener("click", () => {
-    const txt = document.getElementById("texto-contextualizacion");
-    const ul = document.getElementById("puntos-contextualizacion");
-    if (txt) txt.classList.toggle("oculto");
-    if (ul) ul.classList.toggle("oculto");
-  });
-  actualizarDisplayCrono();
-
-  document.getElementById("btn-crono-toggle")?.addEventListener("click", alternarCronometro);
-  document.getElementById("btn-crono-reset")?.addEventListener("click", () => fijarMinutosCrono(30));
-  document.querySelectorAll("[data-min]").forEach((b) => {
-    b.addEventListener("click", () => fijarMinutosCrono(b.getAttribute("data-min")));
-  });
-
-  document.getElementById("btn-filtro-todas-preg")?.addEventListener("click", () => {
-    soloFalladasActivo = false;
-    document.getElementById("btn-filtro-todas-preg")?.classList.add("activa");
-    document.getElementById("btn-filtro-falladas")?.classList.remove("activa");
-    if (sesionActual) mostrarContextualizacionSesion(perfil, sesionCod);
-  renderizarPreguntas();
-  });
-
-  document.getElementById("btn-filtro-falladas")?.addEventListener("click", () => {
-    soloFalladasActivo = true;
-    document.getElementById("btn-filtro-falladas")?.classList.add("activa");
-    document.getElementById("btn-filtro-todas-preg")?.classList.remove("activa");
-    if (sesionActual) mostrarContextualizacionSesion(perfil, sesionCod);
-  renderizarPreguntas();
-  });
+  if (typeof actualizarDisplayCrono === "function") actualizarDisplayCrono();
   aplicarModoDispositivo(localStorage.getItem(DISPOSITIVO_KEY) || "auto");
   aplicarTema(localStorage.getItem(TEMA_KEY) || "morado-negro");
   actualizarBadgeArea();
   renderizarPlan("1dia");
   renderizarTablero();
-  sincronizarDesdeSheets(false);
+  if (typeof sincronizarDesdeSheets === "function") sincronizarDesdeSheets(false);
 }
 
 if (document.readyState === "loading") {
@@ -1302,4 +1200,185 @@ function renderizarMapaEtapas() {
       }
     });
   });
+}
+
+function manejarClickGlobal(ev) {
+  const target = ev.target;
+  if (!target || !target.closest) return;
+
+  const btnNav = target.closest(".nav-item[data-vista], .bottom-nav-btn[data-vista]");
+  if (btnNav) {
+    ev.preventDefault();
+    mostrarVista(btnNav.getAttribute("data-vista"));
+    return;
+  }
+
+  const btnEje = target.closest(".filtro-eje");
+  if (btnEje) {
+    ev.preventDefault();
+    aplicarFiltroEje(btnEje.getAttribute("data-eje"));
+    return;
+  }
+
+  const btnPlan = target.closest(".pill-plan");
+  if (btnPlan) {
+    ev.preventDefault();
+    renderizarPlan(btnPlan.getAttribute("data-plan"));
+    return;
+  }
+
+  const btnDisp = target.closest(".btn-dispositivo");
+  if (btnDisp) {
+    ev.preventDefault();
+    aplicarModoDispositivo(btnDisp.getAttribute("data-modo"));
+    return;
+  }
+
+  if (target.closest("#btn-tema")) {
+    ev.preventDefault();
+    const actual = document.documentElement.getAttribute("data-tema");
+    aplicarTema(actual === "claro" ? "morado-negro" : "claro");
+    return;
+  }
+
+  if (target.closest("#btn-menu")) {
+    ev.preventDefault();
+    document.getElementById("sidebar")?.classList.toggle("abierta");
+    return;
+  }
+
+  if (target.closest("#btn-acordeon")) {
+    ev.preventDefault();
+    const body = document.getElementById("contenido-acordeon");
+    const icon = document.getElementById("icono-acordeon");
+    if (body) {
+      const abierto = !body.classList.contains("oculto");
+      body.classList.toggle("oculto");
+      if (icon) icon.textContent = abierto ? "▾" : "▴";
+    }
+    return;
+  }
+
+  if (target.closest("#btn-ir-simulacro")) {
+    ev.preventDefault();
+    mostrarVista("simulacro");
+    cargarSesion();
+    return;
+  }
+
+  if (target.closest("#btn-ir-normativa")) {
+    ev.preventDefault();
+    mostrarVista("normativa");
+    return;
+  }
+
+  if (target.closest("#btn-ir-banco")) {
+    ev.preventDefault();
+    mostrarVista("banco");
+    cargarInventarioBanco();
+    return;
+  }
+
+  if (target.closest("#btn-recargar-banco")) {
+    ev.preventDefault();
+    cargarInventarioBanco();
+    return;
+  }
+
+  if (target.closest("#btn-cargar") || target.closest("#btn-reiniciar-sesion")) {
+    ev.preventDefault();
+    cargarSesion();
+    return;
+  }
+
+  if (target.closest("#btn-guardar-avance")) {
+    ev.preventDefault();
+    guardarYsumarAvance();
+    return;
+  }
+
+  if (target.closest("#btn-exportar-json")) {
+    ev.preventDefault();
+    exportarJson();
+    return;
+  }
+
+  if (target.closest("#btn-sync-sheets") && typeof sincronizarDesdeSheets === "function") {
+    ev.preventDefault();
+    sincronizarDesdeSheets(true);
+    return;
+  }
+
+  if (target.closest("#btn-crono-toggle") && typeof alternarCronometro === "function") {
+    ev.preventDefault();
+    alternarCronometro();
+    return;
+  }
+
+  if (target.closest("#btn-crono-reset") && typeof fijarMinutosCrono === "function") {
+    ev.preventDefault();
+    fijarMinutosCrono(30);
+    return;
+  }
+
+  const btnMin = target.closest("[data-min]");
+  if (btnMin && typeof fijarMinutosCrono === "function") {
+    ev.preventDefault();
+    fijarMinutosCrono(btnMin.getAttribute("data-min"));
+    return;
+  }
+
+  if (target.closest("#btn-filtro-todas-preg")) {
+    ev.preventDefault();
+    if (typeof soloFalladasActivo !== "undefined") soloFalladasActivo = false;
+    document.getElementById("btn-filtro-todas-preg")?.classList.add("activa");
+    document.getElementById("btn-filtro-falladas")?.classList.remove("activa");
+    if (sesionActual) renderizarPreguntas();
+    return;
+  }
+
+  if (target.closest("#btn-filtro-falladas")) {
+    ev.preventDefault();
+    if (typeof soloFalladasActivo !== "undefined") soloFalladasActivo = true;
+    document.getElementById("btn-filtro-falladas")?.classList.add("activa");
+    document.getElementById("btn-filtro-todas-preg")?.classList.remove("activa");
+    if (sesionActual) renderizarPreguntas();
+    return;
+  }
+
+  if (target.closest("#btn-comenzar-preguntas")) {
+    ev.preventDefault();
+    document.getElementById("lista-preguntas")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    return;
+  }
+
+  if (target.closest("#btn-alternar-contextualizacion")) {
+    ev.preventDefault();
+    document.getElementById("texto-contextualizacion")?.classList.toggle("oculto");
+    document.getElementById("puntos-contextualizacion")?.classList.toggle("oculto");
+    return;
+  }
+
+  if (target.closest("#celebracion-baile")) {
+    document.getElementById("celebracion-baile")?.classList.add("oculto");
+    return;
+  }
+
+  if (target.closest("#llanto-error")) {
+    document.getElementById("llanto-error")?.classList.add("oculto");
+    return;
+  }
+
+  const btnOp = target.closest(".opcion-btn");
+  if (btnOp && sesionActual) {
+    ev.preventDefault();
+    const qid = btnOp.getAttribute("data-qid");
+    const op = btnOp.getAttribute("data-op");
+    const preg = sesionActual.preguntas.find((p) => p.id === qid);
+    if (!preg) return;
+    respuestasUsuario[qid] = op;
+    actualizarTarjetaPregunta(preg, op);
+    actualizarProgreso();
+    if (typeof actualizarContadorFalladas === "function") actualizarContadorFalladas();
+  }
 }
