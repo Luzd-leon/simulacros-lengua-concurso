@@ -1,15 +1,13 @@
 {
+    "titulo":  "Prueba Diagnostica · 30 Preguntas",
     "total_preguntas":  30,
-    "titulo":  "Prueba Diagnóstica · 30 Preguntas",
     "preguntas":  [
                       {
-                          "respuesta_correcta":  "A",
                           "id":  "DIAG-01",
-                          "enunciado":  "[DIAG-01 · Lectura crítica e inferencia] En un ensayo sobre la lectura digital en jóvenes, la autora señala que leer en pantalla suele favorecer la exploración rápida de fragmentos antes que la lectura sostenida, pero aclara que esto no impide la comprensión profunda cuando el lector formula preguntas propias. ¿Cuál es la tesis central del fragmento?",
-                          "subtema":  "Lectura crítica e inferencia",
-                          "explicacion":  "La autora matiza el efecto de la lectura rápida en pantalla y condiciona la comprensión profunda a la actitud activa del lector al formular preguntas.",
                           "eje":  "lengua_castellana_disciplinar",
                           "area":  "Lengua Castellana",
+                          "subtema":  "Lectura critica",
+                          "enunciado":  "[DIAG-01 · Lectura critica] En un ensayo sobre lectura digital, se indica que explorar fragmentos en pantalla es distinto de sostener una lectura profunda si el lector no formula preguntas propias. Que implica esto para el trabajo en el aula?",
                           "opciones":  [
                                            "A",
                                            "B",
@@ -17,20 +15,20 @@
                                            "D"
                                        ],
                           "opciones_detalle":  {
-                                                   "C":  "Los jóvenes leen mejor en formato impreso sin necesidad de orientaciones didácticas.",
-                                                   "D":  "La velocidad de búsqueda en internet reemplaza la interpretación de textos complejos.",
-                                                   "B":  "La lectura en pantalla impide de forma definitiva el análisis crítico de textos extensos.",
-                                                   "A":  "La lectura digital exige estrategias activas del lector para sostener la comprensión profunda."
-                                               }
+                                                   "C":  "La lectura en pantalla anula cualquier posibilidad de analisis critico.",
+                                                   "D":  "Los estudiantes no requieren apoyo para interpretar textos argumentativos.",
+                                                   "B":  "Basta con entregar textos cortos sin orientacion para garantizar comprension profunda.",
+                                                   "A":  "Conviene guiar estrategias activas de lectura y formulacion de preguntas sobre el texto."
+                                               },
+                          "respuesta_correcta":  "A",
+                          "explicacion":  "La lectura profunda requiere estrategias activas de comprension y orientacion didactica."
                       },
                       {
-                          "respuesta_correcta":  "A",
                           "id":  "DIAG-02",
-                          "enunciado":  "[DIAG-02 · Coherencia y cohesión textual] Al revisar el borrador de un texto argumentativo de grado noveno, una docente observa que el segundo párrafo introduce un argumento nuevo sin conectarlo con la postura defendida en el primero ni con los ejemplos del tercero. ¿Qué aspecto textual requiere atención prioritaria?",
-                          "subtema":  "Coherencia y cohesión textual",
-                          "explicacion":  "Cuando un párrafo no dialoga con la tesis ni con los argumentos vecinos, se afecta la coherencia global y la progresión temática del texto.",
                           "eje":  "lengua_castellana_disciplinar",
                           "area":  "Lengua Castellana",
+                          "subtema":  "Coherencia textual",
+                          "enunciado":  "[DIAG-02 · Coherencia textual] En un borrador de texto expositivo, un parrafo cambia bruscamente de tema sin conectores ni hilo con la tesis central. Que conviene trabajar primero con el estudiante?",
                           "opciones":  [
                                            "A",
                                            "B",
@@ -38,20 +36,20 @@
                                            "D"
                                        ],
                           "opciones_detalle":  {
-                                                   "C":  "La eliminación de todos los ejemplos para reducir la extensión del escrito.",
-                                                   "D":  "El cambio del registro formal a un tono coloquial en todo el documento.",
-                                                   "B":  "La sustitución de los conectores por oraciones exclamativas para dar mayor énfasis.",
-                                                   "A":  "La progresión temática y la articulación lógica entre párrafos alrededor de la tesis."
-                                               }
+                                                   "C":  "Eliminar todos los ejemplos del texto sin revisar su sentido.",
+                                                   "D":  "Evaluar la ortografia final sin abordar la organizacion de las ideas.",
+                                                   "B":  "Unicamente el cambio de tipografia y margenes del documento.",
+                                                   "A":  "La relacion entre cada parrafo y la idea central, junto con la progresion tematica."
+                                               },
+                          "respuesta_correcta":  "A",
+                          "explicacion":  "La coherencia global y la progresion tematica sostienen el sentido del conjunto."
                       },
                       {
-                          "respuesta_correcta":  "A",
                           "id":  "DIAG-03",
-                          "enunciado":  "[DIAG-03 · Pragmática y actos de habla] Durante una reunión escolar, un estudiante dice: «Sería interesante saber si todos estamos entregando los informes a tiempo o si algunos preferimos aplazar la fecha». ¿Qué función pragmática cumple principalmente este enunciado en la interacción?",
-                          "subtema":  "Pragmática y actos de habla",
-                          "explicacion":  "En pragmática, la pregunta indirecta funciona como una propuesta o invitación a negociar el plazo, más allá de su forma interrogativa.",
                           "eje":  "lengua_castellana_disciplinar",
                           "area":  "Lengua Castellana",
+                          "subtema":  "Pragmatica",
+                          "enunciado":  "[DIAG-03 · Pragmatica] Si en un debate un hablante dice: \u0027Seria util revisar si los datos citados respaldan la conclusion\u0027, que funcion cumple el enunciado?",
                           "opciones":  [
                                            "A",
                                            "B",
@@ -59,20 +57,20 @@
                                            "D"
                                        ],
                           "opciones_detalle":  {
-                                                   "C":  "Emitir una orden administrativa definitiva sin margen de réplica de los asistentes.",
-                                                   "D":  "Describir de manera neutral un hecho pasado ya concluido por todos los participantes.",
-                                                   "B":  "Formular una pregunta literal para conocer la cantidad exacta de hojas de cada informe.",
-                                                   "A":  "Plantear una negociación indirecta sobre el plazo de entrega apelando al acuerdo del grupo."
-                                               }
+                                                   "C":  "Cierra el intercambio sin permitir preguntas ni aclaraciones.",
+                                                   "D":  "Afirma que ningun dato puede relacionarse con una conclusion.",
+                                                   "B":  "Impone una sancion disciplinaria inmediata a quien habla.",
+                                                   "A":  "Invita a contrastar la evidencia con la conclusion propuesta de manera cortes."
+                                               },
+                          "respuesta_correcta":  "A",
+                          "explicacion":  "En el analisis pragmatico se atiende a la intencion y al efecto comunicativo en el contexto."
                       },
                       {
-                          "respuesta_correcta":  "A",
                           "id":  "DIAG-04",
-                          "enunciado":  "[DIAG-04 · Didáctica de la escritura] Para fortalecer la producción escrita en secundaria, un docente propone que los estudiantes escriban un primer borrador, intercambien textos con una pauta de revisión entre pares y luego reescriban antes de la versión final. ¿Qué enfoque de escritura respalda esta secuencia?",
-                          "subtema":  "Didáctica de la escritura",
-                          "explicacion":  "Planificar, redactar un borrador, revisar con criterios compartidos y reescribir son rasgos propios de la escritura como proceso.",
                           "eje":  "lengua_castellana_disciplinar",
                           "area":  "Lengua Castellana",
+                          "subtema":  "Produccion escrita",
+                          "enunciado":  "[DIAG-04 · Produccion escrita] Para mejorar la redaccion de resenas, un docente propone planificar, redactar un borrador, revisar con criterios claros y reescribir. Que caracteriza este proceso?",
                           "opciones":  [
                                            "A",
                                            "B",
@@ -80,20 +78,20 @@
                                            "D"
                                        ],
                           "opciones_detalle":  {
-                                                   "C":  "Un enfoque de copia modelo donde el borrador no tiene valor formativo.",
-                                                   "D":  "Un enfoque centrado en evaluar la caligrafía y la extensión de cada página.",
-                                                   "B":  "Un enfoque centrado exclusivamente en la corrección ortográfica al final del periodo.",
-                                                   "A":  "Un enfoque procesual y colaborativo que concibe la escritura como revisión y reelaboración."
-                                               }
+                                                   "C":  "Deja toda correccion para el final sin retroalimentacion intermedia.",
+                                                   "D":  "Prioriza la rapidez de entrega por encima de la claridad del mensaje.",
+                                                   "B":  "Reduce la escritura a copiar un modelo unico sin reelaboracion.",
+                                                   "A":  "Entiende la escritura como proceso recursivo de borrador, revision y ajuste."
+                                               },
+                          "respuesta_correcta":  "A",
+                          "explicacion":  "La escritura como proceso integra planificacion, borradores, revision y reescritura."
                       },
                       {
-                          "respuesta_correcta":  "A",
                           "id":  "DIAG-05",
-                          "enunciado":  "[DIAG-05 · Literatura y análisis discursivo] Al comparar un relato narrado en primera persona testigo con otro en tercera persona omnisciente sobre un mismo conflicto familiar, ¿qué diferencia central se produce en la construcción del sentido?",
-                          "subtema":  "Literatura y análisis discursivo",
-                          "explicacion":  "La voz y la focalización determinan qué sabe el narrador, desde dónde observa los hechos y cómo se dosifica la información al lector.",
                           "eje":  "lengua_castellana_disciplinar",
                           "area":  "Lengua Castellana",
+                          "subtema":  "Literatura y narracion",
+                          "enunciado":  "[DIAG-05 · Literatura y narracion] Al contrastar un narrador en primera persona testigo con uno en tercera persona omnisciente, que aspecto cambia principalmente?",
                           "opciones":  [
                                            "A",
                                            "B",
@@ -101,20 +99,20 @@
                                            "D"
                                        ],
                           "opciones_detalle":  {
-                                                   "C":  "La tercera persona impide conocer las motivaciones de los personajes.",
-                                                   "D":  "La primera persona garantiza objetividad absoluta frente a los hechos narrados.",
-                                                   "B":  "El relato en primera persona siempre es histórico y el relato en tercera persona siempre es poético.",
-                                                   "A":  "La focalización y el acceso a la información: uno limita el saber a lo percibido por el testigo y el otro abarca distintas perspectivas."
-                                               }
+                                                   "C":  "La imposibilidad de identificar conflictos o motivaciones en el relato.",
+                                                   "D":  "El hecho de que la primera persona sea siempre un documento juridico.",
+                                                   "B":  "La obligacion de que el texto sea un poema en verso libre.",
+                                                   "A":  "El punto de vista y el acceso a la informacion y pensamientos de los personajes."
+                                               },
+                          "respuesta_correcta":  "A",
+                          "explicacion":  "La perspectiva narrativa define desde donde se observa y que informacion se conoce."
                       },
                       {
-                          "respuesta_correcta":  "A",
                           "id":  "DIAG-06",
-                          "enunciado":  "[DIAG-06 · Historia y multicausalidad] Al analizar un proceso de transformación urbana y migración interna en el siglo XX, un docente pide a los estudiantes distinguir entre factores económicos, cambios demográficos y decisiones políticas. ¿Qué competencia de Ciencias Sociales promueve esta actividad?",
-                          "subtema":  "Historia y multicausalidad",
-                          "explicacion":  "Explicar procesos históricos y sociales exige articular múltiples causas y dimensiones que interactúan en el tiempo y el espacio.",
                           "eje":  "ciencias_sociales_disciplinar",
                           "area":  "Ciencias Sociales",
+                          "subtema":  "Multicausalidad",
+                          "enunciado":  "[DIAG-06 · Multicausalidad] Al estudiar un proceso de migracion interna y crecimiento urbano, que enfoque favorece una comprension mas completa?",
                           "opciones":  [
                                            "A",
                                            "B",
@@ -122,515 +120,397 @@
                                            "D"
                                        ],
                           "opciones_detalle":  {
-                                                   "C":  "La suposición de que todo cambio histórico obedece a un único evento aislado.",
-                                                   "D":  "La separación rígida entre historia y geografía sin vínculos entre espacio y sociedad.",
-                                                   "B":  "La memorización cronológica de fechas sin relacionar los procesos entre sí.",
-                                                   "A":  "El análisis multicausal y la comprensión de cómo interactúan dimensiones sociales, económicas y políticas."
-                                               }
+                                                   "C":  "Separar los hechos geograficos de las decisiones humanas.",
+                                                   "D":  "Memorizar nombres sin relacionarlos con las condiciones de vida.",
+                                                   "B":  "Atribuir todo el proceso a una sola causa aislada sin contexto.",
+                                                   "A":  "Analizar factores economicos, sociales, ambientales y politicos de forma articulada."
+                                               },
+                          "respuesta_correcta":  "A",
+                          "explicacion":  "Los fenomenos sociales suelen responder a multiples causas interrelacionadas."
                       },
                       {
-                          "respuesta_correcta":  "A",
                           "id":  "DIAG-07",
-                          "enunciado":  "[DIAG-07 · Geografía y territorio] En una cuenca hidrográfica donde la parte alta presenta laderas de alta pendiente y la parte baja concentra asentamientos y cultivos, ¿qué criterio es clave para evaluar riesgos y ordenamiento territorial?",
-                          "subtema":  "Geografía y territorio",
-                          "explicacion":  "En geografía y gestión del territorio, una cuenca funciona como un sistema integrado donde las dinámicas aguas arriba repercuten aguas abajo.",
                           "eje":  "ciencias_sociales_disciplinar",
                           "area":  "Ciencias Sociales",
-                          "opciones":  [
-                                           "A",
-                                           "B",
-                                           "C",
-                                           "D"
-                                       ],
-                          "opciones_detalle":  {
-                                                   "C":  "Priorizar únicamente la expansión urbana sin evaluar amenazas ni cobertura vegetal.",
-                                                   "D":  "Suponer que la pendiente no incide en la escorrentía ni en la vulnerabilidad del territorio.",
-                                                   "B":  "Considerar cada tramo de la cuenca de forma aislada, ya que lo ocurrido arriba no afecta abajo.",
-                                                   "A":  "La interdependencia biofísica y socioeconómica entre las partes alta, media y baja de la cuenca."
-                                               }
+                          "subtema":  "Territorio y espacio",
+                          "enunciado":  "[DIAG-07 · Territorio y espacio] En la gestion de una cuenca hidrografica, por que es importante mirar la relacion entre zonas altas y bajas?",
+                          "opciones":  {
+                                           "C":  "Porque el relieve no influye en el uso del suelo ni en los riesgos.",
+                                           "D":  "Porque solo importa el limite administrativo sin mirar el entorno.",
+                                           "B":  "Porque cada sector funciona sin ningun vinculo hidrico o ambiental.",
+                                           "A":  "Porque las intervenciones en una parte del territorio repercuten aguas abajo."
+                                       },
+                          "opciones_detalle":  null,
+                          "respuesta_correcta":  "A",
+                          "explicacion":  "El espacio geografico y la cuenca integran procesos fisicos y sociales conectados."
                       },
                       {
-                          "respuesta_correcta":  "A",
                           "id":  "DIAG-08",
-                          "enunciado":  "[DIAG-08 · Ciudadanía y constitución] En un debate escolar sobre el espacio público de un barrio, un grupo propone restringir el acceso a un parque a quienes no residan en la cuadra inmediata. ¿Qué principio constitucional y ciudadano entra en tensión con esa propuesta?",
-                          "subtema":  "Ciudadanía y constitución",
-                          "explicacion":  "El espacio público está destinado al uso común y debe garantizar condiciones equitativas de acceso y convivencia ciudadana.",
                           "eje":  "ciencias_sociales_disciplinar",
                           "area":  "Ciencias Sociales",
-                          "opciones":  [
-                                           "A",
-                                           "B",
-                                           "C",
-                                           "D"
-                                       ],
-                          "opciones_detalle":  {
-                                                   "C":  "La autonomía escolar para modificar normas constitucionales mediante votación de aula.",
-                                                   "D":  "La obligación de cobrar tarifa de ingreso en todo espacio recreativo barrial.",
-                                                   "B":  "El derecho de propiedad privada exclusiva de los vecinos sobre los bienes de uso público.",
-                                                   "A":  "El carácter público y de uso común del espacio público y el principio de igualdad y no discriminación."
-                                               }
+                          "subtema":  "Ciudadania",
+                          "enunciado":  "[DIAG-08 · Ciudadania] Si en una propuesta escolar se busca restringir el uso de un espacio comun a un grupo reducido sin justificacion valida, que principio se tensiona?",
+                          "opciones":  {
+                                           "C":  "La eliminacion de toda norma de participacion escolar.",
+                                           "D":  "La sustitucion del dialogo por imposiciones arbitrarias.",
+                                           "B":  "El derecho a excluir sin criterio a cualquier integrante de la comunidad.",
+                                           "A":  "El acceso equitativo y el caracter comun del espacio y la convivencia."
+                                       },
+                          "opciones_detalle":  null,
+                          "respuesta_correcta":  "A",
+                          "explicacion":  "La formacion ciudadana se orienta por la equidad, los derechos y la convivencia."
                       },
                       {
-                          "respuesta_correcta":  "A",
                           "id":  "DIAG-09",
-                          "enunciado":  "[DIAG-09 · Uso de fuentes históricas y sociales] Al trabajar con dos fuentes sobre un mismo conflicto laboral —un comunicado sindical y un informe empresarial de la época—, ¿cuál es la práctica más rigurosa en Ciencias Sociales?",
-                          "subtema":  "Uso de fuentes históricas y sociales",
-                          "explicacion":  "El análisis crítico de fuentes contrasta perspectivas, reconoce intereses o puntos de vista y contextualiza cada testimonio.",
                           "eje":  "ciencias_sociales_disciplinar",
                           "area":  "Ciencias Sociales",
-                          "opciones":  [
-                                           "A",
-                                           "B",
-                                           "C",
-                                           "D"
-                                       ],
-                          "opciones_detalle":  {
-                                                   "C":  "Tomar una de las fuentes como verdad absoluta y omitir la otra para evitar contradicciones.",
-                                                   "D":  "Asumir que dos fuentes sobre el mismo hecho deben coincidir palabra por palabra.",
-                                                   "B":  "Descartar de entrada la fuente sindical por considerar que toda postura gremial carece de valor.",
-                                                   "A":  "Contrastar ambas fuentes identificando su autoría, intencionalidad y contexto para construir una interpretación crítica."
-                                               }
+                          "subtema":  "Fuentes sociales",
+                          "enunciado":  "[DIAG-09 · Fuentes sociales] Ante dos fuentes distintas sobre un mismo acontecimiento historico, cual es una practica adecuada en Ciencias Sociales?",
+                          "opciones":  {
+                                           "C":  "Descartar ambas fuentes porque presentan matices diferentes.",
+                                           "D":  "Asumir que todo documento antiguo carece de intencion.",
+                                           "B":  "Aceptar una sola fuente sin cuestionar su contexto ni autoría.",
+                                           "A":  "Contrastar origen, intencionalidad y contexto de cada fuente para interpretar."
+                                       },
+                          "opciones_detalle":  null,
+                          "respuesta_correcta":  "A",
+                          "explicacion":  "Contrastacion y contextualizacion de fuentes son bases del oficio en Ciencias Sociales."
                       },
                       {
-                          "respuesta_correcta":  "A",
                           "id":  "DIAG-10",
-                          "enunciado":  "[DIAG-10 · Didáctica de las Ciencias Sociales] Para abordar problemáticas ambientales locales con estudiantes de básica secundaria, ¿qué estrategia pedagógica favorece mayor comprensión situada?",
-                          "subtema":  "Didáctica de las Ciencias Sociales",
-                          "explicacion":  "Partir de problemáticas situadas y analizar causas, actores y alternativas fomenta el pensamiento crítico y la participación informada.",
                           "eje":  "ciencias_sociales_disciplinar",
                           "area":  "Ciencias Sociales",
-                          "opciones":  [
-                                           "A",
-                                           "B",
-                                           "C",
-                                           "D"
-                                       ],
-                          "opciones_detalle":  {
-                                                   "C":  "Limitar la clase a copiar listas de términos técnicos sin análisis de casos.",
-                                                   "D":  "Asignar una calificación numérica sin retroalimentar los argumentos de los estudiantes.",
-                                                   "B":  "Dictar definiciones ambientales de manual sin vincularlas con el territorio del estudiante.",
-                                                   "A":  "Indagar una problemática cercana del entorno, analizar causas y actores, y proponer acciones viables."
-                                               }
+                          "subtema":  "Didactica social",
+                          "enunciado":  "[DIAG-10 · Didactica social] Para trabajar conflictos ambientales cercanos con estudiantes, que actividad resulta mas pertinente?",
+                          "opciones":  {
+                                           "C":  "Evitar cualquier pregunta sobre causas o consecuencias del problema.",
+                                           "D":  "Calificar solo la memorizacion de terminos sin analisis.",
+                                           "B":  "Limitarse a copiar definiciones sin vincularlas con el entorno.",
+                                           "A":  "Indagar el problema local, reconocer actores e intereses y analizar alternativas."
+                                       },
+                          "opciones_detalle":  null,
+                          "respuesta_correcta":  "A",
+                          "explicacion":  "Partir de situaciones cercanas y analizar actores y causas fortalece el pensamiento critico."
                       },
                       {
-                          "respuesta_correcta":  "A",
                           "id":  "DIAG-11",
-                          "enunciado":  "[DIAG-11 · Lectura crítica e inferencia] Un informe señala que, tras ampliar el horario de la biblioteca escolar y ofrecer talleres de lectura, aumentó el préstamo de libros, pero advierte que el préstamo por sí solo no mide si los lectores comprenden o disfrutan lo que leen. ¿Qué conclusión se desprende del informe?",
-                          "subtema":  "Inferencia y postura del autor",
-                          "explicacion":  "El texto diferencia entre cantidad de préstamos y calidad de comprensión, mostrando que un dato no sustituye al otro.",
                           "eje":  "comprension_lectora",
                           "area":  "Transversal",
-                          "opciones":  [
-                                           "A",
-                                           "B",
-                                           "C",
-                                           "D"
-                                       ],
-                          "opciones_detalle":  {
-                                                   "C":  "Los talleres de lectura son innecesarios cuando sube el número de libros prestados.",
-                                                   "D":  "La comprensión lectora solo puede evaluarse mediante el número de ejemplares devueltos a tiempo.",
-                                                   "B":  "Ampliar el horario de la biblioteca reduce la comprensión lectora de los estudiantes.",
-                                                   "A":  "El aumento en el préstamo es un indicador parcial y no equivale por sí mismo a mayor comprensión lectora."
-                                               }
+                          "subtema":  "Inferencia lectora",
+                          "enunciado":  "[DIAG-11 · Inferencia lectora] Un reporte indica que subio el prestamo de libros, pero aclara que prestar mas libros no prueba por si solo mayor comprension. Que se infiere?",
+                          "opciones":  {
+                                           "C":  "Leer no requiere ningun tipo de interpretacion del texto.",
+                                           "D":  "La comprension se mide unicamente por el peso del libro.",
+                                           "B":  "Prestar libros empeora la comprension de lectura en todos los casos.",
+                                           "A":  "El aumento de prestamos es un dato parcial y no equivale automaticamente a mayor comprension."
+                                       },
+                          "opciones_detalle":  null,
+                          "respuesta_correcta":  "A",
+                          "explicacion":  "Un indicador cuantitativo de acceso no demuestra por si solo el nivel de comprension."
                       },
                       {
-                          "respuesta_correcta":  "A",
                           "id":  "DIAG-12",
-                          "enunciado":  "[DIAG-12 · Estructura argumentativa] En una columna de opinión, el autor afirma: «Exigir memorización literal sin comprensión fomenta el olvido rápido; por ello, las evaluaciones deben priorizar la resolución de problemas contextualizados». ¿Cuál es la relación entre ambas partes?",
-                          "subtema":  "Estructura argumentativa",
-                          "explicacion":  "El conector «por ello» enlaza una premisa crítica sobre la memorización literal con una propuesta evaluativa coherente con ese diagnóstico.",
                           "eje":  "comprension_lectora",
                           "area":  "Transversal",
-                          "opciones":  [
-                                           "A",
-                                           "B",
-                                           "C",
-                                           "D"
-                                       ],
-                          "opciones_detalle":  {
-                                                   "C":  "Ambas partes describen hechos estadísticos comprobados en laboratorio.",
-                                                   "D":  "La primera parte es una conclusión y la segunda es un ejemplo literario.",
-                                                   "B":  "La segunda parte contradice y anula por completo lo afirmado en la primera.",
-                                                   "A":  "La primera parte expone una premisa o problema y la segunda presenta una recomendación derivada de ella."
-                                               }
+                          "subtema":  "Argumentacion",
+                          "enunciado":  "[DIAG-12 · Argumentacion] En un texto se sostiene que la practica reflexiva mejora el aprendizaje mas que la repeticion mecanica. Que funcion cumple esa afirmacion?",
+                          "opciones":  {
+                                           "C":  "Contradice cualquier posibilidad de mejorar con la practica.",
+                                           "D":  "Sustituye todos los argumentos por una simple lista de fechas.",
+                                           "B":  "Presenta una receta culinaria ajena al tema educativo.",
+                                           "A":  "Plantea una postura o tesis sobre como se consolida el aprendizaje."
+                                       },
+                          "opciones_detalle":  null,
+                          "respuesta_correcta":  "A",
+                          "explicacion":  "Identificar la tesis o postura central permite evaluar como se sostiene el argumento."
                       },
                       {
-                          "respuesta_correcta":  "A",
                           "id":  "DIAG-13",
-                          "enunciado":  "[DIAG-13 · Supuestos implícitos] Un docente afirma: «Si todos los estudiantes tienen acceso a guías impresas en casa, entonces ninguno tendrá dificultades para preparar la clase». ¿Qué supuesto subyace a esta afirmación?",
-                          "subtema":  "Supuestos implícitos",
-                          "explicacion":  "El enunciado asume que tener el material garantiza por sí solo que no haya dificultades, pasando por alto otros factores como el acompañamiento o la complejidad del tema.",
                           "eje":  "comprension_lectora",
                           "area":  "Transversal",
-                          "opciones":  [
-                                           "A",
-                                           "B",
-                                           "C",
-                                           "D"
-                                       ],
-                          "opciones_detalle":  {
-                                                   "C":  "Que los estudiantes nunca necesitan orientaciones del docente sobre las guías.",
-                                                   "D":  "Que todos los hogares cuentan con bibliotecas amplias.",
-                                                   "B":  "Que las guías impresas son más costosas que los recursos digitales.",
-                                                   "A":  "Que disponer del material impreso es suficiente para resolver las dificultades de preparación de la clase."
-                                               }
+                          "subtema":  "Supuestos",
+                          "enunciado":  "[DIAG-13 · Supuestos] Si alguien dice que repartir una guia impresa basta para que todos comprendan el tema, que supuesto asume?",
+                          "opciones":  {
+                                           "C":  "Que todos los textos tienen la misma dificultad para cualquier lector.",
+                                           "D":  "Que leer una vez resuelve cualquier duda conceptual.",
+                                           "B":  "Que los estudiantes nunca necesitan orientacion ni aclaracion de dudas.",
+                                           "A":  "Que contar con el material es suficiente para lograr la comprension sin otros apoyos."
+                                       },
+                          "opciones_detalle":  null,
+                          "respuesta_correcta":  "A",
+                          "explicacion":  "Un supuesto es una premisa no explicita que el argumento da por sentada."
                       },
                       {
-                          "respuesta_correcta":  "A",
                           "id":  "DIAG-14",
-                          "enunciado":  "[DIAG-14 · Tono y propósito comunicativo] Una circular dirigida a las familias invita a participar en la jornada de diálogo escolar explicando los horarios, los temas de convivencia y la forma de inscribirse. ¿Cuál es el propósito principal del texto?",
-                          "subtema":  "Tono y propósito comunicativo",
-                          "explicacion":  "El texto combina información clara (horarios, temas, inscripción) con una invitación a participar en una actividad institucional.",
                           "eje":  "comprension_lectora",
                           "area":  "Transversal",
-                          "opciones":  [
-                                           "A",
-                                           "B",
-                                           "C",
-                                           "D"
-                                       ],
-                          "opciones_detalle":  {
-                                                   "C":  "Sancionar a las familias que no asistieron a reuniones anteriores.",
-                                                   "D":  "Narrar una historia de ficción sobre la vida escolar.",
-                                                   "B":  "Debatir posturas teóricas sobre políticas educativas internacionales.",
-                                                   "A":  "Informar y convocar a las familias con orientaciones prácticas para participar en la jornada."
-                                               }
+                          "subtema":  "Proposito lector",
+                          "enunciado":  "[DIAG-14 · Proposito lector] Una comunicacion escolar explica fecha, lugar, objetivo y pasos de inscripcion para una jornada pedagogica. Cual es su proposito principal?",
+                          "opciones":  {
+                                           "C":  "Narrar un cuento infantil de aventuras.",
+                                           "D":  "Presentar estados financieros de una empresa.",
+                                           "B":  "Debatir una teoria linguistica compleja.",
+                                           "A":  "Informar y orientar a los destinatarios para participar en la jornada."
+                                       },
+                          "opciones_detalle":  null,
+                          "respuesta_correcta":  "A",
+                          "explicacion":  "El proposito del texto se reconoce por su funcion informativa y orientadora."
                       },
                       {
-                          "respuesta_correcta":  "A",
                           "id":  "DIAG-15",
-                          "enunciado":  "[DIAG-15 · Relación entre ideas] Si un artículo indica que «aunque el proyecto redujo las inasistencias en un 15%, persisten brechas en la participación en clase», ¿qué lectura es correcta?",
-                          "subtema":  "Relación entre ideas",
-                          "explicacion":  "La palabra «aunque» introduce un contraste: se reconoce un avance en asistencia, pero se señala que aún falta en participación.",
                           "eje":  "comprension_lectora",
                           "area":  "Transversal",
-                          "opciones":  [
-                                           "A",
-                                           "B",
-                                           "C",
-                                           "D"
-                                       ],
-                          "opciones_detalle":  {
-                                                   "C":  "El proyecto eliminó todas las dificultades del aula.",
-                                                   "D":  "La asistencia y la participación son exactamente lo mismo en el informe.",
-                                                   "B":  "Las inasistencias aumentaron un 15% y la participación desapareció.",
-                                                   "A":  "Hubo mejora en la asistencia, pero asistir más no ha resuelto por sí solo las diferencias en participación."
-                                               }
+                          "subtema":  "Conectores y contraste",
+                          "enunciado":  "[DIAG-15 · Conectores y contraste] En la frase \u0027Aunque mejoro la asistencia, aun hay retos en la participacion\u0027, que indica la palabra \u0027aunque\u0027?",
+                          "opciones":  {
+                                           "C":  "Significa que la participacion ya quedo totalmente resuelta.",
+                                           "D":  "Reemplaza el sujeto de la oracion principal.",
+                                           "B":  "Indica que no hubo ningun cambio en la asistencia.",
+                                           "A":  "Introduce un contraste entre un avance logrado y un reto que permanece."
+                                       },
+                          "opciones_detalle":  null,
+                          "respuesta_correcta":  "A",
+                          "explicacion":  "Los conectores concesivos senalan una tension o contraste entre ideas."
                       },
                       {
-                          "respuesta_correcta":  "A",
                           "id":  "DIAG-16",
-                          "enunciado":  "[DIAG-16 · Porcentajes en contexto] En un grupo de 40 estudiantes, el 75% entregó una actividad a tiempo y el resto la entregó después. ¿Cuántos estudiantes entregaron la actividad después?",
-                          "subtema":  "Porcentajes en contexto",
-                          "explicacion":  "Si el 75% entregó a tiempo, el 25% restante entregó después. El 25% de 40 es un cuarto de 40, es decir, 10 estudiantes.",
                           "eje":  "aptitud_numerica",
                           "area":  "Transversal",
-                          "opciones":  [
-                                           "A",
-                                           "B",
-                                           "C",
-                                           "D"
-                                       ],
-                          "opciones_detalle":  {
-                                                   "C":  "25 estudiantes.",
-                                                   "D":  "30 estudiantes.",
-                                                   "B":  "15 estudiantes.",
-                                                   "A":  "10 estudiantes."
-                                               }
+                          "subtema":  "Porcentajes",
+                          "enunciado":  "[DIAG-16 · Porcentajes] De 40 estudiantes, el 75% entrego a tiempo y el resto entrego despues. Cuantos entregaron despues?",
+                          "opciones":  {
+                                           "C":  "25 estudiantes.",
+                                           "D":  "30 estudiantes.",
+                                           "B":  "15 estudiantes.",
+                                           "A":  "10 estudiantes."
+                                       },
+                          "opciones_detalle":  null,
+                          "respuesta_correcta":  "A",
+                          "explicacion":  "El 25% restante de 40 equivale a 40 / 4 = 10 estudiantes."
                       },
                       {
-                          "respuesta_correcta":  "A",
                           "id":  "DIAG-17",
-                          "enunciado":  "[DIAG-17 · Proporciones y ritmos] Si un estudiante lee en promedio 15 páginas en 30 minutos manteniendo un ritmo constante, ¿cuántas páginas leerá en 1 hora y 30 minutos (90 minutos)?",
-                          "subtema":  "Proporciones y ritmos",
-                          "explicacion":  "90 minutos equivalen a 3 bloques de 30 minutos. A 15 páginas por bloque, 3 × 15 = 45 páginas.",
                           "eje":  "aptitud_numerica",
                           "area":  "Transversal",
-                          "opciones":  [
-                                           "A",
-                                           "B",
-                                           "C",
-                                           "D"
-                                       ],
-                          "opciones_detalle":  {
-                                                   "C":  "60 páginas.",
-                                                   "D":  "75 páginas.",
-                                                   "B":  "30 páginas.",
-                                                   "A":  "45 páginas."
-                                               }
+                          "subtema":  "Proporcionalidad",
+                          "enunciado":  "[DIAG-17 · Proporcionalidad] A un ritmo constante de 15 paginas cada 30 minutos, cuantas paginas se leen en 90 minutos?",
+                          "opciones":  {
+                                           "C":  "60 paginas.",
+                                           "D":  "75 paginas.",
+                                           "B":  "30 paginas.",
+                                           "A":  "45 paginas."
+                                       },
+                          "opciones_detalle":  null,
+                          "respuesta_correcta":  "A",
+                          "explicacion":  "90 minutos son 3 bloques de 30 minutos; 3 x 15 = 45 paginas."
                       },
                       {
-                          "respuesta_correcta":  "A",
                           "id":  "DIAG-18",
-                          "enunciado":  "[DIAG-18 · Interpretación de promedio] En cuatro simulacros cortos de 10 preguntas, un participante obtuvo 6, 7, 8 y 7 aciertos. ¿Cuál es el promedio de aciertos en esos cuatro simulacros?",
-                          "subtema":  "Interpretación de promedio",
-                          "explicacion":  "La suma es 6 + 7 + 8 + 7 = 28. Al dividir 28 entre 4 simulacros, el promedio es 7.",
                           "eje":  "aptitud_numerica",
                           "area":  "Transversal",
-                          "opciones":  [
-                                           "A",
-                                           "B",
-                                           "C",
-                                           "D"
-                                       ],
-                          "opciones_detalle":  {
-                                                   "C":  "7,5 aciertos.",
-                                                   "D":  "8 aciertos.",
-                                                   "B":  "6,5 aciertos.",
-                                                   "A":  "7 aciertos."
-                                               }
+                          "subtema":  "Promedio",
+                          "enunciado":  "[DIAG-18 · Promedio] En cuatro pruebas cortas se obtuvieron 6, 7, 8 y 7 aciertos. Cual es el promedio?",
+                          "opciones":  {
+                                           "C":  "7,5 aciertos.",
+                                           "D":  "8 aciertos.",
+                                           "B":  "6,5 aciertos.",
+                                           "A":  "7 aciertos."
+                                       },
+                          "opciones_detalle":  null,
+                          "respuesta_correcta":  "A",
+                          "explicacion":  "La suma es 28 dividida entre 4 pruebas: 28 / 4 = 7."
                       },
                       {
-                          "respuesta_correcta":  "A",
                           "id":  "DIAG-19",
-                          "enunciado":  "[DIAG-19 · Variación porcentual] El número de asistentes a un taller pasó de 20 personas en la primera sesión a 25 personas en la segunda. ¿En qué porcentaje aumentó la asistencia respecto a la primera sesión?",
-                          "subtema":  "Variación porcentual",
-                          "explicacion":  "El aumento fue de 5 personas sobre una base inicial de 20: 5 / 20 = 1/4 = 25%.",
                           "eje":  "aptitud_numerica",
                           "area":  "Transversal",
-                          "opciones":  [
-                                           "A",
-                                           "B",
-                                           "C",
-                                           "D"
-                                       ],
-                          "opciones_detalle":  {
-                                                   "C":  "20%.",
-                                                   "D":  "80%.",
-                                                   "B":  "5%.",
-                                                   "A":  "25%."
-                                               }
+                          "subtema":  "Variacion porcentual",
+                          "enunciado":  "[DIAG-19 · Variacion porcentual] La asistencia paso de 20 a 25 personas. En que porcentaje aumento respecto a las 20 iniciales?",
+                          "opciones":  {
+                                           "C":  "20%.",
+                                           "D":  "80%.",
+                                           "B":  "5%.",
+                                           "A":  "25%."
+                                       },
+                          "opciones_detalle":  null,
+                          "respuesta_correcta":  "A",
+                          "explicacion":  "El aumento es de 5 sobre 20: 5 / 20 = 0,25 = 25%."
                       },
                       {
-                          "respuesta_correcta":  "A",
                           "id":  "DIAG-20",
-                          "enunciado":  "[DIAG-20 · Razones y distribución] Se van a repartir 60 guías de estudio entre dos cursos en una proporción de 2 a 3. ¿Cuántas guías corresponden al grupo que recibe la mayor parte?",
-                          "subtema":  "Razones y distribución",
-                          "explicacion":  "La proporción 2:3 suma 5 partes iguales: 60 / 5 = 12 por parte. El grupo de 3 partes recibe 3 × 12 = 36 guías.",
                           "eje":  "aptitud_numerica",
                           "area":  "Transversal",
-                          "opciones":  [
-                                           "A",
-                                           "B",
-                                           "C",
-                                           "D"
-                                       ],
-                          "opciones_detalle":  {
-                                                   "C":  "30 guías.",
-                                                   "D":  "40 guías.",
-                                                   "B":  "24 guías.",
-                                                   "A":  "36 guías."
-                                               }
+                          "subtema":  "Razones",
+                          "enunciado":  "[DIAG-20 · Razones] Se reparten 60 guias en razon 2 a 3. Cuantas corresponden a la parte mayor?",
+                          "opciones":  {
+                                           "C":  "30 guias.",
+                                           "D":  "40 guias.",
+                                           "B":  "24 guias.",
+                                           "A":  "36 guias."
+                                       },
+                          "opciones_detalle":  null,
+                          "respuesta_correcta":  "A",
+                          "explicacion":  "2 + 3 = 5 partes; cada parte vale 60 / 5 = 12; la mayor tiene 3 x 12 = 36."
                       },
                       {
-                          "respuesta_correcta":  "A",
                           "id":  "DIAG-21",
-                          "enunciado":  "[DIAG-21 · Evaluación formativa] Al revisar los resultados de una actividad, un docente nota que la mitad del curso confunde dos conceptos centrales. ¿Cuál es la actuación pedagógica más coherente con la evaluación formativa?",
-                          "subtema":  "Evaluación formativa",
-                          "explicacion":  "La evaluación formativa usa los resultados para retroalimentar, ajustar la enseñanza y apoyar el aprendizaje antes de continuar.",
                           "eje":  "pedagogia_normativa",
                           "area":  "Transversal",
-                          "opciones":  [
-                                           "A",
-                                           "B",
-                                           "C",
-                                           "D"
-                                       ],
-                          "opciones_detalle":  {
-                                                   "C":  "Aplicar exactamente la misma prueba sin haber aclarado las dudas.",
-                                                   "D":  "Atribuir el resultado únicamente a la falta de atención sin revisar la estrategia didáctica.",
-                                                   "B":  "Dar por cerrado el tema sin explicar el error, ya que la calificación ya quedó registrada.",
-                                                   "A":  "Analizar el origen de la confusión, retroalimentar al grupo y proponer nuevas actividades antes de avanzar."
-                                               }
+                          "subtema":  "Evaluacion formativa",
+                          "enunciado":  "[DIAG-21 · Evaluacion formativa] Si gran parte del grupo presenta la misma confusion conceptual tras una actividad, que conviene hacer?",
+                          "opciones":  {
+                                           "C":  "Aplicar el mismo instrumento sin explicar los errores.",
+                                           "D":  "Dar por cerrado el tema sin revisar evidencias.",
+                                           "B":  "Continuar igual sin aclarar las dudas del grupo.",
+                                           "A":  "Retroalimentar, revisar la estrategia y ofrecer apoyos antes de avanzar."
+                                       },
+                          "opciones_detalle":  null,
+                          "respuesta_correcta":  "A",
+                          "explicacion":  "La evaluacion formativa orienta ajustes didacticos y retroalimentacion oportuna."
                       },
                       {
-                          "respuesta_correcta":  "A",
                           "id":  "DIAG-22",
-                          "enunciado":  "[DIAG-22 · Convivencia escolar y debido proceso] Dos estudiantes tienen un altercado verbal y circulan rumores en el grupo sobre lo ocurrido. ¿Qué debe hacer el docente inicialmente?",
-                          "subtema":  "Convivencia escolar y debido proceso",
-                          "explicacion":  "Actuar con escucha, protección, debido proceso y apego a la ruta de convivencia escolar es el criterio adecuado en situaciones de conflicto.",
                           "eje":  "pedagogia_normativa",
                           "area":  "Transversal",
-                          "opciones":  [
-                                           "A",
-                                           "B",
-                                           "C",
-                                           "D"
-                                       ],
-                          "opciones_detalle":  {
-                                                   "C":  "Ignorar el conflicto porque los rumores no ocurrieron durante la explicación magistral.",
-                                                   "D":  "Pedir a los compañeros que voten quién tiene la culpa para cerrar el caso.",
-                                                   "B":  "Sancionar públicamente frente a todo el curso sin escuchar las versiones ni verificar los hechos.",
-                                                   "A":  "Escuchar por separado a las partes, proteger la integridad de los estudiantes y actuar según el manual de convivencia y la ruta escolar."
-                                               }
+                          "subtema":  "Convivencia y debido proceso",
+                          "enunciado":  "[DIAG-22 · Convivencia y debido proceso] Ante un conflicto entre estudiantes, cual es una actuacion acorde con el debido proceso y la convivencia?",
+                          "opciones":  {
+                                           "C":  "Ignorar el caso aunque afecte la convivencia escolar.",
+                                           "D":  "Exponer publicamente a los estudiantes ante todo el plantel.",
+                                           "B":  "Sancionar sin escuchar ni verificar lo ocurrido.",
+                                           "A":  "Escuchar con respeto, proteger a los involucrados y seguir la ruta y manual institucional."
+                                       },
+                          "opciones_detalle":  null,
+                          "respuesta_correcta":  "A",
+                          "explicacion":  "El debido proceso y los protocolos escolares protegen derechos y buscan resolucion formativa."
                       },
                       {
-                          "respuesta_correcta":  "A",
                           "id":  "DIAG-23",
-                          "enunciado":  "[DIAG-23 · Educación inclusiva y ajustes] En el aula participa un estudiante con discapacidad que requiere ajustes razonables para acceder a las actividades de lectura y escritura. ¿Qué práctica favorece la inclusión?",
-                          "subtema":  "Educación inclusiva y ajustes",
-                          "explicacion":  "La educación inclusiva promueve ajustes razonables y apoyos pertinentes para garantizar la participación y el aprendizaje efectivo.",
                           "eje":  "pedagogia_normativa",
                           "area":  "Transversal",
-                          "opciones":  [
-                                           "A",
-                                           "B",
-                                           "C",
-                                           "D"
-                                       ],
-                          "opciones_detalle":  {
-                                                   "C":  "Asumir que no puede alcanzar metas de aprendizaje y bajar las expectativas sin ofrecer apoyos.",
-                                                   "D":  "Exigir exactamente el mismo formato y tiempo sin ajustes cuando la necesidad está identificada.",
-                                                   "B":  "Separarlo a una tarea aislada sin relación con el objetivo compartido de la clase.",
-                                                   "A":  "Implementar ajustes razonables acordados y diversificar apoyos para que participe en los aprendizajes del grupo."
-                                               }
+                          "subtema":  "Inclusion y ajustes",
+                          "enunciado":  "[DIAG-23 · Inclusion y ajustes] Para un estudiante que requiere ajustes razonables en el aula, que practica es adecuada?",
+                          "opciones":  {
+                                           "C":  "Renunciar a orientar su proceso sin ofrecer apoyos.",
+                                           "D":  "Exigir barreras innecesarias que impidan su acceso.",
+                                           "B":  "Aislarlo de las actividades compartidas del curso.",
+                                           "A":  "Aplicar ajustes razonables y diversificar apoyos para favorecer su participacion y aprendizaje."
+                                       },
+                          "opciones_detalle":  null,
+                          "respuesta_correcta":  "A",
+                          "explicacion":  "Los ajustes razonables permiten participar y aprender en condiciones mas equitativas."
                       },
                       {
-                          "respuesta_correcta":  "A",
                           "id":  "DIAG-24",
-                          "enunciado":  "[DIAG-24 · Planeación y PEI] Al diseñar una secuencia didáctica trimestral, un docente articula los referentes curriculares con el Proyecto Educativo Institucional (PEI) y el plan de área. ¿Qué ventaja tiene esta articulación?",
-                          "subtema":  "Planeación y PEI",
-                          "explicacion":  "Articular el aula con el PEI y el plan de área asegura coherencia curricular y sentido institucional en las prácticas pedagógicas.",
                           "eje":  "pedagogia_normativa",
                           "area":  "Transversal",
-                          "opciones":  [
-                                           "A",
-                                           "B",
-                                           "C",
-                                           "D"
-                                       ],
-                          "opciones_detalle":  {
-                                                   "C":  "Hace innecesario adaptar las actividades a las características del grupo.",
-                                                   "D":  "Sustituye la planeación de clase por una lista de tareas sin propósito formativo.",
-                                                   "B":  "Evita revisar el progreso de los estudiantes durante todo el trimestre.",
-                                                   "A":  "Da coherencia institucional al trabajo de aula y conecta las metas del curso con el horizonte educativo del colegio."
-                                               }
+                          "subtema":  "PEI y planeacion",
+                          "enunciado":  "[DIAG-24 · PEI y planeacion] Articular la planeacion de aula con el PEI y el plan de area aporta principalmente:",
+                          "opciones":  {
+                                           "C":  "Eliminacion de todo criterio de seguimiento.",
+                                           "D":  "Improvisacion permanente sin objetivos claros.",
+                                           "B":  "Desconexion entre las metas de clase y el proyecto educativo.",
+                                           "A":  "Coherencia pedagogica e institucional en el proceso formativo."
+                                       },
+                          "opciones_detalle":  null,
+                          "respuesta_correcta":  "A",
+                          "explicacion":  "La articulacion con el PEI da sentido y coherencia al trabajo docente."
                       },
                       {
-                          "respuesta_correcta":  "A",
                           "id":  "DIAG-25",
-                          "enunciado":  "[DIAG-25 · Corresponsabilidad familia y escuela] Un estudiante presenta inasistencias reiteradas y bajo cumplimiento en sus compromisos escolares. ¿Cuál es la acción más pertinente del docente?",
-                          "subtema":  "Corresponsabilidad familia y escuela",
-                          "explicacion":  "La comunicación oportuna y respetuosa con el estudiante, la familia y las instancias escolares permite identificar barreras y acompañar a tiempo.",
                           "eje":  "pedagogia_normativa",
                           "area":  "Transversal",
-                          "opciones":  [
-                                           "A",
-                                           "B",
-                                           "C",
-                                           "D"
-                                       ],
-                          "opciones_detalle":  {
-                                                   "C":  "Hacer comentarios despectivos sobre la familia frente a los demás estudiantes.",
-                                                   "D":  "Dar por perdida la materia desde la segunda semana sin buscar apoyo institucional.",
-                                                   "B":  "Esperar hasta final de año para reportar la situación sin informar oportunamente.",
-                                                   "A":  "Dialogar con el estudiante y contactar a la familia o acudiente (y orientación si aplica) para conocer causas y construir acuerdos de acompañamiento."
-                                               }
+                          "subtema":  "Familia y corresponsabilidad",
+                          "enunciado":  "[DIAG-25 · Familia y corresponsabilidad] Ante inasistencias reiteradas de un estudiante, que paso resulta pertinente?",
+                          "opciones":  {
+                                           "C":  "Descalificar a la familia frente al grupo.",
+                                           "D":  "Desentenderse del seguimiento escolar.",
+                                           "B":  "Esperar meses sin informar ni buscar apoyo.",
+                                           "A":  "Dialogar con el estudiante y vincular a la familia y apoyos institucionales para comprender y acompanar."
+                                       },
+                          "opciones_detalle":  null,
+                          "respuesta_correcta":  "A",
+                          "explicacion":  "El trabajo conjunto con familia e instancias escolares favorece el acompanamiento oportuno."
                       },
                       {
-                          "respuesta_correcta":  "A",
                           "id":  "DIAG-26",
-                          "enunciado":  "[DIAG-26 · Trabajo en equipo docente] En una reunión de área, dos docentes tienen desacuerdos sobre cómo organizar una actividad interdisciplinaria. ¿Qué actitud facilita el trabajo colaborativo?",
-                          "subtema":  "Trabajo en equipo docente",
-                          "explicacion":  "El trabajo colaborativo eficaz se apoya en la escucha activa, el enfoque en el estudiante y la construcción de acuerdos.",
                           "eje":  "psicotecnica_blandas",
                           "area":  "Transversal",
-                          "opciones":  [
-                                           "A",
-                                           "B",
-                                           "C",
-                                           "D"
-                                       ],
-                          "opciones_detalle":  {
-                                                   "C":  "Descalificar públicamente la propuesta del colega ante el grupo.",
-                                                   "D":  "Abandonar el trabajo conjunto sin buscar soluciones viables.",
-                                                   "B":  "Imponer la propia idea sin escuchar o romper el diálogo de manera definitiva.",
-                                                   "A":  "Escuchar los argumentos de cada parte, centrarse en el objetivo de aprendizaje de los estudiantes y construir acuerdos."
-                                               }
+                          "subtema":  "Trabajo en equipo",
+                          "enunciado":  "[DIAG-26 · Trabajo en equipo] En un desacuerdo de planeacion entre colegas, que favorece el trabajo en equipo?",
+                          "opciones":  {
+                                           "C":  "Descalificar al companero en publico.",
+                                           "D":  "Romper el dialogo sin buscar soluciones.",
+                                           "B":  "Imponer criterios sin escuchar al otro.",
+                                           "A":  "Escuchar argumentos, centrarse en el aprendizaje de los estudiantes y construir acuerdos."
+                                       },
+                          "opciones_detalle":  null,
+                          "respuesta_correcta":  "A",
+                          "explicacion":  "El dialogo respetuoso y el foco en el aprendizaje fortalecen los equipos docentes."
                       },
                       {
-                          "respuesta_correcta":  "A",
                           "id":  "DIAG-27",
-                          "enunciado":  "[DIAG-27 · Autorregulación y manejo de tensiones] Durante una jornada escolar exigente, surge un malentendido con un acudiente molesto por una calificación. ¿Cuál es la respuesta profesional más adecuada?",
-                          "subtema":  "Autorregulación y manejo de tensiones",
-                          "explicacion":  "La autorregulación emocional, el trato respetuoso y la argumentación basada en criterios claros fortalecen la confianza y el diálogo.",
                           "eje":  "psicotecnica_blandas",
                           "area":  "Transversal",
-                          "opciones":  [
-                                           "A",
-                                           "B",
-                                           "C",
-                                           "D"
-                                       ],
-                          "opciones_detalle":  {
-                                                   "C":  "Cerrar la puerta o ignorar el reclamo sin dar ninguna explicación.",
-                                                   "D":  "Modificar la calificación de inmediato solo para evitar la inconformidad.",
-                                                   "B":  "Responder con tono defensivo o confrontacional para imponer autoridad.",
-                                                   "A":  "Mantener la calma, escuchar con respeto, mostrar las evidencias y criterios de evaluación y acordar un espacio de diálogo."
-                                               }
+                          "subtema":  "Autorregulacion",
+                          "enunciado":  "[DIAG-27 · Autorregulacion] Frente a un reclamo tenso por una evaluacion, cual es una respuesta profesional adecuada?",
+                          "opciones":  {
+                                           "C":  "Cerrar el dialogo sin dar explicacion alguna.",
+                                           "D":  "Cambiar notas sin criterio solo por presion.",
+                                           "B":  "Responder con agresion o confrontacion.",
+                                           "A":  "Mantener la calma, escuchar y revisar los criterios y evidencias con respeto."
+                                       },
+                          "opciones_detalle":  null,
+                          "respuesta_correcta":  "A",
+                          "explicacion":  "La autorregulacion y la argumentacion con criterios claros sostienen relaciones profesionales."
                       },
                       {
-                          "respuesta_correcta":  "A",
                           "id":  "DIAG-28",
-                          "enunciado":  "[DIAG-28 · Toma de decisiones éticas] Un docente advierte que un estudiante copió un trabajo y otro se lo prestó. ¿Cómo conviene abordar la situación?",
-                          "subtema":  "Toma de decisiones éticas",
-                          "explicacion":  "Abordar la honestidad académica con diálogo formativo, coherencia institucional y oportunidad de demostrar aprendizaje es ético y pedagógico.",
                           "eje":  "psicotecnica_blandas",
                           "area":  "Transversal",
-                          "opciones":  [
-                                           "A",
-                                           "B",
-                                           "C",
-                                           "D"
-                                       ],
-                          "opciones_detalle":  {
-                                                   "C":  "Castigar con humillación pública a quienes participaron.",
-                                                   "D":  "Aplicar reglas distintas sin criterio claro según simpatía personal.",
-                                                   "B":  "Ignorar el hecho para no generar incomodidad en clase.",
-                                                   "A":  "Conversar formativamente con ambos sobre la honestidad académica, aplicar el criterio institucional con equidad y orientar cómo demostrar lo aprendido."
-                                               }
+                          "subtema":  "Etica profesional",
+                          "enunciado":  "[DIAG-28 · Etica profesional] Ante una situacion de copia de un trabajo, que enfoque es formativo y equitativo?",
+                          "opciones":  {
+                                           "C":  "Humillar publicamente a los estudiantes.",
+                                           "D":  "Aplicar reglas arbitrarias segun preferencia personal.",
+                                           "B":  "Ignorar el hecho sin ningun tratamiento.",
+                                           "A":  "Dialogar sobre honestidad academica, aplicar criterios claros y orientar como demostrar lo aprendido."
+                                       },
+                          "opciones_detalle":  null,
+                          "respuesta_correcta":  "A",
+                          "explicacion":  "El enfoque formativo y equitativo promueve la honestidad academica y la responsabilidad."
                       },
                       {
-                          "respuesta_correcta":  "A",
                           "id":  "DIAG-29",
-                          "enunciado":  "[DIAG-29 · Adaptabilidad en el aula] Una actividad planeada con recursos digitales no puede realizarse porque se interrumpió el servicio en el aula. ¿Qué decisión demuestra adaptabilidad docente?",
-                          "subtema":  "Adaptabilidad en el aula",
-                          "explicacion":  "La adaptabilidad consiste en ajustar los medios ante imprevistos manteniendo el propósito formativo de la sesión.",
                           "eje":  "psicotecnica_blandas",
                           "area":  "Transversal",
-                          "opciones":  [
-                                           "A",
-                                           "B",
-                                           "C",
-                                           "D"
-                                       ],
-                          "opciones_detalle":  {
-                                                   "C":  "Suspender el objetivo de la clase sin proponer ninguna alternativa.",
-                                                   "D":  "Culpar al grupo por la falla técnica y dar por terminada la jornada.",
-                                                   "B":  "Dejar a los estudiantes sin actividad durante toda la hora esperando que vuelva el servicio.",
-                                                   "A":  "Reorientar de inmediato la actividad hacia una dinámica participativa con recursos disponibles para cumplir el propósito de aprendizaje."
-                                               }
+                          "subtema":  "Adaptabilidad",
+                          "enunciado":  "[DIAG-29 · Adaptabilidad] Si falla un recurso tecnologico previsto para la clase, que muestra adaptabilidad?",
+                          "opciones":  {
+                                           "C":  "Anular el proposito formativo de la sesion.",
+                                           "D":  "Culpar al grupo por la falla tecnica.",
+                                           "B":  "Detener la clase sin alternativa durante todo el tiempo.",
+                                           "A":  "Ajustar la actividad con recursos disponibles manteniendo el objetivo de aprendizaje."
+                                       },
+                          "opciones_detalle":  null,
+                          "respuesta_correcta":  "A",
+                          "explicacion":  "La adaptabilidad permite sostener el objetivo pedagogico ante imprevistos."
                       },
                       {
-                          "respuesta_correcta":  "A",
                           "id":  "DIAG-30",
-                          "enunciado":  "[DIAG-30 · Compromiso con la mejora continua] Al terminar un ciclo de clases, un docente recoge comentarios de los estudiantes sobre qué actividades les ayudaron más a comprender. ¿Qué propósito cumple esta práctica?",
-                          "subtema":  "Compromiso con la mejora continua",
-                          "explicacion":  "Recoger retroalimentación sobre la enseñanza impulsa la reflexión docente y la mejora continua de las estrategias de aula.",
                           "eje":  "psicotecnica_blandas",
                           "area":  "Transversal",
-                          "opciones":  [
-                                           "A",
-                                           "B",
-                                           "C",
-                                           "D"
-                                       ],
-                          "opciones_detalle":  {
-                                                   "C":  "Evitar planear las siguientes clases con anticipación.",
-                                                   "D":  "Justificar la falta de seguimiento a los procesos de estudio.",
-                                                   "B":  "Reemplazar la evaluación del aprendizaje por una encuesta de popularidad.",
-                                                   "A":  "Reflexionar sobre la propia práctica docente para mejorar futuras secuencias didácticas."
-                                               }
+                          "subtema":  "Mejora continua",
+                          "enunciado":  "[DIAG-30 · Mejora continua] Recoger impresiones de los estudiantes sobre que actividades les ayudaron mas sirve para:",
+                          "opciones":  {
+                                           "C":  "Evitar planear las siguientes sesiones.",
+                                           "D":  "Omitir el seguimiento de los aprendizajes.",
+                                           "B":  "Reemplazar la evaluacion del aprendizaje por una votacion.",
+                                           "A":  "Reflexionar sobre la practica docente y mejorar futuras clases."
+                                       },
+                          "opciones_detalle":  null,
+                          "respuesta_correcta":  "A",
+                          "explicacion":  "La reflexion sobre la practica impulsa la mejora continua del docente."
                       }
                   ]
 }

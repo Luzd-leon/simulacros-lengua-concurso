@@ -1,91 +1,89 @@
-# Diagnóstico de 30 Preguntas — Explicaciones
-
 ## 1. DIAG-01
-- **Por qué es la A:** La autora matiza el efecto de la lectura rápida en pantalla y condiciona la comprensión profunda a la actitud activa del lector al formular preguntas.
+- **Por que es la A:** La lectura profunda requiere estrategias activas de comprension y orientacion didactica.
 
 ## 2. DIAG-02
-- **Por qué es la A:** Cuando un párrafo no dialoga con la tesis ni con los argumentos vecinos, se afecta la coherencia global y la progresión temática del texto.
+- **Por que es la A:** La coherencia global y la progresion tematica sostienen el sentido del conjunto.
 
 ## 3. DIAG-03
-- **Por qué es la A:** En pragmática, la pregunta indirecta funciona como una propuesta o invitación a negociar el plazo, más allá de su forma interrogativa.
+- **Por que es la A:** En el analisis pragmatico se atiende a la intencion y al efecto comunicativo en el contexto.
 
 ## 4. DIAG-04
-- **Por qué es la A:** Planificar, redactar un borrador, revisar con criterios compartidos y reescribir son rasgos propios de la escritura como proceso.
+- **Por que es la A:** La escritura como proceso integra planificacion, borradores, revision y reescritura.
 
 ## 5. DIAG-05
-- **Por qué es la A:** La voz y la focalización determinan qué sabe el narrador, desde dónde observa los hechos y cómo se dosifica la información al lector.
+- **Por que es la A:** La perspectiva narrativa define desde donde se observa y que informacion se conoce.
 
 ## 6. DIAG-06
-- **Por qué es la A:** Explicar procesos históricos y sociales exige articular múltiples causas y dimensiones que interactúan en el tiempo y el espacio.
+- **Por que es la A:** Los fenomenos sociales suelen responder a multiples causas interrelacionadas.
 
 ## 7. DIAG-07
-- **Por qué es la A:** En geografía y gestión del territorio, una cuenca funciona como un sistema integrado donde las dinámicas aguas arriba repercuten aguas abajo.
+- **Por que es la A:** El espacio geografico y la cuenca integran procesos fisicos y sociales conectados.
 
 ## 8. DIAG-08
-- **Por qué es la A:** El espacio público está destinado al uso común y debe garantizar condiciones equitativas de acceso y convivencia ciudadana.
+- **Por que es la A:** La formacion ciudadana se orienta por la equidad, los derechos y la convivencia.
 
 ## 9. DIAG-09
-- **Por qué es la A:** El análisis crítico de fuentes contrasta perspectivas, reconoce intereses o puntos de vista y contextualiza cada testimonio.
+- **Por que es la A:** Contrastacion y contextualizacion de fuentes son bases del oficio en Ciencias Sociales.
 
 ## 10. DIAG-10
-- **Por qué es la A:** Partir de problemáticas situadas y analizar causas, actores y alternativas fomenta el pensamiento crítico y la participación informada.
+- **Por que es la A:** Partir de situaciones cercanas y analizar actores y causas fortalece el pensamiento critico.
 
 ## 11. DIAG-11
-- **Por qué es la A:** El texto diferencia entre cantidad de préstamos y calidad de comprensión, mostrando que un dato no sustituye al otro.
+- **Por que es la A:** Un indicador cuantitativo de acceso no demuestra por si solo el nivel de comprension.
 
 ## 12. DIAG-12
-- **Por qué es la A:** El conector «por ello» enlaza una premisa crítica sobre la memorización literal con una propuesta evaluativa coherente con ese diagnóstico.
+- **Por que es la A:** Identificar la tesis o postura central permite evaluar como se sostiene el argumento.
 
 ## 13. DIAG-13
-- **Por qué es la A:** El enunciado asume que tener el material garantiza por sí solo que no haya dificultades, pasando por alto otros factores como el acompañamiento o la complejidad del tema.
+- **Por que es la A:** Un supuesto es una premisa no explicita que el argumento da por sentada.
 
 ## 14. DIAG-14
-- **Por qué es la A:** El texto combina información clara (horarios, temas, inscripción) con una invitación a participar en una actividad institucional.
+- **Por que es la A:** El proposito del texto se reconoce por su funcion informativa y orientadora.
 
 ## 15. DIAG-15
-- **Por qué es la A:** La palabra «aunque» introduce un contraste: se reconoce un avance en asistencia, pero se señala que aún falta en participación.
+- **Por que es la A:** Los conectores concesivos senalan una tension o contraste entre ideas.
 
 ## 16. DIAG-16
-- **Por qué es la A:** Si el 75% entregó a tiempo, el 25% restante entregó después. El 25% de 40 es un cuarto de 40, es decir, 10 estudiantes.
+- **Por que es la A:** El 25% restante de 40 equivale a 40 / 4 = 10 estudiantes.
 
 ## 17. DIAG-17
-- **Por qué es la A:** 90 minutos equivalen a 3 bloques de 30 minutos. A 15 páginas por bloque, 3 × 15 = 45 páginas.
+- **Por que es la A:** 90 minutos son 3 bloques de 30 minutos; 3 x 15 = 45 paginas.
 
 ## 18. DIAG-18
-- **Por qué es la A:** La suma es 6 + 7 + 8 + 7 = 28. Al dividir 28 entre 4 simulacros, el promedio es 7.
+- **Por que es la A:** La suma es 28 dividida entre 4 pruebas: 28 / 4 = 7.
 
 ## 19. DIAG-19
-- **Por qué es la A:** El aumento fue de 5 personas sobre una base inicial de 20: 5 / 20 = 1/4 = 25%.
+- **Por que es la A:** El aumento es de 5 sobre 20: 5 / 20 = 0,25 = 25%.
 
 ## 20. DIAG-20
-- **Por qué es la A:** La proporción 2:3 suma 5 partes iguales: 60 / 5 = 12 por parte. El grupo de 3 partes recibe 3 × 12 = 36 guías.
+- **Por que es la A:** 2 + 3 = 5 partes; cada parte vale 60 / 5 = 12; la mayor tiene 3 x 12 = 36.
 
 ## 21. DIAG-21
-- **Por qué es la A:** La evaluación formativa usa los resultados para retroalimentar, ajustar la enseñanza y apoyar el aprendizaje antes de continuar.
+- **Por que es la A:** La evaluacion formativa orienta ajustes didacticos y retroalimentacion oportuna.
 
 ## 22. DIAG-22
-- **Por qué es la A:** Actuar con escucha, protección, debido proceso y apego a la ruta de convivencia escolar es el criterio adecuado en situaciones de conflicto.
+- **Por que es la A:** El debido proceso y los protocolos escolares protegen derechos y buscan resolucion formativa.
 
 ## 23. DIAG-23
-- **Por qué es la A:** La educación inclusiva promueve ajustes razonables y apoyos pertinentes para garantizar la participación y el aprendizaje efectivo.
+- **Por que es la A:** Los ajustes razonables permiten participar y aprender en condiciones mas equitativas.
 
 ## 24. DIAG-24
-- **Por qué es la A:** Articular el aula con el PEI y el plan de área asegura coherencia curricular y sentido institucional en las prácticas pedagógicas.
+- **Por que es la A:** La articulacion con el PEI da sentido y coherencia al trabajo docente.
 
 ## 25. DIAG-25
-- **Por qué es la A:** La comunicación oportuna y respetuosa con el estudiante, la familia y las instancias escolares permite identificar barreras y acompañar a tiempo.
+- **Por que es la A:** El trabajo conjunto con familia e instancias escolares favorece el acompanamiento oportuno.
 
 ## 26. DIAG-26
-- **Por qué es la A:** El trabajo colaborativo eficaz se apoya en la escucha activa, el enfoque en el estudiante y la construcción de acuerdos.
+- **Por que es la A:** El dialogo respetuoso y el foco en el aprendizaje fortalecen los equipos docentes.
 
 ## 27. DIAG-27
-- **Por qué es la A:** La autorregulación emocional, el trato respetuoso y la argumentación basada en criterios claros fortalecen la confianza y el diálogo.
+- **Por que es la A:** La autorregulacion y la argumentacion con criterios claros sostienen relaciones profesionales.
 
 ## 28. DIAG-28
-- **Por qué es la A:** Abordar la honestidad académica con diálogo formativo, coherencia institucional y oportunidad de demostrar aprendizaje es ético y pedagógico.
+- **Por que es la A:** El enfoque formativo y equitativo promueve la honestidad academica y la responsabilidad.
 
 ## 29. DIAG-29
-- **Por qué es la A:** La adaptabilidad consiste en ajustar los medios ante imprevistos manteniendo el propósito formativo de la sesión.
+- **Por que es la A:** La adaptabilidad permite sostener el objetivo pedagogico ante imprevistos.
 
 ## 30. DIAG-30
-- **Por qué es la A:** Recoger retroalimentación sobre la enseñanza impulsa la reflexión docente y la mejora continua de las estrategias de aula.
+- **Por que es la A:** La reflexion sobre la practica impulsa la mejora continua del docente.
