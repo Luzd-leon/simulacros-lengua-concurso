@@ -1203,6 +1203,61 @@ function renderizarMapaEtapas() {
 }
 
 function manejarClickGlobal(ev) {
+  const estBtn = ev.target && ev.target.closest ? ev.target.closest(".estacion-btn") : null;
+  if (estBtn) {
+    ev.preventDefault();
+    const idEst = estBtn.getAttribute("data-est-id") || "partida";
+    const mapaVistas = {
+      partida: "resumenes",
+      leer: "simulacro",
+      mod1: "resumenes",
+      practica: "simulacro",
+      mod2: "resumenes",
+      mod3: "normativa",
+      resolver: "simulacro",
+      envivo: "banco",
+      ensayar: "simulacro",
+      meta: "tablero"
+    };
+    entrarEnEstacionOModulo(idEst, mapaVistas[idEst] || "resumenes");
+    return;
+  }
+
+  if (ev.target && ev.target.closest && ev.target.closest("#btn-ir-estacion")) {
+    ev.preventDefault();
+    const actualId = (typeof estacionActivaId !== "undefined") ? estacionActivaId : "partida";
+    const estObj = (typeof ESTACIONES_32_PASOS !== "undefined")
+      ? ESTACIONES_32_PASOS.find((e) => e.id === actualId)
+      : null;
+    entrarEnEstacionOModulo(actualId, (estObj && estObj.vista) || "resumenes");
+    return;
+  }
+
+  const btnMarcar = ev.target && ev.target.closest ? ev.target.closest(".btn-marcar-paso") : null;
+  if (btnMarcar && typeof leerPasosEtapas === "function") {
+    ev.preventDefault();
+    const num = Number(btnMarcar.getAttribute("data-paso-num"));
+    const cur = leerPasosEtapas();
+    cur[num] = !cur[num];
+    guardarPasosEtapas(cur);
+    if (typeof renderizarMapaEtapas === "function") renderizarMapaEtapas();
+    return;
+  }
+
+  const btnIrPaso = ev.target && ev.target.closest ? ev.target.closest(".btn-ir-paso") : null;
+  if (btnIrPaso) {
+    ev.preventDefault();
+    const v = btnIrPaso.getAttribute("data-vista-paso") || "resumenes";
+    const esFalladas = btnIrPaso.getAttribute("data-solo-falladas") === "1";
+    entrarEnEstacionOModulo("mod1", v);
+    if (v === "simulacro" && esFalladas && typeof soloFalladasActivo !== "undefined") {
+      soloFalladasActivo = true;
+      document.getElementById("btn-filtro-falladas")?.classList.add("activa");
+      document.getElementById("btn-filtro-todas-preg")?.classList.remove("activa");
+      if (sesionActual) renderizarPreguntas();
+    }
+    return;
+  }
   const target = ev.target;
   if (!target || !target.closest) return;
 
@@ -1380,5 +1435,22 @@ function manejarClickGlobal(ev) {
     actualizarTarjetaPregunta(preg, op);
     actualizarProgreso();
     if (typeof actualizarContadorFalladas === "function") actualizarContadorFalladas();
+  }
+}
+
+function entrarEnEstacionOModulo(estId, vistaDestino) {
+  if (typeof estacionActivaId !== "undefined") {
+    estacionActivaId = estId || "partida";
+  }
+  if (typeof renderizarMapa32Pasos === "function") {
+    renderizarMapa32Pasos();
+  }
+  const destino = vistaDestino || "resumenes";
+  mostrarVista(destino);
+  if (destino === "resumenes" && typeof renderizarResumenes === "function") {
+    renderizarResumenes("guia-34");
+  }
+  if (destino === "simulacro" && !sesionActual) {
+    cargarSesion();
   }
 }
