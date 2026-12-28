@@ -1309,3 +1309,41 @@ html[data-dispositivo="pc"] .content { padding: 1.6rem; max-width: 1060px; }
   align-items: center;
   gap: 0.6rem;
 }
+
+/* Ingreso de usuario */
+.login-usuario-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 0.95rem 1.15rem;
+  margin-bottom: 1rem;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.login-usuario-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  align-items: center;
+}
+
+.login-usuario-input {
+  flex: 1 1 170px;
+  min-width: 150px;
+  background: var(--surface-2);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 0.5rem 0.75rem;
+  font-size: 0.88rem;
+  font-family: inherit;
+}
+
+.login-usuario-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.6rem;
+}

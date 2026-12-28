@@ -1946,3 +1946,108 @@ function aplicarFiltroProgresoUsuario() {
 document.addEventListener("DOMContentLoaded", () => {
   aplicarFiltroProgresoUsuario();
 });
+
+const SESION_USR_ACTIVO_KEY = "simulacro_concurso_sesion_usr_v2";
+const CUENTAS_USR_LOCAL_KEY = "simulacro_concurso_cuentas_local_v2";
+
+async function sha256Hex(valor) {
+  const bytes = new TextEncoder().encode(String(valor || ""));
+  const hashBuf = await crypto.subtle.digest("SHA-256", bytes);
+  return Array.from(new Uint8Array(hashBuf)).map((b) => b.toString(16).padStart(2, "0")).join("");
+}
+
+function obtenerSesionUsr() {
+  try {
+    const raw = localStorage.getItem(SESION_USR_ACTIVO_KEY);
+    return raw ? JSON.parse(raw) : null;
+  } catch (_) {
+    return null;
+  }
+}
+
+function guardarSesionUsr(datos) {
+  if (datos) {
+    localStorage.setItem(SESION_USR_ACTIVO_KEY, JSON.stringify(datos));
+  } else {
+    localStorage.removeItem(SESION_USR_ACTIVO_KEY);
+  }
+}
+
+function refrescarEstadoIngreso() {
+  const ses = obtenerSesionUsr();
+  const barLog = document.getElementById("estado-usuario-logueado");
+  const formIng = document.getElementById("form-ingreso-usuario");
+  const nomEl = document.getElementById("nombre-usuario-actual");
+  const detEl = document.getElementById("detalle-usuario-actual");
+  if (!barLog || !formIng) return;
+
+  if (ses && ses.usuario) {
+    barLog.classList.remove("oculto");
+    formIng.classList.add("oculto");
+    if (nomEl) nomEl.textContent = ses.nombre || ses.usuario;
+    if (detEl) detEl.textContent = "(@" + ses.usuario + (ses.area ? " · " + ses.area : "") + ")";
+  } else {
+    barLog.classList.add("oculto");
+    formIng.classList.remove("oculto");
+  }
+}
+
+async function iniciarSesionUsuario(usuario, password) {
+  const usr = String(usuario || "").trim().toLowerCase();
+  const passHash = await sha256Hex(password);
+  const msg = document.getElementById("mensaje-ingreso-usuario");
+
+  if (!usr || !password) {
+    if (msg) msg.textContent = "Escribe tu usuario y contraseña.";
+    return;
+  }
+
+  if (typeof ENDPOINT_REMOTO !== "undefined" && ENDPOINT_REMOTO) {
+    try {
+      const sep = ENDPOINT_REMOTO.includes("?") ? "&" : "?";
+      const resp = await fetch(ENDPOINT_REMOTO + sep + "action=login&usuario=" + encodeURIComponent(usr) + "&password_hash=" + encodeURIComponent(passHash));
+      if (resp.ok) {
+        const json = await resp.json();
+        if (json && json.ok && json.usuario) {
+          guardarSesionUsr(json.usuario);
+          refrescarEstadoIngreso();
+          if (msg) msg.textContent = "Ingreso exitoso: " + (json.usuario.nombre || usr);
+          if (typeof sincronizarDesdeSheets === "function") sincronizarDesdeSheets(true);
+          return;
+        }
+      }
+    } catch (_) {}
+  }
+
+  try {
+    const cuentas = JSON.parse(localStorage.getItem(CUENTAS_USR_LOCAL_KEY) || "[]");
+    const match = cuentas.find((c) => c.usuario === usr && c.password_hash === passHash);
+    if (match) {
+      const perfilUsr = { usuario: match.usuario, nombre: match.nombre || match.usuario, area: match.area || "" };
+      guardarSesionUsr(perfilUsr);
+      refrescarEstadoIngreso();
+      if (msg) msg.textContent = "Ingreso exitoso: " + perfilUsr.nombre;
+      return;
+    }
+  } catch (_) {}
+
+  if (msg) msg.textContent = "No se pudo validar el usuario o la contraseña.";
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  refrescarEstadoIngreso();
+
+  document.getElementById("form-ingreso-usuario")?.addEventListener("submit", async (ev) => {
+    ev.preventDefault();
+    const u = document.getElementById("input-usr-login")?.value || "";
+    const p = document.getElementById("input-pass-login")?.value || "";
+    await iniciarSesionUsuario(u, p);
+  });
+
+  document.getElementById("btn-salir-usuario")?.addEventListener("click", () => {
+    guardarSesionUsr(null);
+    refrescarEstadoIngreso();
+    const msg = document.getElementById("mensaje-ingreso-usuario");
+    if (msg) msg.textContent = "Cerraste sesión.";
+  });
+});

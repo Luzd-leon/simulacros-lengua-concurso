@@ -76,6 +76,25 @@
       <main class="content">
         <section id="vista-inicio" class="vista activa">
 
+        <div id="bloque-ingreso-usuario" class="login-usuario-card">
+          <div id="estado-usuario-logueado" class="login-usuario-bar oculto">
+            <div>
+              <span>Ingresaste como </span>
+              <strong id="nombre-usuario-actual">Usuario</strong>
+              <span id="detalle-usuario-actual" class="texto-muted" style="font-size:0.84rem;"></span>
+            </div>
+            <button id="btn-salir-usuario" class="btn-borde" type="button" style="padding:0.35rem 0.75rem; font-size:0.82rem;">Cerrar sesión</button>
+          </div>
+
+          <form id="form-ingreso-usuario" class="login-usuario-form">
+            <input id="input-usr-login" class="login-usuario-input" type="text" placeholder="Usuario" autocomplete="username" required />
+            <input id="input-pass-login" class="login-usuario-input" type="password" placeholder="Contraseña" autocomplete="current-password" required />
+            <button id="btn-entrar-usuario" class="btn-morado" type="submit" style="padding:0.5rem 1rem; font-size:0.86rem;">Ingresar</button>
+          </form>
+
+          <div id="mensaje-ingreso-usuario" class="texto-muted" style="font-size:0.82rem;">Ingresa con tu usuario y contraseña.</div>
+        </div>
+
         <div id="panel-auth-usuario" class="auth-panel-box">
           <div id="auth-estado-logueado" class="auth-estado-bar oculto">
             <div>
@@ -491,6 +510,6 @@
     </div>
   </div>
 
-  <script src="js/app.js?v=authusr1"></script>
+  <script src="js/app.js?v=loginusr2"></script>
 </body>
 </html>
